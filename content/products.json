@@ -1,0 +1,671 @@
+{
+  "hero": {
+    "eyebrow": "Products",
+    "title": "Reliable, High-Performance Water Treatment Equipment",
+    "text": "Our full range of water treatment equipment, media, instrumentation and consumables — selected for reliability and durability, and supported from selection through commissioning."
+  },
+  "categories": [
+    "Treatment Systems",
+    "Vessels & Media",
+    "Valves & Dosing",
+    "Instrumentation",
+    "Disinfection",
+    "Consumables & Accessories"
+  ],
+  "items": [
+    {
+      "slug": "ro-systems",
+      "name": "Reverse Osmosis (RO) Systems",
+      "category": "Treatment Systems",
+      "short": "Complete skid-mounted RO plants for brackish and seawater, from small commercial to industrial scale.",
+      "description": "Turnkey reverse osmosis systems that combine pretreatment, high-pressure pumping, membrane arrays and automated controls to produce low-TDS water for drinking, process and industrial applications. Each system is configured around your feed water and required capacity.",
+      "specs": [
+        {
+          "label": "Feed water",
+          "value": "Brackish / seawater"
+        },
+        {
+          "label": "Construction",
+          "value": "Skid-mounted, corrosion-resistant"
+        },
+        {
+          "label": "Control",
+          "value": "Automatic PLC / controller"
+        },
+        {
+          "label": "Capacity",
+          "value": "Custom — commercial to industrial"
+        }
+      ],
+      "applications": [
+        "Drinking water",
+        "Process water",
+        "Boiler feed",
+        "Desalination"
+      ],
+      "related": [
+        "ro-membranes",
+        "cartridge-filters",
+        "pumping-stations"
+      ],
+      "image": "/uploads/products/ro-systems.jpg"
+    },
+    {
+      "slug": "softening-systems",
+      "name": "Water Softening Systems",
+      "category": "Treatment Systems",
+      "short": "Simplex and duplex ion-exchange softeners with automatic brine regeneration.",
+      "description": "Ion-exchange softeners remove the calcium and magnesium hardness that scales boilers, membranes and heat exchangers. Available in simplex and duplex (continuous soft water) configurations with fully automatic regeneration.",
+      "specs": [
+        {
+          "label": "Configuration",
+          "value": "Simplex / duplex"
+        },
+        {
+          "label": "Media",
+          "value": "Strong-acid cation resin"
+        },
+        {
+          "label": "Regeneration",
+          "value": "Automatic (time or metered)"
+        },
+        {
+          "label": "Vessels",
+          "value": "FRP or steel"
+        }
+      ],
+      "applications": [
+        "Boiler feed",
+        "Cooling tower make-up",
+        "RO protection",
+        "Commercial buildings"
+      ],
+      "related": [
+        "control-valves",
+        "resin-carbon",
+        "brine-tanks"
+      ],
+      "image": "/uploads/products/softening-systems.jpg"
+    },
+    {
+      "slug": "pumping-stations",
+      "name": "Pumping Stations",
+      "category": "Treatment Systems",
+      "short": "Booster and transfer pump sets with vertical multistage pumps and control panels.",
+      "description": "Packaged pumping stations built around vertical multistage pumps, manifolds and control panels, delivering constant pressure and reliable flow for buildings, distribution networks and process systems.",
+      "specs": [
+        {
+          "label": "Pumps",
+          "value": "Vertical multistage"
+        },
+        {
+          "label": "Configuration",
+          "value": "Duty / standby"
+        },
+        {
+          "label": "Control",
+          "value": "Panel, VFD option"
+        },
+        {
+          "label": "Build",
+          "value": "Skid-mounted"
+        }
+      ],
+      "applications": [
+        "Pressure boosting",
+        "Water transfer",
+        "Building supply",
+        "Process feed"
+      ],
+      "related": [
+        "ro-systems",
+        "control-valves",
+        "conductivity-controllers"
+      ],
+      "image": "/uploads/products/pumping-stations.jpg"
+    },
+    {
+      "slug": "frp-vessels",
+      "name": "FRP Pressure Vessels",
+      "category": "Vessels & Media",
+      "short": "Corrosion-proof fiberglass vessels housing filtration and softening media, tabletop to industrial sizes.",
+      "description": "FRP (fiber-reinforced plastic) pressure vessels are the standard housing for filtration and softening media. Non-corroding, lightweight and pressure-rated, they hold multimedia, activated carbon, softener resin and iron-removal beds.",
+      "specs": [
+        {
+          "label": "Material",
+          "value": "Fiberglass over PE liner"
+        },
+        {
+          "label": "Sizes",
+          "value": "From 8\" to 63\"+ diameter"
+        },
+        {
+          "label": "Pressure rating",
+          "value": "Typically up to 150 psi"
+        },
+        {
+          "label": "Mounting",
+          "value": "Top / bottom port options"
+        }
+      ],
+      "applications": [
+        "Media filtration",
+        "Softener resin housing",
+        "Activated carbon beds",
+        "Iron removal"
+      ],
+      "related": [
+        "resin-carbon",
+        "control-valves",
+        "distributors"
+      ],
+      "image": "/uploads/products/frp-vessels.jpg"
+    },
+    {
+      "slug": "ro-membranes",
+      "name": "Reverse Osmosis Membranes",
+      "category": "Vessels & Media",
+      "short": "Spiral-wound membrane elements for brackish and seawater desalination.",
+      "description": "High-rejection spiral-wound polyamide (TFC) membrane elements are the heart of every RO system, removing up to 99%+ of dissolved salts. Available in residential, commercial (4040) and industrial (8040) sizes.",
+      "specs": [
+        {
+          "label": "Type",
+          "value": "Spiral-wound TFC polyamide"
+        },
+        {
+          "label": "Sizes",
+          "value": "Residential / 4040 / 8040"
+        },
+        {
+          "label": "Salt rejection",
+          "value": "Up to 99%+"
+        },
+        {
+          "label": "Duty",
+          "value": "Brackish / seawater"
+        }
+      ],
+      "applications": [
+        "RO systems",
+        "Desalination",
+        "Demineralization pretreatment"
+      ],
+      "related": [
+        "ro-systems",
+        "frp-vessels",
+        "cartridge-filters"
+      ],
+      "image": "/uploads/products/ro-membranes.jpg"
+    },
+    {
+      "slug": "resin-carbon",
+      "name": "Ion Exchange Resin & Activated Carbon",
+      "category": "Vessels & Media",
+      "short": "Softening resin, demineralization resin and activated carbon filtration media.",
+      "description": "The core media of water treatment: strong-acid cation softening resin, demineralization resins, and granular activated carbon for chlorine, taste, odor and organics removal — supplied in sealed bags ready for bedding.",
+      "specs": [
+        {
+          "label": "Softening",
+          "value": "Strong-acid cation (SAC) resin"
+        },
+        {
+          "label": "Adsorption",
+          "value": "Granular activated carbon (GAC)"
+        },
+        {
+          "label": "Filtration",
+          "value": "Sand / anthracite / garnet available"
+        },
+        {
+          "label": "Packaging",
+          "value": "Sealed bags"
+        }
+      ],
+      "applications": [
+        "Water softening",
+        "Dechlorination",
+        "Taste & odor removal",
+        "Media filtration"
+      ],
+      "related": [
+        "frp-vessels",
+        "softening-systems",
+        "cartridge-filters"
+      ],
+      "image": "/uploads/products/resin-carbon.jpg"
+    },
+    {
+      "slug": "cartridge-filters",
+      "name": "Cartridge Filters",
+      "category": "Vessels & Media",
+      "short": "Sediment and carbon cartridge housings for fine and final polishing filtration.",
+      "description": "Cartridge filter housings fitted with sediment (polypropylene) or carbon cartridges provide fine and final filtration, typically 1–20 micron — essential protection for RO membranes and pumps against particles and chlorine.",
+      "specs": [
+        {
+          "label": "Micron ratings",
+          "value": "1 – 20 µm"
+        },
+        {
+          "label": "Cartridges",
+          "value": "PP sediment / carbon block"
+        },
+        {
+          "label": "Housings",
+          "value": "Stainless or reinforced plastic"
+        },
+        {
+          "label": "Format",
+          "value": "Single & multi-round"
+        }
+      ],
+      "applications": [
+        "RO pre-filtration",
+        "Sediment removal",
+        "Point-of-use polishing"
+      ],
+      "related": [
+        "ro-systems",
+        "frp-vessels",
+        "ro-membranes"
+      ],
+      "image": "/uploads/products/cartridge-filters.jpg"
+    },
+    {
+      "slug": "distributors",
+      "name": "Distributors — Upper & Lower",
+      "category": "Vessels & Media",
+      "short": "Internal hub-and-lateral distributors that spread flow evenly through media beds.",
+      "description": "Upper and lower distributors (hub-and-lateral \"crépine\" assemblies) sit inside FRP and steel vessels to distribute flow evenly across the media bed and collect treated water without media carry-over — critical for filtration efficiency and long media life.",
+      "specs": [
+        {
+          "label": "Types",
+          "value": "Hub-and-lateral / basket"
+        },
+        {
+          "label": "Construction",
+          "value": "PP / ABS"
+        },
+        {
+          "label": "Laterals",
+          "value": "Slotted, low media carry-over"
+        },
+        {
+          "label": "Sizing",
+          "value": "Matched to vessel diameter"
+        }
+      ],
+      "applications": [
+        "Media filters",
+        "Softeners",
+        "Activated carbon beds"
+      ],
+      "related": [
+        "frp-vessels",
+        "resin-carbon",
+        "control-valves"
+      ],
+      "image": "/uploads/products/distributors.jpg"
+    },
+    {
+      "slug": "control-valves",
+      "name": "Filter & Softener Control Valves",
+      "category": "Valves & Dosing",
+      "short": "Automatic multiport control valves for filters and softeners — time or metered.",
+      "description": "Automatic control-valve heads run the backwash, regeneration and rinse cycles for filters and softeners without operator intervention. Available as time-clock or volumetric (metered) versions with digital controllers.",
+      "specs": [
+        {
+          "label": "Duty",
+          "value": "Filter / softener"
+        },
+        {
+          "label": "Control",
+          "value": "Time-clock or metered"
+        },
+        {
+          "label": "Interface",
+          "value": "Digital controller"
+        },
+        {
+          "label": "Sizes",
+          "value": "Residential to industrial bodies"
+        }
+      ],
+      "applications": [
+        "Softeners",
+        "Media filters",
+        "Iron removal",
+        "Automatic backwash"
+      ],
+      "related": [
+        "softening-systems",
+        "frp-vessels",
+        "resin-carbon"
+      ],
+      "image": "/uploads/products/control-valves.jpg"
+    },
+    {
+      "slug": "dosing-pumps",
+      "name": "Dosing Pumps (Emec)",
+      "category": "Valves & Dosing",
+      "short": "Precision Emec metering pumps for antiscalant, chlorine and pH chemicals.",
+      "description": "Emec electromagnetic and motor-driven metering pumps dose antiscalant, chlorine, coagulant and pH-correction chemicals accurately and proportionally — essential for protecting RO membranes and maintaining reliable disinfection.",
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Emec"
+        },
+        {
+          "label": "Type",
+          "value": "Electromagnetic / motor-driven"
+        },
+        {
+          "label": "Control",
+          "value": "Manual or signal-paced"
+        },
+        {
+          "label": "Wetted parts",
+          "value": "Chemical-resistant"
+        }
+      ],
+      "applications": [
+        "Antiscalant dosing",
+        "Chlorination",
+        "pH correction",
+        "Coagulant dosing"
+      ],
+      "related": [
+        "ph-orp-meters",
+        "conductivity-controllers",
+        "chlorine-test-tablets"
+      ],
+      "image": "/uploads/products/dosing-pumps.jpg"
+    },
+    {
+      "slug": "flow-meters",
+      "name": "Float Flow Meters (Rotameters)",
+      "category": "Instrumentation",
+      "short": "Inline variable-area flow meters for permeate, reject and dosing lines.",
+      "description": "Variable-area (rotameter) flow meters give an immediate, power-free visual reading of flow rate on permeate, concentrate and service lines — the simplest way to set and verify system flows.",
+      "specs": [
+        {
+          "label": "Type",
+          "value": "Variable-area float"
+        },
+        {
+          "label": "Body",
+          "value": "Clear, direct-reading scale"
+        },
+        {
+          "label": "Mounting",
+          "value": "Inline"
+        },
+        {
+          "label": "Power",
+          "value": "None required"
+        }
+      ],
+      "applications": [
+        "RO permeate / reject monitoring",
+        "Flow setting",
+        "Process lines"
+      ],
+      "related": [
+        "conductivity-controllers",
+        "ph-orp-meters",
+        "ro-systems"
+      ],
+      "image": "/uploads/products/flow-meters.jpg"
+    },
+    {
+      "slug": "ph-orp-meters",
+      "name": "pH & Redox (ORP) Meters",
+      "category": "Instrumentation",
+      "short": "Portable and inline pH and ORP meters for water-quality monitoring.",
+      "description": "pH and Redox (ORP) meters measure acidity and oxidation potential — key parameters for dosing control, disinfection verification and process monitoring. Available as portable testers and inline instruments.",
+      "specs": [
+        {
+          "label": "Parameters",
+          "value": "pH & ORP (Redox)"
+        },
+        {
+          "label": "Formats",
+          "value": "Portable / inline"
+        },
+        {
+          "label": "Display",
+          "value": "Digital, ATC"
+        },
+        {
+          "label": "Use",
+          "value": "Field & process"
+        }
+      ],
+      "applications": [
+        "pH control",
+        "Disinfection monitoring",
+        "Dosing verification",
+        "Lab testing"
+      ],
+      "related": [
+        "conductivity-controllers",
+        "dosing-pumps",
+        "hardness-test-kit"
+      ],
+      "image": "/uploads/products/ph-orp-meters.jpg"
+    },
+    {
+      "slug": "conductivity-controllers",
+      "name": "Conductivity Controllers",
+      "category": "Instrumentation",
+      "short": "Inline conductivity / TDS monitors and controllers for RO and process water.",
+      "description": "Conductivity/TDS controllers continuously measure dissolved-solids level and can trigger alarms, permeate diversion or dosing — the standard way to watch RO product-water quality in real time.",
+      "specs": [
+        {
+          "label": "Measurement",
+          "value": "Conductivity / TDS, ATC"
+        },
+        {
+          "label": "Outputs",
+          "value": "Setpoint relays"
+        },
+        {
+          "label": "Signal",
+          "value": "4–20 mA option"
+        },
+        {
+          "label": "Sensor",
+          "value": "Inline electrode"
+        }
+      ],
+      "applications": [
+        "RO permeate monitoring",
+        "Quality alarms",
+        "Blowdown control"
+      ],
+      "related": [
+        "ph-orp-meters",
+        "flow-meters",
+        "ro-systems"
+      ],
+      "image": "/uploads/products/conductivity-controllers.jpg"
+    },
+    {
+      "slug": "uv-systems",
+      "name": "UV Sterilization Systems",
+      "category": "Disinfection",
+      "short": "254 nm UV disinfection units — chemical-free inactivation of bacteria and viruses.",
+      "description": "Stainless-steel UV sterilizers inactivate bacteria, viruses and protozoa with 254 nm ultraviolet light — no chemicals, no by-products and no change to taste. Sized by flow from point-of-use to industrial duty.",
+      "specs": [
+        {
+          "label": "Wavelength",
+          "value": "254 nm germicidal"
+        },
+        {
+          "label": "Chamber",
+          "value": "Stainless steel 304 / 316"
+        },
+        {
+          "label": "Flow",
+          "value": "Point-of-use to industrial"
+        },
+        {
+          "label": "Lamp life",
+          "value": "~9,000 hours"
+        }
+      ],
+      "applications": [
+        "Final disinfection",
+        "RO permeate protection",
+        "Tank & loop protection"
+      ],
+      "related": [
+        "ro-systems",
+        "cartridge-filters",
+        "dosing-pumps"
+      ],
+      "image": "/uploads/products/uv-systems.jpg"
+    },
+    {
+      "slug": "salt-tablets",
+      "name": "Industrial Salt Tablets",
+      "category": "Consumables & Accessories",
+      "short": "High-purity compressed salt tablets for softener brine regeneration.",
+      "description": "Compressed high-purity salt tablets dissolve cleanly for softener brine regeneration, keeping ion-exchange resin at full capacity without bridging or mush in the brine tank.",
+      "specs": [
+        {
+          "label": "Composition",
+          "value": "High-purity NaCl"
+        },
+        {
+          "label": "Form",
+          "value": "Compressed tablets"
+        },
+        {
+          "label": "Purity",
+          "value": "Low insolubles"
+        },
+        {
+          "label": "Packaging",
+          "value": "Bagged"
+        }
+      ],
+      "applications": [
+        "Softener regeneration",
+        "Brine tank refills"
+      ],
+      "related": [
+        "brine-tanks",
+        "softening-systems",
+        "resin-carbon"
+      ],
+      "image": "/uploads/products/salt-tablets.jpg"
+    },
+    {
+      "slug": "chlorine-test-tablets",
+      "name": "Chlorine Test Tablets (DPD)",
+      "category": "Consumables & Accessories",
+      "short": "Lovibond DPD tablets for measuring free and total chlorine.",
+      "description": "DPD reagent tablets (Lovibond) measure free and total chlorine by color comparison — a fast, reliable check of disinfection level in treated and distributed water.",
+      "specs": [
+        {
+          "label": "Reagents",
+          "value": "DPD No.1 (free) / No.3 (total)"
+        },
+        {
+          "label": "Form",
+          "value": "Tablet reagents"
+        },
+        {
+          "label": "Method",
+          "value": "Comparator / photometer"
+        },
+        {
+          "label": "Brand",
+          "value": "Lovibond"
+        }
+      ],
+      "applications": [
+        "Chlorine monitoring",
+        "Disinfection control",
+        "Drinking & pool water"
+      ],
+      "related": [
+        "ph-orp-meters",
+        "hardness-test-kit",
+        "dosing-pumps"
+      ],
+      "image": "/uploads/products/chlorine-test-tablets.jpg"
+    },
+    {
+      "slug": "hardness-test-kit",
+      "name": "Water Hardness Test Kit",
+      "category": "Consumables & Accessories",
+      "short": "Drop-titration kit to measure water hardness quickly on-site.",
+      "description": "A simple drop-titration test kit measures total hardness on-site in minutes — used to verify softener performance and decide when regeneration is due.",
+      "specs": [
+        {
+          "label": "Method",
+          "value": "Drop-count titration"
+        },
+        {
+          "label": "Parameter",
+          "value": "Total hardness"
+        },
+        {
+          "label": "Format",
+          "value": "Portable kit"
+        },
+        {
+          "label": "Result",
+          "value": "On-site in minutes"
+        }
+      ],
+      "applications": [
+        "Softener checks",
+        "Feed water testing",
+        "Field analysis"
+      ],
+      "related": [
+        "chlorine-test-tablets",
+        "ph-orp-meters",
+        "softening-systems"
+      ],
+      "image": "/uploads/products/hardness-test-kit.jpg"
+    },
+    {
+      "slug": "brine-tanks",
+      "name": "Brine / Salt Tanks (150 L)",
+      "category": "Consumables & Accessories",
+      "short": "150 L brine tanks with brine well and safety float for softener systems.",
+      "description": "Brine tanks store salt and prepare the brine solution used to regenerate softener resin. Supplied with a brine well and safety float valve; 150 L and other capacities available.",
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "150 L (others available)"
+        },
+        {
+          "label": "Material",
+          "value": "Polyethylene"
+        },
+        {
+          "label": "Fittings",
+          "value": "Brine well + safety valve"
+        },
+        {
+          "label": "Use",
+          "value": "Softener regeneration"
+        }
+      ],
+      "applications": [
+        "Softener regeneration",
+        "Salt storage"
+      ],
+      "related": [
+        "salt-tablets",
+        "softening-systems",
+        "control-valves"
+      ],
+      "image": "/uploads/products/brine-tanks.jpg"
+    }
+  ]
+}

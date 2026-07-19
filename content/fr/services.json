@@ -1,0 +1,833 @@
+{
+  "hero": {
+    "eyebrow": "Services",
+    "title": "Des services complets d'ingénierie de l'eau",
+    "text": "Des systèmes membranaires aux stations d'épuration complètes, de l'automatisation à la maintenance — un seul partenaire pour tout le cycle de l'eau."
+  },
+  "categories": [
+    "Systèmes membranaires",
+    "Filtration & conditionnement",
+    "Épuration",
+    "Désinfection & dosage",
+    "Mécanique & MEP",
+    "Digital & support"
+  ],
+  "items": [
+    {
+      "title": "Osmose inverse",
+      "category": "Systèmes membranaires",
+      "short": "Systèmes RO à haut rendement pour dessalement d'eau saumâtre et de mer, de 1 m³/j à l'échelle municipale.",
+      "overview": "L'osmose inverse force l'eau à travers des membranes semi-perméables sous haute pression, rejetant jusqu'à 99,7 % des sels dissous, des matières organiques et des micro-organismes. Nous concevons des chaînes OI complètes — prétraitement, récupération d'énergie, systèmes CIP et automate — dimensionnées d'après l'analyse de votre eau brute pour maximiser le taux de conversion et la durée de vie des membranes.",
+      "applications": [
+        "Production d'eau potable",
+        "Eau d'alimentation de chaudière",
+        "Eau de procédé agroalimentaire",
+        "Prétraitement d'eau purifiée pharmaceutique",
+        "Dessalement d'eau de mer et saumâtre"
+      ],
+      "advantages": [
+        "Jusqu'à 99,7 % de rejet des sels",
+        "Conception modulaire sur châssis",
+        "Options de récupération d'énergie pour l'OI mer",
+        "Fonctionnement entièrement automatisé avec supervision à distance",
+        "Conçu à partir de votre analyse d'eau réelle"
+      ],
+      "faqs": [
+        {
+          "q": "Quel taux de conversion puis-je attendre ?",
+          "a": "Les systèmes en eau saumâtre atteignent typiquement 70–85 % de conversion ; les systèmes en eau de mer 40–50 %. Les valeurs réelles dépendent du TDS d'alimentation, de la température et du potentiel d'entartrage — nous modélisons chaque cas avec un logiciel de projection."
+        },
+        {
+          "q": "Quelle est la durée de vie des membranes OI ?",
+          "a": "Avec un prétraitement correct et une pratique CIP rigoureuse, 3 à 7 ans est la norme. Un mauvais prétraitement est la première cause de remplacement prématuré, c'est pourquoi nous concevons toute la chaîne, pas seulement le châssis OI."
+        },
+        {
+          "q": "Une station OI peut-elle fonctionner sans surveillance ?",
+          "a": "Oui. Nos systèmes intègrent rinçage automatique, dérivation du perméat, alertes CIP et report d'alarme, et peuvent être supervisés entièrement via SCADA ou un tableau de bord mobile."
+        }
+      ]
+    },
+    {
+      "title": "Ultrafiltration",
+      "category": "Systèmes membranaires",
+      "short": "Membranes UF à fibres creuses éliminant matières en suspension, bactéries et virus jusqu'à 0,02 micron.",
+      "overview": "L'ultrafiltration est une barrière membranaire sous pression qui élimine physiquement la turbidité, les colloïdes, les bactéries et la plupart des virus sans produits chimiques. C'est le remplacement moderne de la filtration sur média en amont d'une OI, et une étape de traitement complète pour les eaux de surface, la réutilisation des eaux grises et la séparation industrielle.",
+      "applications": [
+        "Prétraitement d'OI",
+        "Traitement d'eaux de surface et de forage",
+        "Réutilisation d'eaux grises et d'effluents",
+        "Appoint de tours aéroréfrigérantes",
+        "Clarification de jus et de produits laitiers"
+      ],
+      "advantages": [
+        "Barrière absolue jusqu'à 0,02 µm",
+        "Qualité de sortie constante malgré les pics d'entrée",
+        "Rétrolavage et nettoyage CEB automatiques",
+        "Encombrement réduit vs filtres à média",
+        "Faible consommation de produits chimiques"
+      ],
+      "faqs": [
+        {
+          "q": "UF ou filtration sur média avant une OI ?",
+          "a": "L'UF garantit un SDI < 3 en continu même avec une eau brute variable, allongeant considérablement la vie des membranes OI. Les filtres à média coûtent moins cher à l'achat mais ne peuvent garantir cette qualité lors des pics de turbidité."
+        },
+        {
+          "q": "À quelle fréquence les membranes UF sont-elles rétrolavées ?",
+          "a": "Typiquement toutes les 20 à 60 minutes pendant 30 à 60 secondes, en automatique complet. Le rétrolavage chimiquement assisté a lieu quotidiennement à hebdomadairement selon l'eau brute."
+        },
+        {
+          "q": "Quelle est la durée de vie typique d'une membrane ?",
+          "a": "5 à 10 ans pour les modules fibres creuses PVDF exploités dans les flux de conception et nettoyés selon le programme."
+        }
+      ]
+    },
+    {
+      "title": "Nanofiltration",
+      "category": "Systèmes membranaires",
+      "short": "Adoucissement membranaire sélectif et élimination des organiques — entre l'UF et l'osmose inverse.",
+      "overview": "Les membranes de nanofiltration rejettent les ions divalents (dureté, sulfates) et les molécules organiques tout en laissant passer une partie des sels monovalents, à une pression inférieure à l'OI. La NF est idéale lorsqu'un adoucissement, une élimination de couleur ou une déminéralisation partielle est requise sans dessalement complet.",
+      "applications": [
+        "Adoucissement membranaire",
+        "Élimination de couleur et de COT des eaux de surface",
+        "Élimination des sulfates",
+        "Concentration de lactosérum et de colorants",
+        "Réduction des micropolluants"
+      ],
+      "advantages": [
+        "Énergie inférieure à l'OI",
+        "Conserve un équilibre minéral bénéfique",
+        "Excellent rejet des matières organiques et de la couleur",
+        "Alternative d'adoucissement sans produits chimiques",
+        "Conceptions à haut taux de conversion"
+      ],
+      "faqs": [
+        {
+          "q": "Quand la NF est-elle préférable à l'OI ?",
+          "a": "Lorsque vous devez éliminer dureté, couleur ou matières organiques mais que l'élimination totale des sels est inutile voire indésirable — la NF fonctionne à plus basse pression et conserve une partie des minéraux dans l'eau produite."
+        },
+        {
+          "q": "La NF peut-elle remplacer un adoucisseur classique ?",
+          "a": "Oui, pour de nombreuses applications. La NF élimine la dureté sans régénération au sel ni rejet de saumure, même si l'investissement initial est supérieur à l'échange d'ions."
+        },
+        {
+          "q": "À quelles pressions fonctionnent les systèmes NF ?",
+          "a": "Typiquement 5 à 15 bar selon la chimie de l'eau et le taux de conversion — environ la moitié d'une OI saumâtre équivalente."
+        }
+      ]
+    },
+    {
+      "title": "Adoucissement de l'eau",
+      "category": "Filtration & conditionnement",
+      "short": "Adoucisseurs à échange d'ions éliminant la dureté entartrante pour chaudières, refroidissement et process.",
+      "overview": "Les adoucisseurs à échange d'ions remplacent le calcium et le magnésium par du sodium lors du passage de l'eau sur une résine cationique, empêchant l'entartrage des chaudières, échangeurs, circuits de refroidissement et membranes OI. Nous fournissons des configurations simplex, duplex et triplex avec régénération à la saumure entièrement automatique.",
+      "applications": [
+        "Eau d'alimentation de chaudière",
+        "Appoint de tours aéroréfrigérantes",
+        "Prétraitement d'OI",
+        "Blanchisseries et bâtiments tertiaires",
+        "Transformation alimentaire"
+      ],
+      "advantages": [
+        "Dureté de sortie quasi nulle (< 1 ppm en CaCO₃)",
+        "Conceptions duplex pour de l'eau adoucie 24h/24",
+        "Régénération automatique volumétrique",
+        "Faible coût d'exploitation",
+        "Technologie éprouvée et robuste"
+      ],
+      "faqs": [
+        {
+          "q": "Comment choisit-on la capacité d'un adoucisseur ?",
+          "a": "À partir de la dureté d'entrée, de la consommation journalière et de l'autonomie requise entre régénérations. Nous dimensionnons le volume de résine et le poste de saumure sur la base d'une analyse d'eau réelle, jamais de règles empiriques."
+        },
+        {
+          "q": "Duplex ou simplex ?",
+          "a": "Les systèmes duplex (deux colonnes alternées) fournissent de l'eau adoucie sans interruption pendant la régénération et sont la norme pour les chaudières et tout procédé fonctionnant 24h/24."
+        },
+        {
+          "q": "Quelle quantité de sel consomme une régénération ?",
+          "a": "Typiquement 100 à 160 g de sel par litre de résine et par régénération. Les conceptions haute efficacité et la récupération de saumure réduisent nettement ce chiffre."
+        }
+      ]
+    },
+    {
+      "title": "Filtration sur charbon actif",
+      "category": "Filtration & conditionnement",
+      "short": "Élimination du chlore, du goût, des odeurs et des organiques par adsorption sur charbon actif.",
+      "overview": "Les filtres à charbon actif adsorbent le chlore libre, les chloramines, les composés organiques, le goût et les odeurs. Ils constituent une protection indispensable pour les membranes OI et les résines échangeuses d'ions sensibles au chlore, et une étape d'affinage clé du traitement d'eau potable.",
+      "applications": [
+        "Déchloration avant OI",
+        "Amélioration du goût et de l'odeur",
+        "Réduction des matières organiques et des THM",
+        "Eau de procédé pour boissons",
+        "Prétraitement de boucles pharmaceutiques"
+      ],
+      "advantages": [
+        "Élimination complète du chlore libre",
+        "Protège les membranes et résines en aval",
+        "Conceptions à rétrolavage automatique",
+        "Plusieurs qualités de média selon les polluants visés",
+        "Médias de qualité NSF disponibles"
+      ],
+      "faqs": [
+        {
+          "q": "À quelle fréquence remplacer le charbon ?",
+          "a": "Typiquement tous les 12 à 36 mois, selon la charge en chlore et en matières organiques. Nous suivons la percée par des tests réguliers et remplaçons avant tout dommage en aval."
+        },
+        {
+          "q": "Le charbon élimine-t-il les chloramines ?",
+          "a": "Le CAG standard les élimine lentement ; le charbon catalytique est conçu pour détruire les chloramines et c'est ce que nous prescrivons en leur présence."
+        },
+        {
+          "q": "Des bactéries peuvent-elles se développer dans un lit de charbon ?",
+          "a": "Oui — le charbon élimine le résiduel de chlore, les lits doivent donc être rétrolavés régulièrement et peuvent être désinfectés à l'eau chaude ou à la vapeur dans les conceptions hygiéniques."
+        }
+      ]
+    },
+    {
+      "title": "Filtration sur sable & multimédia",
+      "category": "Filtration & conditionnement",
+      "short": "Filtres à média sous pression éliminant matières en suspension et turbidité jusqu'à 10–20 microns.",
+      "overview": "Les filtres à média sous pression utilisent des couches granulométriques d'anthracite, de sable et de gravier support pour capter les matières en suspension par filtration en profondeur. Ils constituent le premier étage de référence de la plupart des stations, protégeant les équipements aval du colmatage et de l'abrasion.",
+      "applications": [
+        "Clarification d'eaux de forage et de surface",
+        "Prétraitement d'OI et d'adoucisseurs",
+        "Filtration en dérivation d'eau de refroidissement",
+        "Piscines et systèmes d'irrigation",
+        "Préfiltration rétrolavable partout"
+      ],
+      "advantages": [
+        "Élimination robuste et économique des solides",
+        "Rétrolavage automatique sur temps ou ΔP",
+        "Bouteilles acier ou composite, toutes capacités",
+        "Lits multicouches pour un seuil plus fin",
+        "Des décennies de durée de vie"
+      ],
+      "faqs": [
+        {
+          "q": "Quelle taille de particules retient un filtre multicouche ?",
+          "a": "Un lit multicouche bien conçu capte les solides jusqu'à environ 10–20 µm ; avec un dosage de coagulant en amont, l'élimination effective descend nettement plus bas."
+        },
+        {
+          "q": "Comment le rétrolavage est-il déclenché ?",
+          "a": "Par la perte de charge à travers le lit, le temps écoulé ou le volume — au premier des trois atteint. Le rétrolavage utilise de l'eau filtrée et dure environ 10 à 15 minutes."
+        },
+        {
+          "q": "Filtre à sable ou UF ?",
+          "a": "La filtration sur média est économique et robuste pour des eaux stables ; l'UF apporte une barrière absolue et un SDI constant pour le prétraitement membranaire. Nous combinons souvent les deux."
+        }
+      ]
+    },
+    {
+      "title": "Élimination du fer & manganèse",
+      "category": "Filtration & conditionnement",
+      "short": "Filtres d'oxydation catalytique éliminant fer, manganèse et sulfure d'hydrogène de l'eau de forage.",
+      "overview": "Le fer et le manganèse dissous tachent les installations, colmatent les membranes et ruinent la qualité du produit. Nos systèmes oxydent les métaux dissous à l'air, au chlore ou au permanganate et retiennent le précipité sur des lits de média catalytique conçus pour la chimie spécifique de votre eau.",
+      "applications": [
+        "Traitement d'eau de forage",
+        "Usines agroalimentaires sur eau souterraine",
+        "Prétraitement chaudière et refroidissement",
+        "Hôtels et complexes sur forage privé",
+        "Réseaux communaux sur nappe"
+      ],
+      "advantages": [
+        "Fer et manganèse sous 0,05 ppm",
+        "Média catalytique à longue durée de vie",
+        "Élimination combinée des odeurs d'H₂S",
+        "Fonctionnement à rétrolavage automatique",
+        "Conçu d'après l'analyse en laboratoire de votre forage"
+      ],
+      "faqs": [
+        {
+          "q": "Pourquoi mon eau tache-t-elle tout en orange ?",
+          "a": "Le fer ferreux dissous s'oxyde au contact de l'air et forme des particules de rouille. Même 0,3 ppm provoque des taches visibles — nos systèmes réduisent le fer sous les seuils de coloration détectables."
+        },
+        {
+          "q": "Quelle méthode d'oxydation est utilisée ?",
+          "a": "L'injection d'air convient aux teneurs modérées en fer ; le dosage de chlore ou de permanganate traite les fortes teneurs en fer, le manganèse et l'H₂S. Le choix du média découle de celui de l'oxydant."
+        },
+        {
+          "q": "Un adoucisseur élimine-t-il le fer ?",
+          "a": "Seulement en faibles quantités, et le fer empoisonne progressivement la résine. Une déferrisation dédiée en amont de l'adoucisseur est la solution d'ingénierie correcte."
+        }
+      ]
+    },
+    {
+      "title": "Déminéralisation (DI)",
+      "category": "Systèmes membranaires",
+      "short": "Échange d'ions à lits séparés et mixtes produisant une eau haute pureté jusqu'à 18,2 MΩ·cm.",
+      "overview": "La déminéralisation élimine la quasi-totalité des ions dissous par des résines échangeuses cationiques et anioniques, produisant une eau de haute pureté pour chaudières, laboratoires, pharmacie et électronique. Nous concevons des configurations à lits séparés, lit mélangé et finition, autonomes ou en aval d'une OI.",
+      "applications": [
+        "Alimentation de chaudières haute pression",
+        "Eau d'appoint de centrale électrique",
+        "Eau de laboratoire et pharmaceutique",
+        "Électronique et traitement de surface",
+        "Fabrication de batteries et de verre"
+      ],
+      "advantages": [
+        "Conductivité < 0,1 µS/cm atteignable",
+        "Les conceptions hybrides OI + lit mélangé réduisent la consommation chimique",
+        "Séquences de régénération automatiques",
+        "Élimination de la silice pour vapeur qualité turbine",
+        "Service d'échange de bouteilles disponible"
+      ],
+      "faqs": [
+        {
+          "q": "OI + EDI ou déminéralisation par échange d'ions ?",
+          "a": "Pour un besoin continu de haute pureté, l'OI suivie d'EDI supprime totalement les produits de régénération. L'échange d'ions classique reste économique pour des usages intermittents ou de faible débit."
+        },
+        {
+          "q": "Quelle pureté atteint un lit mélangé ?",
+          "a": "Jusqu'à 0,055 µS/cm (18,2 MΩ·cm) avec une silice < 5 ppb — adapté aux applications de laboratoire et de production électrique les plus exigeantes."
+        },
+        {
+          "q": "Comment les résines sont-elles régénérées ?",
+          "a": "La résine cationique à l'acide chlorhydrique ou sulfurique, la résine anionique à la soude, selon des séquences automatisées avec neutralisation complète des effluents de régénération."
+        }
+      ]
+    },
+    {
+      "title": "Systèmes EDI",
+      "category": "Systèmes membranaires",
+      "short": "Électrodéionisation sans produits chimiques affinant le perméat RO en qualité ultrapure en continu.",
+      "overview": "L'électrodéionisation associe résine échangeuse d'ions, membranes sélectives et champ continu pour produire en continu de l'eau ultrapure sans régénération chimique. Alimentée en perméat d'OI, l'EDI délivre une eau à 16–18 MΩ·cm pour la production électrique, la pharmacie et la microélectronique.",
+      "applications": [
+        "Appoint de chaudière de centrale",
+        "Prétraitement d'eau PPI pharmaceutique",
+        "Eau ultrapure pour semi-conducteurs",
+        "Systèmes d'eau de laboratoire",
+        "Alimentation d'électrolyse d'hydrogène"
+      ],
+      "advantages": [
+        "Aucun produit chimique de régénération",
+        "Pureté continue en régime établi",
+        "Faible encombrement, empilements modulaires",
+        "Coût d'exploitation réduit après OI",
+        "Performance prévisible et sans dérive"
+      ],
+      "faqs": [
+        {
+          "q": "Quelle eau d'alimentation exige l'EDI ?",
+          "a": "Du perméat d'OI avec une dureté < 1 ppm, un CO₂ < 5 ppm et une silice < 1 ppm. Nous concevons l'OI amont (souvent en double passe) précisément pour respecter les specs d'alimentation EDI."
+        },
+        {
+          "q": "Quelle pureté délivre l'EDI ?",
+          "a": "Typiquement une résistivité de 16 à 18,2 MΩ·cm avec plus de 99 % d'élimination de la silice et du bore lorsqu'elle est correctement alimentée."
+        },
+        {
+          "q": "Quelle est la durée de vie d'un empilement EDI ?",
+          "a": "7 à 10 ans couramment avec une qualité d'alimentation correcte — la cause dominante de défaillance est l'entartrage par la dureté suite à un incident amont, ce contre quoi nos conceptions prémunissent."
+        }
+      ]
+    },
+    {
+      "title": "Épuration des eaux usées",
+      "category": "Épuration",
+      "short": "Stations complètes d'épuration industrielle et municipale — biologique, physico-chimique et réutilisation.",
+      "overview": "Nous concevons des stations d'épuration complètes : dégrillage, homogénéisation, traitement physico-chimique, procédés biologiques (MBR, MBBR, SBR, boues activées), clarification, traitement des boues et affinage tertiaire pour la conformité au rejet ou la réutilisation totale.",
+      "applications": [
+        "Traitement d'effluents industriels",
+        "Stations d'épuration communales",
+        "Flux à forte DCO de l'agroalimentaire",
+        "STEP d'hôtels et de complexes",
+        "Schémas de rejet zéro liquide"
+      ],
+      "advantages": [
+        "Conformité de rejet garantie",
+        "Options d'effluent de qualité réutilisable",
+        "Conceptions compactes préfabriquées ou en génie civil",
+        "Périmètre complet de gestion des boues",
+        "Contrats d'exploitation et de maintenance"
+      ],
+      "faqs": [
+        {
+          "q": "Les eaux usées traitées peuvent-elles être réutilisées ?",
+          "a": "Oui — avec un MBR ou un affinage tertiaire UF/OI, l'effluent atteint une qualité irrigation, tour de refroidissement voire procédé, réduisant fortement le coût de l'eau douce."
+        },
+        {
+          "q": "Quel procédé biologique convient à ma station ?",
+          "a": "MBR pour la réutilisation et les emprises réduites, MBBR pour les mises à niveau et les charges de choc, SBR pour des usages petits à moyens flexibles. Nous choisissons selon votre profil de charge, l'espace et les objectifs de rejet."
+        },
+        {
+          "q": "Exploitez-vous les stations que vous construisez ?",
+          "a": "Oui. Nous proposons des contrats d'exploitation-maintenance complets incluant personnel, réactifs, évacuation des boues, rapports de conformité et garanties de performance."
+        }
+      ]
+    },
+    {
+      "title": "MBR — Bioréacteur à membrane",
+      "category": "Épuration",
+      "short": "Traitement biologique avec séparation membranaire — un effluent réutilisable dans un minimum d'emprise.",
+      "overview": "Les bioréacteurs à membranes associent la biologie des boues activées à des membranes UF immergées, supprimant totalement les clarificateurs. Les stations MBR fonctionnent à forte concentration de biomasse, occupent une fraction de l'emprise conventionnelle et délivrent directement un effluent désinfecté, prêt à la réutilisation.",
+      "applications": [
+        "Projets de réutilisation d'eau",
+        "Hôtels, centres commerciaux et résidences",
+        "Sites industriels contraints en espace",
+        "Mises à niveau dans des bassins existants",
+        "Effluents agroalimentaires très chargés"
+      ],
+      "advantages": [
+        "Turbidité d'effluent < 1 NTU, pratiquement sans bactéries",
+        "Emprise réduite de 50 à 70 % vs conventionnel",
+        "Pas de clarificateur, pas de foisonnement des boues",
+        "Alimentation directe d'une OI pour réutilisation totale",
+        "Stable malgré les variations de charge"
+      ],
+      "faqs": [
+        {
+          "q": "Quelle qualité d'effluent produit un MBR ?",
+          "a": "Typiquement DBO < 5 mg/L, MES < 1 mg/L et élimination quasi complète des bactéries — adapté à la réutilisation en irrigation et en chasses d'eau sans filtration supplémentaire."
+        },
+        {
+          "q": "Comment nettoie-t-on les membranes MBR ?",
+          "a": "Décolmatage à l'air en continu plus nettoyages de maintenance périodiques à l'hypochlorite et à l'acide citrique, le tout automatisé. Les nettoyages de récupération ont lieu une à deux fois par an."
+        },
+        {
+          "q": "Un MBR coûte-t-il cher à exploiter ?",
+          "a": "L'énergie est modérément supérieure au conventionnel du fait de l'aération membranaire, mais les économies d'emprise, de clarificateurs et d'eau réutilisée dominent généralement le coût global."
+        }
+      ]
+    },
+    {
+      "title": "MBBR — Réacteur à lit mobile",
+      "category": "Épuration",
+      "short": "Supports à biofilm pour un traitement biologique compact et robuste et des mises à niveau simples.",
+      "overview": "Le MBBR développe la biomasse sur des milliers de supports plastiques protégés maintenus en mouvement par l'aération, concentrant une forte capacité de traitement dans de petits bassins sans recirculation de boues. Il résiste exceptionnellement aux charges de choc et convient idéalement à la mise à niveau de stations surchargées dans les volumes existants.",
+      "applications": [
+        "Mise à niveau de stations à boues activées surchargées",
+        "Effluents de transformation alimentaire",
+        "STEP compactes préfabriquées",
+        "Étages de nitrification additionnels",
+        "Effluents papetiers et pétrochimiques"
+      ],
+      "advantages": [
+        "Procédé à biofilm résistant aux charges de choc",
+        "Aucun système de recirculation des boues",
+        "Mise à niveau dans les bassins existants",
+        "Exploitation simple, supervision minimale",
+        "Nitrification stable par temps froid"
+      ],
+      "faqs": [
+        {
+          "q": "En quoi le MBBR diffère-t-il des boues activées ?",
+          "a": "La biomasse vit sur des supports plutôt qu'en suspension : ni pompage de recirculation ni contrôle des MES ne sont nécessaires, et la biologie résiste bien mieux au lessivage et aux chocs toxiques."
+        },
+        {
+          "q": "Le MBBR peut-il mettre à niveau ma station existante ?",
+          "a": "Oui — ajouter des supports dans les bassins d'aération existants peut doubler ou tripler la capacité sans génie civil, l'une des mises à niveau les plus rentables qui soient."
+        },
+        {
+          "q": "Quel taux de remplissage en supports est utilisé ?",
+          "a": "Typiquement 30 à 67 % du volume du bassin, calculé d'après la charge organique et les rendements d'élimination visés."
+        }
+      ]
+    },
+    {
+      "title": "SBR — Réacteur biologique séquentiel",
+      "category": "Épuration",
+      "short": "Traitement séquencé remplir / réagir / décanter / vidanger — flexible, économique, en cuve unique.",
+      "overview": "Le SBR réalise successivement homogénéisation, aération, décantation et soutirage dans un seul bassin selon un cycle programmé, supprimant les clarificateurs séparés. Sa commande par cycles s'adapte aisément aux débits variables, ce qui en fait un favori des collectivités et des industries à charges fluctuantes.",
+      "applications": [
+        "Stations communales petites à moyennes",
+        "Installations saisonnières (complexes, campus)",
+        "Rejets industriels par bâchées",
+        "Élimination des nutriments",
+        "Traitement de lixiviats de décharge"
+      ],
+      "advantages": [
+        "Simplicité d'un bassin unique, sans clarificateur",
+        "Absorbe de larges variations de débit par réglage du cycle",
+        "Excellente élimination de l'azote et du phosphore",
+        "Coût de génie civil inférieur aux stations continues",
+        "Cycles entièrement automatisés par automate"
+      ],
+      "faqs": [
+        {
+          "q": "Comment un SBR gère-t-il les débits de pointe ?",
+          "a": "Les durées de cycle et le nombre de bassins en parallèle s'ajustent automatiquement au débit ; les cycles d'orage raccourcissent l'aération pour absorber les volumes de pointe tout en maintenant le traitement."
+        },
+        {
+          "q": "Le SBR est-il performant en élimination des nutriments ?",
+          "a": "Excellent — des phases anoxiques et anaérobies sont programmées dans le cycle, permettant une élimination biologique de l'azote et du phosphore sans bassins supplémentaires."
+        },
+        {
+          "q": "Quelle supervision demande un SBR ?",
+          "a": "Minimale : l'automate gère toutes les séquences. Les contrôles quotidiens, l'extraction régulière des boues et l'étalonnage des instruments constituent l'essentiel des tâches."
+        }
+      ]
+    },
+    {
+      "title": "DAF — Flottation à air dissous",
+      "category": "Épuration",
+      "short": "Flottation à micro-bulles éliminant graisses, huiles et matières en suspension des effluents.",
+      "overview": "La flottation à air dissous sature un flux de recirculation en air sous pression puis le détend dans l'influent, formant des microbulles qui font remonter solides, graisses et huiles en surface pour raclage. Avec un conditionnement chimique, la DAF élimine l'essentiel des MES, des graisses et de la DCO associée en amont du traitement biologique.",
+      "applications": [
+        "Effluents agroalimentaires (laiterie, viande, huiles)",
+        "Abattoirs et transformation du poisson",
+        "Eaux huileuses pétrochimiques",
+        "Eaux blanches de papeterie",
+        "Prétraitement avant étages biologiques"
+      ],
+      "advantages": [
+        "Plus de 90 % d'élimination des MES et des graisses avec coagulation",
+        "Protège et décharge la biologie aval",
+        "Emprise compacte vs décantation",
+        "Boues flottées épaisses réduisant le coût d'élimination",
+        "Construction inox ou acier revêtu"
+      ],
+      "faqs": [
+        {
+          "q": "Quand une DAF est-elle nécessaire ?",
+          "a": "Dès que l'effluent contient des graisses, huiles ou solides légers qui décantent mal — typique des industries agroalimentaires — la DAF est le traitement primaire de référence."
+        },
+        {
+          "q": "La DAF nécessite-t-elle des produits chimiques ?",
+          "a": "Le dosage de coagulant et de floculant améliore considérablement l'élimination et est inclus dans la plupart des conceptions ; certains usages sur eaux huileuses fonctionnent sans produits chimiques."
+        },
+        {
+          "q": "Que contiennent les boues flottées ?",
+          "a": "Des graisses et solides concentrés à 3–6 % de siccité, valorisables en déshydratation, équarrissage ou méthanisation selon l'industrie."
+        }
+      ]
+    },
+    {
+      "title": "Systèmes de dosage chimique",
+      "category": "Désinfection & dosage",
+      "short": "Skids de dosage de précision pour antitartre, coagulant, correction de pH, chloration et plus.",
+      "overview": "Un dosage chimique précis est le socle de tout procédé de traitement. Nous construisons des postes de dosage complets — bacs, pompes doseuses, colonnes d'étalonnage, agitateurs, instrumentation de niveau et de débit — avec régulation proportionnelle ou en boucle fermée intégrée à l'automatisme de votre station.",
+      "applications": [
+        "Dosage d'antitartre et de bisulfite pour OI",
+        "Coagulant / floculant pour clarification",
+        "Correction de pH (acide / soude)",
+        "Chloration et déchloration",
+        "Conditionnement d'eau de chaudière et de refroidissement"
+      ],
+      "advantages": [
+        "Boucle proportionnelle au débit ou pilotée par capteur",
+        "Configurations de pompes marche/secours",
+        "Matériaux résistants aux produits chimiques de bout en bout",
+        "Bacs de rétention et douches de sécurité selon les normes",
+        "Châssis préassemblés et testés"
+      ],
+      "faqs": [
+        {
+          "q": "Comment le taux de dosage est-il régulé ?",
+          "a": "Soit proportionnellement à un signal de débit, soit en boucle fermée depuis un analyseur (pH, ORP, chlore résiduel). Les deux schémas sont standard dans nos châssis pilotés par automate."
+        },
+        {
+          "q": "Quelle plage de réglage offrent les pompes doseuses ?",
+          "a": "Les pompes à membrane numériques modernes offrent jusqu'à 1000:1 de rangeabilité, en conservant leur précision sur des débits de station très variables."
+        },
+        {
+          "q": "Fournissez-vous aussi les produits chimiques ?",
+          "a": "Nous assurons les premiers remplissages à la mise en service et pouvons contractualiser l'approvisionnement continu en antitartres, coagulants et produits de nettoyage, avec des audits de performance périodiques."
+        }
+      ]
+    },
+    {
+      "title": "Stérilisation UV",
+      "category": "Désinfection & dosage",
+      "short": "Désinfection sans produits chimiques inactivant 99,99 % des bactéries, virus et protozoaires.",
+      "overview": "La lumière ultraviolette à 254 nm détruit l'ADN des micro-organismes en quelques secondes, désinfectant sans produits chimiques, sans altération du goût ni sous-produits. Nous dimensionnons des systèmes UV validés selon la dose (mJ/cm²), la transmittance et le débit, pour l'eau potable, les boucles de procédé et la désinfection d'effluents.",
+      "applications": [
+        "Désinfection d'eau potable et embouteillée",
+        "Boucles de procédé pharmaceutiques et alimentaires",
+        "Protection du perméat d'OI et des réservoirs",
+        "Désinfection d'effluents traités",
+        "Réduction du COT (185 nm) en boucles ultrapures"
+      ],
+      "advantages": [
+        "Inactivation 4 log (99,99 %) des pathogènes",
+        "Sans produits chimiques, sans sous-produits, sans changement de goût",
+        "Efficace contre les protozoaires résistants au chlore",
+        "Action instantanée, encombrement minimal",
+        "Réacteurs validés à dose surveillée"
+      ],
+      "faqs": [
+        {
+          "q": "Quelle dose UV me faut-il ?",
+          "a": "40 mJ/cm² est la référence pour la désinfection d'eau potable. Les usages pharmaceutiques et sur effluents sont dosés selon leurs objectifs de validation spécifiques."
+        },
+        {
+          "q": "À quelle fréquence remplace-t-on les lampes ?",
+          "a": "Toutes les 9 000 à 16 000 heures de fonctionnement (environ une fois par an), avec nettoyage des gaines quartz entre-temps. Les capteurs d'intensité alertent avant que la sortie ne passe sous la dose validée."
+        },
+        {
+          "q": "L'UV fonctionne-t-il en eau turbide ?",
+          "a": "La turbidité protège les micro-organismes de la lumière. L'eau doit d'abord être filtrée — nous vérifions la transmittance UV (UVT) et dimensionnons en conséquence."
+        }
+      ]
+    },
+    {
+      "title": "Systèmes d'ozone",
+      "category": "Désinfection & dosage",
+      "short": "Génération d'ozone sur site pour oxydation puissante, désinfection et contrôle goût / odeur.",
+      "overview": "L'ozone est le plus puissant oxydant utilisé industriellement, généré à la demande à partir d'oxygène. Il désinfecte, décompose les matières organiques, élimine couleur, goût, odeur, fer et manganèse, et ne laisse que de l'oxygène comme sous-produit. Nous livrons des systèmes complets : générateurs, cuves de contact, diffusion et destructeurs.",
+      "applications": [
+        "Désinfection et conservation de l'eau embouteillée",
+        "Élimination du goût, de l'odeur et de la couleur",
+        "Traitement sans produits chimiques des tours aéroréfrigérantes",
+        "Sanitation CIP et des surfaces alimentaires",
+        "Oxydation avancée des micropolluants"
+      ],
+      "advantages": [
+        "Oxydation 3000× plus rapide que le chlore",
+        "Aucun stockage de produits — généré sur site",
+        "Aucun sous-produit chloré",
+        "Oxydation simultanée du fer et du manganèse",
+        "Régulation automatique du résiduel"
+      ],
+      "faqs": [
+        {
+          "q": "L'ozone est-il sûr à exploiter ?",
+          "a": "Oui, s'il est correctement conçu : détecteurs d'ambiance, destructeurs de gaz résiduels et verrouillages font partie de chaque système que nous construisons, conformément aux normes d'exposition professionnelle."
+        },
+        {
+          "q": "Pourquoi ozoner l'eau embouteillée ?",
+          "a": "Un faible résiduel d'ozone désinfecte la bouteille et le bouchon au remplissage, puis redevient de l'oxygène en quelques heures — la méthode standard de l'industrie pour une eau embouteillée stable en rayon."
+        },
+        {
+          "q": "Ozone ou UV ?",
+          "a": "L'UV désinfecte à moindre coût ; l'ozone oxyde en plus les matières organiques, la couleur et les métaux et fournit un résiduel temporaire. Beaucoup d'installations haut de gamme utilisent les deux."
+        }
+      ]
+    },
+    {
+      "title": "Plomberie industrielle",
+      "category": "Mécanique & MEP",
+      "short": "Tuyauteries process, stations de pompage et réseaux utilitaires en acier, inox et thermoplastiques.",
+      "overview": "Notre division mécanique conçoit et installe des réseaux de tuyauterie industrielle complets — eau de procédé, air comprimé, vapeur, condensats et lignes chimiques — en acier au carbone, inox, PPR, PEHD et PVC-U, avec soudage certifié et dossier d'essais complet.",
+      "applications": [
+        "Réseaux d'utilités d'usine",
+        "Locaux de pompage et stations de transfert",
+        "Parcs de stockage et lignes chimiques",
+        "Tuyauterie de procédé inox hygiénique",
+        "Distribution d'eau chaude et de vapeur"
+      ],
+      "advantages": [
+        "Soudeurs et techniciens fusion certifiés",
+        "Cheminement 3D et isométriques livrés",
+        "Documentation d'épreuve hydraulique et de rinçage",
+        "Ingénierie du choix des matériaux",
+        "Clés en main avec notre périmètre traitement"
+      ],
+      "faqs": [
+        {
+          "q": "Quels matériaux de tuyauterie posez-vous ?",
+          "a": "Acier au carbone, inox 304/316 (soudage orbital hygiénique sur demande), PPR, PEHD, PVC-U/C et systèmes revêtus pour produits agressifs — choisis selon pression, température et fluide."
+        },
+        {
+          "q": "Assurez-vous la conception en plus de l'installation ?",
+          "a": "Oui — calculs hydrauliques, sélection de pompes, cheminement 3D, supports et contraintes sont produits en interne avant fabrication."
+        },
+        {
+          "q": "Pouvez-vous intervenir en site en exploitation ?",
+          "a": "La majorité de nos travaux de tuyauterie se font en installations vivantes. Nous planifions les piquages, les fenêtres d'arrêt et les permis de travail à chaud avec vos équipes d'exploitation."
+        }
+      ]
+    },
+    {
+      "title": "Systèmes CVC",
+      "category": "Mécanique & MEP",
+      "short": "Centrales d'eau glacée, ventilation et climatisation conçues avec votre infrastructure d'eau.",
+      "overview": "Nous livrons chauffage, ventilation et climatisation dans un périmètre CVC complet : centrales d'eau glacée, tours de refroidissement, centrales de traitement d'air, gaines et intégration GTB — avec une force particulière sur le côté eau du CVC, où notre expertise du traitement protège votre investissement.",
+      "applications": [
+        "Centrales d'eau glacée et tours aéroréfrigérantes",
+        "Ventilation et extraction industrielles",
+        "CVC de zones propres pour l'agroalimentaire et la pharmacie",
+        "Systèmes d'hôtels et de bâtiments tertiaires",
+        "Postes de traitement d'eau de condenseur"
+      ],
+      "advantages": [
+        "Un seul intervenant pour le CVC et le traitement d'eau",
+        "Expertise de la chimie de l'eau de refroidissement intégrée",
+        "Séquencement optimisé en énergie",
+        "Intégration GTB / SCADA",
+        "Mise en service et rapports d'équilibrage complets"
+      ],
+      "faqs": [
+        {
+          "q": "Pourquoi associer CVC et traitement d'eau ?",
+          "a": "Les tours aéroréfrigérantes et boucles d'eau glacée vivent ou meurent par la chimie de l'eau. En tant qu'ingénieurs de l'eau, nous concevons le traitement, la filtration et le dosage qui gardent les installations CVC efficaces et sans corrosion."
+        },
+        {
+          "q": "Rénovez-vous des installations existantes ?",
+          "a": "Oui — remplacement de groupes froids, réfection de tours, modernisation de pompes et de régulation avec un arrêt minimal sont des prestations de rénovation centrales."
+        },
+        {
+          "q": "Selon quelles normes concevez-vous ?",
+          "a": "Les recommandations ASHRAE et SMACNA, avec conformité aux codes locaux et documentation complète d'essais, de réglage et d'équilibrage à la remise."
+        }
+      ]
+    },
+    {
+      "title": "Systèmes anti-incendie",
+      "category": "Mécanique & MEP",
+      "short": "Locaux de pompage, réseaux de bornes et sprinklers conçus et posés aux normes NFPA.",
+      "overview": "Nous concevons et installons des systèmes de protection incendie complets — groupes de pompage, réseaux de bouches et de RIA, sprinklers et réserves d'eau incendie — dimensionnés selon les normes NFPA et coordonnés sans rupture avec les utilités et l'infrastructure de traitement du site.",
+      "applications": [
+        "Usines et entrepôts",
+        "Hôtels et bâtiments tertiaires",
+        "Zones de stockage de carburants et produits chimiques",
+        "Locaux de pompage avec groupes jockey/diesel",
+        "Bâches et réservoirs d'eau incendie"
+      ],
+      "advantages": [
+        "Conception hydraulique conforme NFPA",
+        "Locaux de pompage certifiés préfabriqués",
+        "Intégration aux réseaux d'eau du site",
+        "Accompagnement complet des approbations",
+        "Contrats d'essais et de maintenance"
+      ],
+      "faqs": [
+        {
+          "q": "Que comprend un local de pompage incendie ?",
+          "a": "Typiquement une pompe électrique de service, une pompe diesel de secours, une pompe jockey, les coffrets, le collecteur d'essai et la robinetterie — assemblés selon NFPA 20 et testés en présence du client avant remise."
+        },
+        {
+          "q": "Obtenez-vous les approbations de la protection civile ?",
+          "a": "Oui, nous préparons les notes de calcul et les plans pour dépôt auprès des autorités et assistons aux inspections jusqu'à l'approbation finale."
+        },
+        {
+          "q": "La réserve incendie peut-elle être partagée avec l'eau de procédé ?",
+          "a": "Les codes exigent une réserve incendie dédiée ; nous concevons des bâches combinées à volume incendie protégé là où la réglementation l'autorise, économisant place et coût."
+        }
+      ]
+    },
+    {
+      "title": "Maintenance & SAV",
+      "category": "Digital & support",
+      "short": "Contrats de maintenance préventive, pièces de rechange et intervention d'urgence 24/7 pour toute station.",
+      "overview": "Notre division service maintient les stations d'eau — les nôtres ou celles d'autrui — aux performances de conception. Maintenance préventive planifiée, nettoyage et remplacement de membranes, changements de résine, étalonnage, stock de pièces détachées et intervention d'urgence 24h/7j, le tout sous des engagements de service mesurables.",
+      "applications": [
+        "Contrats de maintenance annuels",
+        "CIP et remplacement de membranes",
+        "Renouvellement de médias et de résines",
+        "Étalonnage d'instruments",
+        "Intervention d'urgence sur panne"
+      ],
+      "advantages": [
+        "Ligne d'urgence 24h/7j",
+        "Délais d'intervention garantis",
+        "Indépendant des marques — nous intervenons sur tout",
+        "Stock de consommables et de pièces",
+        "Rapport de performance après chaque visite"
+      ],
+      "faqs": [
+        {
+          "q": "Intervenez-vous sur des stations que vous n'avez pas construites ?",
+          "a": "Oui — une grande part de nos contrats porte sur des installations tierces. Nous commençons par un audit d'état, puis proposons un programme de maintenance avec des références de performance."
+        },
+        {
+          "q": "Que comprend une visite préventive ?",
+          "a": "Relevé des données de performance, contrôle et étalonnage des instruments, inspection mécanique, revue des stocks de réactifs et rapport écrit avec recommandations — typiquement mensuelle ou trimestrielle."
+        },
+        {
+          "q": "Quelle est la rapidité d'intervention d'urgence ?",
+          "a": "Les clients sous contrat bénéficient de délais garantis, typiquement 4 à 24 heures selon la région, avec les pièces critiques réservées dans notre entrepôt."
+        }
+      ]
+    },
+    {
+      "title": "Automatisation & contrôle",
+      "category": "Digital & support",
+      "short": "Armoires PLC, instrumentation et contrôle intelligent transformant les stations en installations autonomes.",
+      "overview": "Nous concevons l'automatisation complète des infrastructures d'eau : philosophie de conduite, programmation d'automates, armoires de puissance, instrumentation de terrain et verrouillages de sécurité. Chaque système que nous livrons exécute ses séquences sans opérateur — rétrolavage, régénération, CIP, dosage — avec des IHM conviviales.",
+      "applications": [
+        "Systèmes de conduite de stations neuves",
+        "Modernisation d'installations anciennes",
+        "Mises à niveau d'instrumentation",
+        "Armoires de puissance et variateurs",
+        "Systèmes de verrouillage et de sécurité"
+      ],
+      "advantages": [
+        "Programmation automate et IHM en interne",
+        "Maîtrise des grandes plateformes (Siemens, AB, Schneider)",
+        "Code documenté et schémas de boucle",
+        "Régulation par variateur optimisant l'énergie",
+        "Accès d'assistance à distance"
+      ],
+      "faqs": [
+        {
+          "q": "Pouvez-vous automatiser une vieille station manuelle ?",
+          "a": "Oui — l'automatisation en rénovation avec instruments neufs, vannes motorisées et armoire automate est l'une de nos mises à niveau les plus demandées, généralement amortie par les économies de main-d'œuvre et de réactifs."
+        },
+        {
+          "q": "Quelles marques d'automates programmez-vous ?",
+          "a": "Siemens, Allen-Bradley et Schneider en standard ; d'autres sur demande. Vous recevez le code source commenté et la documentation complète."
+        },
+        {
+          "q": "Quelle instrumentation compte le plus ?",
+          "a": "Débit, pression, conductivité, pH et niveau constituent le socle ; ORP, turbidité et analyseurs de chlore suivent selon le procédé. Nous prescrivons des instruments de qualité industrielle en 4–20 mA ou numérique."
+        }
+      ]
+    },
+    {
+      "title": "SCADA & supervision à distance",
+      "category": "Digital & support",
+      "short": "Supervision globale, courbes de tendance, alarmes et accès distant sécurisé depuis tout appareil.",
+      "overview": "Nos solutions SCADA réunissent chaque pompe, vanne et capteur dans une seule image de supervision : synoptiques temps réel, historique de tendances, gestion d'alarmes, rapports d'arrêts et de consommation, avec accès VPN sécurisé depuis un poste ou un mobile. Les tableaux de bord cloud permettent aux responsables de suivre tous les sites sur un seul écran.",
+      "applications": [
+        "Supervision multi-sites",
+        "Surveillance de réseaux communaux",
+        "Report et escalade d'alarmes",
+        "Enregistrement et rapports réglementaires",
+        "Analyse des consommations d'énergie et de réactifs"
+      ],
+      "advantages": [
+        "Accès distant sécurisé depuis tout appareil",
+        "Historien avec tendances illimitées",
+        "Rapports de conformité automatisés",
+        "Analyse pour maintenance prédictive",
+        "Protocoles ouverts — sans dépendance fournisseur"
+      ],
+      "faqs": [
+        {
+          "q": "L'accès à distance est-il sécurisé ?",
+          "a": "L'accès passe par des tunnels VPN chiffrés avec comptes par rôle et journalisation d'audit ; les actions de commande peuvent être restreintes en lecture seule par utilisateur ou par site."
+        },
+        {
+          "q": "Le SCADA peut-il couvrir plusieurs sites ?",
+          "a": "Oui — notre architecture cloud agrège un nombre quelconque de stations dans un tableau de bord unique avec exploration par site, idéal pour les exploitants d'actifs répartis."
+        },
+        {
+          "q": "Quels rapports sont générés ?",
+          "a": "Production journalière, consommations, historique d'alarmes, temps de marche et rapports de conformité sont générés automatiquement, puis envoyés par e-mail ou exportés vers vos systèmes."
+        }
+      ]
+    },
+    {
+      "title": "Conseil en ingénierie",
+      "category": "Digital & support",
+      "short": "Études de faisabilité, audits de procédés, dépannage et assistance à maîtrise d'ouvrage.",
+      "overview": "Notre pratique de conseil met des ingénieurs procédés seniors à vos côtés : études de ressource en eau, faisabilité de traitement et choix de technologie, audits et optimisation de stations, diagnostic d'installations sous-performantes, dossiers d'appel d'offres et assistance à maîtrise d'ouvrage jusqu'à la construction.",
+      "applications": [
+        "Études de faisabilité et de choix technologique",
+        "Audits de performance de stations",
+        "Diagnostic et optimisation",
+        "Spécifications d'appel d'offres et analyse des offres",
+        "Assistance à maîtrise d'ouvrage / supervision"
+      ],
+      "advantages": [
+        "Recommandations indépendantes des fournisseurs",
+        "Expérience de terrain en ingénierie de stations",
+        "Capacité d'essais en laboratoire et en pilote",
+        "Modélisation du coût global de possession",
+        "Rapports clairs, prêts pour la décision"
+      ],
+      "faqs": [
+        {
+          "q": "Ma station sous-performe — par où commencez-vous ?",
+          "a": "Par les données : un audit structuré de l'eau brute, des instruments, des journaux d'exploitation et de l'état des équipements, identifiant généralement les causes racines en quelques jours et des gains rapides immédiatement."
+        },
+        {
+          "q": "Rédigez-vous les dossiers d'appel d'offres ?",
+          "a": "Oui — spécifications techniques complètes, fiches techniques, critères d'évaluation et pièces contractuelles, plus l'analyse des offres et l'assistance à la négociation."
+        },
+        {
+          "q": "Pouvez-vous réaliser un pilote avant que nous investissions ?",
+          "a": "Nous exploitons des unités pilotes pour les membranes, les médias et les procédés biologiques afin de dérisquer les conceptions à pleine échelle avec des données réelles issues de votre eau."
+        }
+      ]
+    }
+  ]
+}

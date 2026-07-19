@@ -1,0 +1,422 @@
+{
+  "hero": {
+    "eyebrow": "Water Treatment Technologies",
+    "title": "Learn How Water Is Treated",
+    "text": "Interactive, plain-language engineering education. Explore each technology, then walk through the full reverse osmosis process step by step."
+  },
+  "roDemo": {
+    "title": "Reverse Osmosis — Interactive Demonstration",
+    "intro": "Scroll to follow a drop of raw water through all fourteen stages of a complete RO plant — from the raw water tank to final distribution. Each stage animates as you reach it.",
+    "tdsBefore": 2400,
+    "tdsAfter": 18,
+    "stages": [
+      {
+        "id": "raw-water-tank",
+        "name": "Raw Water Tank",
+        "type": "tank",
+        "waterColor": "murky",
+        "description": "Every treatment plant starts with storage. The raw water tank buffers incoming water from wells, the sea or a city network so the plant sees a steady, controllable flow. Heavier sand and silt already begin settling here.",
+        "specs": [
+          { "label": "Typical volume", "value": "1 – 24 hrs of plant flow" },
+          { "label": "Material", "value": "GRP, PE, concrete or steel" },
+          { "label": "Level control", "value": "Float / ultrasonic transmitter" }
+        ],
+        "applications": ["Flow buffering", "Pre-settling", "Supply security"],
+        "benefits": ["Steady feed to pumps", "Rides out supply interruptions", "Allows pre-chlorination contact time"],
+        "maintenance": "Annual internal inspection and sediment cleanout; verify level instruments quarterly."
+      },
+      {
+        "id": "raw-water-pump",
+        "name": "Raw Water Pump",
+        "type": "pump",
+        "waterColor": "murky",
+        "description": "Centrifugal pumps push raw water through the pretreatment train at a controlled flow and pressure. Variable frequency drives adjust pump speed to exactly match plant demand, saving energy.",
+        "specs": [
+          { "label": "Type", "value": "Horizontal / vertical centrifugal" },
+          { "label": "Typical pressure", "value": "3 – 5 bar" },
+          { "label": "Control", "value": "VFD, duty / standby pairs" }
+        ],
+        "applications": ["Feed transfer", "Pretreatment driving pressure"],
+        "benefits": ["Stable flow to filters", "Energy-optimized with VFDs", "Redundancy with standby unit"],
+        "maintenance": "Check seals and vibration monthly; grease bearings and verify duty/standby changeover per schedule."
+      },
+      {
+        "id": "sand-filter",
+        "name": "Sand / Multimedia Filter",
+        "type": "filter",
+        "waterColor": "cloudy",
+        "description": "Water percolates through graded layers of anthracite, sand and gravel that trap suspended particles down to about 15 microns. This is depth filtration — dirt is captured throughout the bed, not just at the surface, and is flushed out during automatic backwash.",
+        "specs": [
+          { "label": "Cut-off", "value": "≈ 10 – 20 µm" },
+          { "label": "Filtration velocity", "value": "10 – 25 m/hr" },
+          { "label": "Backwash trigger", "value": "ΔP ≈ 0.8 – 1.0 bar or timer" }
+        ],
+        "applications": ["Turbidity removal", "Membrane protection", "General pretreatment"],
+        "benefits": ["Removes visible dirt & silt", "Protects everything downstream", "Self-cleaning by backwash"],
+        "maintenance": "Verify backwash expansion yearly; top up or replace media every 3–5 years."
+      },
+      {
+        "id": "carbon-filter",
+        "name": "Activated Carbon Filter",
+        "type": "filter",
+        "waterColor": "cloudy",
+        "description": "A bed of activated carbon adsorbs free chlorine, organic compounds, taste and odor. This step is critical: chlorine chemically destroys RO membranes, so it must be fully removed before water reaches them.",
+        "specs": [
+          { "label": "Media", "value": "GAC, 8×30 / 12×40 mesh" },
+          { "label": "Contact time (EBCT)", "value": "≥ 3 – 5 min" },
+          { "label": "Chlorine out", "value": "< 0.05 ppm" }
+        ],
+        "applications": ["Dechlorination", "Organics & odor removal"],
+        "benefits": ["Shields RO membranes from oxidation", "Improves taste and odor", "Reduces organic fouling"],
+        "maintenance": "Test outlet chlorine weekly; replace carbon every 12–36 months before breakthrough."
+      },
+      {
+        "id": "water-softener",
+        "name": "Water Softener",
+        "type": "softener",
+        "waterColor": "clearing",
+        "description": "Ion exchange resin swaps hardness minerals — calcium and magnesium — for sodium. Without softening, hardness would crystallize on the RO membrane surface as scale, choking flow. The resin is regenerated automatically with brine.",
+        "specs": [
+          { "label": "Resin", "value": "Strong acid cation (Na⁺ form)" },
+          { "label": "Output hardness", "value": "< 1 ppm as CaCO₃" },
+          { "label": "Regeneration", "value": "Automatic, volume-metered" }
+        ],
+        "applications": ["Scale prevention", "RO & boiler protection"],
+        "benefits": ["Stops membrane scaling", "Extends membrane life years", "Fully automatic operation"],
+        "maintenance": "Keep brine tank topped with salt; test outlet hardness weekly; replace resin every 5–8 years."
+      },
+      {
+        "id": "cartridge-filter",
+        "name": "5 Micron Cartridge Filter",
+        "type": "cartridge",
+        "waterColor": "clearing",
+        "description": "The final mechanical guard: spun polypropylene cartridges capture any particle larger than 5 microns that slipped through upstream. This protects the high-pressure pump and the membrane surfaces from abrasion and plugging.",
+        "specs": [
+          { "label": "Rating", "value": "5 µm nominal (1 µm option)" },
+          { "label": "Housing", "value": "SS316 / PVC multi-round" },
+          { "label": "Change-out ΔP", "value": "≈ 1 bar" }
+        ],
+        "applications": ["Final pre-RO polish", "Pump protection"],
+        "benefits": ["Last line of particle defense", "Cheap insurance for membranes", "Quick cartridge change"],
+        "maintenance": "Replace cartridges when ΔP exceeds 1 bar — typically every 2–8 weeks."
+      },
+      {
+        "id": "chemical-dosing",
+        "name": "Chemical Dosing (Antiscalant)",
+        "type": "dosing",
+        "waterColor": "clearing",
+        "description": "A precision metering pump injects a few ppm of antiscalant — a molecule that keeps remaining minerals dissolved even as they concentrate inside the membranes. Dosing is proportional to flow, accurate to fractions of a milliliter.",
+        "specs": [
+          { "label": "Chemical", "value": "Antiscalant / SMBS" },
+          { "label": "Dose rate", "value": "2 – 5 ppm typical" },
+          { "label": "Control", "value": "Flow-proportional" }
+        ],
+        "applications": ["Scale inhibition", "Membrane protection"],
+        "benefits": ["Allows higher recovery", "Protects against scaling upsets", "Tiny chemical footprint"],
+        "maintenance": "Verify calibration monthly with the calibration column; keep day tank stocked and vented."
+      },
+      {
+        "id": "hp-pump",
+        "name": "High Pressure Pump",
+        "type": "hp-pump",
+        "waterColor": "clear",
+        "description": "The heart of the RO process. A multistage pump raises water to 10–70 bar — the pressure needed to overcome natural osmotic pressure and force pure water through the membrane. VFD control fine-tunes pressure as temperature and salinity change.",
+        "specs": [
+          { "label": "Pressure", "value": "10 – 16 bar (BWRO), 55 – 70 bar (SWRO)" },
+          { "label": "Type", "value": "Vertical multistage / plunger" },
+          { "label": "Material", "value": "SS316 / duplex" }
+        ],
+        "applications": ["Driving force for RO separation"],
+        "benefits": ["Precise pressure control via VFD", "High efficiency hydraulics", "Soft-start protects membranes"],
+        "maintenance": "Monitor vibration and seal condition monthly; overhaul per OEM hours schedule."
+      },
+      {
+        "id": "ro-membranes",
+        "name": "Reverse Osmosis Membranes",
+        "type": "membrane",
+        "waterColor": "split",
+        "description": "Inside each pressure vessel, spiral-wound membrane elements separate water at the molecular level: water molecules pass through the 0.0001-micron polyamide barrier while salts, metals, bacteria and viruses are rejected — up to 99.7% of everything dissolved.",
+        "specs": [
+          { "label": "Pore size", "value": "≈ 0.0001 µm" },
+          { "label": "Salt rejection", "value": "98 – 99.7%" },
+          { "label": "Elements", "value": "8040 spiral-wound, 6–7 per vessel" }
+        ],
+        "applications": ["Desalination", "Purification", "Reuse"],
+        "benefits": ["Removes salts, metals, microbes in one step", "Continuous, chemical-free separation", "Modular capacity"],
+        "maintenance": "Trend normalized flow and salt passage daily; CIP when performance drops 10–15%; replace elements every 3–7 years."
+      },
+      {
+        "id": "permeate",
+        "name": "Permeate — Pure Water",
+        "type": "stream-pure",
+        "waterColor": "pure",
+        "description": "The product stream: water that passed through the membrane, now stripped of up to 99.7% of dissolved solids. Feed water at 2,400 ppm TDS emerges here at under 20 ppm — cleaner than most bottled water.",
+        "specs": [
+          { "label": "TDS", "value": "5 – 50 ppm typical" },
+          { "label": "Share of feed", "value": "70 – 85% (brackish)" },
+          { "label": "Quality monitor", "value": "Online conductivity" }
+        ],
+        "applications": ["Drinking", "Process", "Boiler feed"],
+        "benefits": ["Consistent purity 24/7", "Monitored every second", "Auto-diverts if off-spec"],
+        "maintenance": "Verify conductivity meter calibration quarterly."
+      },
+      {
+        "id": "reject-water",
+        "name": "Reject — Concentrate Stream",
+        "type": "stream-reject",
+        "waterColor": "concentrate",
+        "description": "Everything the membrane rejected leaves in the concentrate stream — the same salts that entered, now in less water. A concentrate valve on this line sets system recovery. Reject can be discharged, blended for irrigation of tolerant crops, or further concentrated toward zero liquid discharge.",
+        "specs": [
+          { "label": "Share of feed", "value": "15 – 30% (brackish)" },
+          { "label": "TDS", "value": "3 – 6× feed concentration" },
+          { "label": "Control", "value": "Concentrate valve sets recovery" }
+        ],
+        "applications": ["Controlled discharge", "Reuse studies", "ZLD feed"],
+        "benefits": ["Carries scaling risk away from membranes", "Recovery is tunable", "Reusable in many cases"],
+        "maintenance": "Inspect concentrate valve and flowmeter during routine service."
+      },
+      {
+        "id": "uv-sterilizer",
+        "name": "UV Sterilizer",
+        "type": "uv",
+        "waterColor": "pure",
+        "description": "As a final safeguard, permeate flows past UV lamps emitting germicidal 254 nm light. Any microorganism that found its way in — for example from a storage tank — is inactivated in seconds, without adding any chemical.",
+        "specs": [
+          { "label": "Wavelength", "value": "254 nm" },
+          { "label": "Dose", "value": "≥ 40 mJ/cm²" },
+          { "label": "Kill rate", "value": "99.99% (4-log)" }
+        ],
+        "applications": ["Final disinfection", "Tank & loop protection"],
+        "benefits": ["Chemical-free", "Instant action", "No taste or by-products"],
+        "maintenance": "Replace lamps yearly; clean quartz sleeves quarterly; watch the intensity meter."
+      },
+      {
+        "id": "pure-water-tank",
+        "name": "Pure Water Tank",
+        "type": "tank-pure",
+        "waterColor": "pure",
+        "description": "Treated water is stored in a hygienic tank with a protected air vent so nothing contaminates it. Level transmitters start and stop the RO automatically, and the tank gives the site hours of reserve at peak demand.",
+        "specs": [
+          { "label": "Material", "value": "SS316 / food-grade GRP / PE" },
+          { "label": "Vent", "value": "0.2 µm hydrophobic filter" },
+          { "label": "Level control", "value": "Starts/stops RO automatically" }
+        ],
+        "applications": ["Product storage", "Demand buffering"],
+        "benefits": ["Hygienic sealed storage", "Peak demand coverage", "Automatic plant control"],
+        "maintenance": "Sanitize annually; replace vent filter per schedule; inspect internally every 2 years."
+      },
+      {
+        "id": "distribution",
+        "name": "Distribution",
+        "type": "distribution",
+        "waterColor": "pure",
+        "description": "Booster pumps with variable speed drives hold constant network pressure while demand swings, delivering pure water to taps, production lines or the city network. Journey complete: from 2,400 ppm raw water to 18 ppm pure water.",
+        "specs": [
+          { "label": "Type", "value": "VFD booster set, duty/assist/standby" },
+          { "label": "Pressure", "value": "Constant, site-defined" },
+          { "label": "Monitoring", "value": "Flow, pressure to SCADA" }
+        ],
+        "applications": ["Building supply", "Process lines", "Network feed"],
+        "benefits": ["Constant pressure at all demands", "Energy-efficient VFD control", "Full telemetry"],
+        "maintenance": "Rotate duty pumps automatically; annual performance test against curve."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "slug": "ultrafiltration",
+      "title": "Ultrafiltration",
+      "icon": "membrane",
+      "tagline": "A physical barrier against particles, bacteria and viruses.",
+      "how": "Water is pushed through hollow fibers whose walls contain billions of 0.02-micron pores. Water and dissolved salts pass; particles, bacteria and most viruses physically cannot. Accumulated solids are blasted off the fiber walls by automatic reverse-flow backwashes every 20–60 minutes.",
+      "removes": ["Turbidity & suspended solids", "Bacteria (>6-log)", "Most viruses (4-log)", "Colloids & algae"],
+      "keeps": ["Dissolved salts", "Minerals", "Hardness"],
+      "stats": [
+        { "label": "Pore size", "value": "0.02 µm" },
+        { "label": "Typical recovery", "value": "90–95%" },
+        { "label": "Filtrate SDI", "value": "< 3" }
+      ],
+      "funFact": "A single UF module contains up to 20 km of hollow fiber — enough to cross a city."
+    },
+    {
+      "slug": "nanofiltration",
+      "title": "Nanofiltration",
+      "icon": "membrane",
+      "tagline": "The selective membrane — removes hardness and color, keeps some salts.",
+      "how": "NF membranes carry a slight surface charge and pores around a nanometer wide. Divalent ions like calcium, magnesium and sulfate are strongly rejected, while a share of monovalent salts like sodium chloride passes through — softening and decolorizing water at roughly half the pressure RO needs.",
+      "removes": ["Hardness (Ca²⁺, Mg²⁺)", "Sulfates", "Color & organics (TOC)", "Pesticides & micropollutants"],
+      "keeps": ["Part of sodium & chloride", "Some natural minerality"],
+      "stats": [
+        { "label": "Divalent rejection", "value": "95–99%" },
+        { "label": "Monovalent rejection", "value": "30–70%" },
+        { "label": "Pressure", "value": "5–15 bar" }
+      ],
+      "funFact": "NF is often called 'membrane softening' — it softens water with no salt and no brine discharge."
+    },
+    {
+      "slug": "media-filtration",
+      "title": "Media Filtration",
+      "icon": "filter",
+      "tagline": "The centuries-old workhorse, engineered to modern precision.",
+      "how": "Water travels down through progressively finer layers — coarse anthracite on top, fine sand below, garnet at the bottom. Particles collide with and stick to media grains throughout the bed's depth. When the bed clogs, flow reverses and lifts the media, flushing captured dirt to drain.",
+      "removes": ["Sand, silt, rust", "Suspended solids to ~15 µm", "Precipitated iron & manganese (with oxidation)"],
+      "keeps": ["Everything dissolved"],
+      "stats": [
+        { "label": "Cut-off", "value": "10–20 µm" },
+        { "label": "Velocity", "value": "10–25 m/hr" },
+        { "label": "Media life", "value": "3–5 years" }
+      ],
+      "funFact": "Depth filtration stores dirt through the whole bed — a well-run filter holds kilograms of solids before it needs backwashing."
+    },
+    {
+      "slug": "water-softening",
+      "title": "Water Softening",
+      "icon": "exchange",
+      "tagline": "Ion exchange: swapping scale-makers for harmless sodium.",
+      "how": "Millions of resin beads carry sodium ions on charged sites. As hard water flows past, calcium and magnesium — which bind more strongly — kick the sodium off and take its place. When the beads fill up, a concentrated salt brine floods the tank and mass-action reverses the exchange, recharging the resin.",
+      "removes": ["Calcium & magnesium (hardness)", "Trace iron & manganese"],
+      "keeps": ["Total dissolved solids (exchanged, not removed)"],
+      "stats": [
+        { "label": "Outlet hardness", "value": "< 1 ppm CaCO₃" },
+        { "label": "Resin life", "value": "5–8 years" },
+        { "label": "Regeneration", "value": "Automatic brine cycle" }
+      ],
+      "funFact": "One liter of resin can soften around 1,500 liters of moderately hard water between regenerations."
+    },
+    {
+      "slug": "demineralization",
+      "title": "Demineralization",
+      "icon": "flask",
+      "tagline": "Removing virtually every dissolved ion from water.",
+      "how": "Two resin types work in series: cation resin exchanges all metals for hydrogen ions (H⁺), then anion resin exchanges all anions for hydroxide (OH⁻). H⁺ and OH⁻ combine into pure water. Mixed-bed polishers blend both resins in one vessel for the final purity step, reaching 18.2 MΩ·cm.",
+      "removes": ["All cations (Na⁺, Ca²⁺, …)", "All anions (Cl⁻, SO₄²⁻, …)", "Silica & CO₂ (anion stage)"],
+      "keeps": ["Non-ionic organics (needs carbon/RO upstream)"],
+      "stats": [
+        { "label": "Purity", "value": "to 18.2 MΩ·cm" },
+        { "label": "Silica", "value": "< 10 ppb" },
+        { "label": "Regenerants", "value": "Acid + caustic" }
+      ],
+      "funFact": "Ultrapure demin water is such a poor conductor that it's used to cool live high-voltage electronics."
+    },
+    {
+      "slug": "wastewater-treatment",
+      "title": "Wastewater Treatment",
+      "icon": "recycle",
+      "tagline": "Turning used water back into a resource.",
+      "how": "Treatment mimics and accelerates nature: screens remove debris, primary treatment settles or floats solids, then billions of bacteria in aerated tanks eat the dissolved organic pollution. Clarification separates the biomass, disinfection makes the water safe, and tertiary membranes can polish it to reuse grade.",
+      "removes": ["Organic pollution (BOD/COD)", "Suspended solids", "Nitrogen & phosphorus", "Pathogens"],
+      "keeps": ["Dissolved salts (unless RO polishing added)"],
+      "stats": [
+        { "label": "BOD removal", "value": "95–99%" },
+        { "label": "Reuse potential", "value": "up to 100%" },
+        { "label": "By-product", "value": "Biosolids / biogas" }
+      ],
+      "funFact": "A modern plant's aeration bacteria consume pollution about 20× faster than a natural river would."
+    },
+    {
+      "slug": "mbr",
+      "title": "MBR — Membrane Bioreactor",
+      "icon": "recycle",
+      "tagline": "Biology plus membranes: reuse-grade water in half the space.",
+      "how": "Instead of letting bacteria settle in huge clarifiers, MBR submerges ultrafiltration membranes directly in the aeration tank. The membrane holds every particle of biomass back, so the biology can run 3–4× more concentrated and the effluent leaves already filtered and virtually disinfected.",
+      "removes": ["BOD to < 5 mg/L", "TSS to < 1 mg/L", "Bacteria (log 6)"],
+      "keeps": ["Dissolved salts"],
+      "stats": [
+        { "label": "Footprint saving", "value": "50–70%" },
+        { "label": "Effluent turbidity", "value": "< 1 NTU" },
+        { "label": "Direct RO feed", "value": "Yes" }
+      ],
+      "funFact": "MBR effluent is clean enough to feed an RO directly — the shortest path from sewage to near-potable reuse."
+    },
+    {
+      "slug": "mbbr",
+      "title": "MBBR — Moving Bed Biofilm Reactor",
+      "icon": "recycle",
+      "tagline": "Thousands of moving plastic homes for pollution-eating biofilm.",
+      "how": "Small wheel-shaped plastic carriers — each with protected internal surfaces — tumble through the aeration tank. Bacteria colonize the sheltered surfaces as biofilm that can't be washed out. Treatment capacity scales simply with how many carriers you add, up to about two-thirds of the tank volume.",
+      "removes": ["BOD/COD", "Ammonia (nitrification)"],
+      "keeps": ["Requires downstream settling for solids"],
+      "stats": [
+        { "label": "Carrier surface", "value": "500–1,200 m²/m³" },
+        { "label": "Fill fraction", "value": "30–67%" },
+        { "label": "Capacity boost", "value": "2–3× in existing tanks" }
+      ],
+      "funFact": "The protected biofilm surface of one cubic meter of carriers can equal the area of three tennis courts."
+    },
+    {
+      "slug": "daf",
+      "title": "DAF — Dissolved Air Flotation",
+      "icon": "bubbles",
+      "tagline": "Making dirt float instead of sink.",
+      "how": "A side stream of clarified water is supersaturated with air at 5–7 bar, then released into the incoming wastewater. The pressure drop releases clouds of 30–50 micron bubbles that attach to chemically-conditioned flocs of fat and solids, floating them to the surface where a scraper skims them off.",
+      "removes": ["Fats, oils & grease", "Suspended solids", "Associated COD (30–60%)"],
+      "keeps": ["Dissolved pollution (for biology downstream)"],
+      "stats": [
+        { "label": "Bubble size", "value": "30–50 µm" },
+        { "label": "TSS/FOG removal", "value": "up to 95%" },
+        { "label": "Float solids", "value": "3–6% DS" }
+      ],
+      "funFact": "DAF bubbles are 100× smaller than champagne bubbles — small enough to lift a floc without breaking it."
+    },
+    {
+      "slug": "sbr",
+      "title": "SBR — Sequencing Batch Reactor",
+      "icon": "recycle",
+      "tagline": "One tank, five acts, on repeat.",
+      "how": "The SBR performs the whole treatment play in a single basin, in timed acts: FILL (wastewater enters), REACT (aeration, bacteria feed), SETTLE (blowers stop, biomass sinks), DECANT (clear water drawn from the top), IDLE (sludge wasting). The PLC directs every scene, and cycles adapt automatically to flow.",
+      "removes": ["BOD/COD", "Nitrogen (timed anoxic phases)", "Phosphorus (anaerobic phases)"],
+      "keeps": ["Dissolved salts"],
+      "stats": [
+        { "label": "Cycle time", "value": "4–8 hrs typical" },
+        { "label": "Clarifier needed", "value": "None" },
+        { "label": "Nutrient removal", "value": "Built into cycle" }
+      ],
+      "funFact": "An SBR is the theater production of wastewater treatment — same stage, different scenes, perfectly timed."
+    },
+    {
+      "slug": "chemical-dosing",
+      "title": "Chemical Dosing",
+      "icon": "flask",
+      "tagline": "Millilitres of chemistry steering megalitres of water.",
+      "how": "Digital diaphragm pumps inject precise chemical doses proportional to flow or in closed loop with an analyzer. A few ppm of antiscalant keeps minerals dissolved; coagulants neutralize particle charges so they clump; pH correctors shift water chemistry within a tenth of a unit.",
+      "removes": ["Nothing directly — enables other processes"],
+      "keeps": ["Everything (until the next stage acts)"],
+      "stats": [
+        { "label": "Dose accuracy", "value": "±1%" },
+        { "label": "Turndown", "value": "1000:1" },
+        { "label": "Control", "value": "Flow-paced / closed loop" }
+      ],
+      "funFact": "An antiscalant dose of 3 ppm is like one teaspoon of chemical guarding an entire swimming pool of water."
+    },
+    {
+      "slug": "uv",
+      "title": "UV Disinfection",
+      "icon": "sun",
+      "tagline": "Killing germs with light in a fraction of a second.",
+      "how": "Mercury or LED lamps emit ultraviolet light at 254 nm — a wavelength DNA absorbs strongly. As microbes pass the lamp, the light welds their DNA strands together so they can no longer replicate. It happens in under a second, adds nothing to the water and changes nothing about its taste.",
+      "removes": ["Bacteria, viruses, protozoa (inactivated)"],
+      "keeps": ["All chemistry unchanged"],
+      "stats": [
+        { "label": "Wavelength", "value": "254 nm" },
+        { "label": "Standard dose", "value": "40 mJ/cm²" },
+        { "label": "Contact time", "value": "< 1 second" }
+      ],
+      "funFact": "UV inactivates Cryptosporidium — a parasite that laughs at chlorine — with ease."
+    },
+    {
+      "slug": "ozone",
+      "title": "Ozone Treatment",
+      "icon": "wind",
+      "tagline": "The most powerful oxidant you can make from thin air.",
+      "how": "High-voltage corona discharge splits oxygen molecules; the free atoms recombine as O₃ — ozone. Injected into water, ozone rips apart organic molecules, cell walls, color compounds and dissolved metals, then decays back into ordinary oxygen within minutes, leaving no residue.",
+      "removes": ["Pathogens (incl. resistant ones)", "Color, taste & odor", "Iron & manganese", "Micropollutants"],
+      "keeps": ["Minerals & salts"],
+      "stats": [
+        { "label": "Oxidation speed", "value": "~3000× chlorine" },
+        { "label": "Half-life in water", "value": "10–30 min" },
+        { "label": "By-product", "value": "Oxygen" }
+      ],
+      "funFact": "The fresh smell after a thunderstorm is ozone — the same molecule plants generate on demand to polish bottled water."
+    }
+  ]
+}

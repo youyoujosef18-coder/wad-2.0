@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "À propos",
+    "title": "Un groupe industriel intégré, du composant au marché",
+    "text": "WAD — Water Algerian Design est une société du groupe GTE. Du bureau d'études au chantier, 80 collaborateurs assemblent les osmoseurs, conçoivent les stations de traitement et posent les installations industrielles qui vont avec."
+  },
+  "mission": {
+    "title": "Notre mission",
+    "text": "Livrer une eau traitée pour votre usage — pas un catalogue. Du prétraitement à l'épuration, nous concevons et installons la station qui correspond à votre eau et à votre process, et nous en répondons sous une seule responsabilité."
+  },
+  "vision": {
+    "title": "Notre vision",
+    "text": "Devenir la référence algérienne de l'eau industrielle et des installations mécaniques — la confiance sur les sites qui ne laissent rien au hasard, des champs pétroliers aux hôpitaux et aux ambassades."
+  },
+  "values": [
+    { "title": "Innovation technologique", "text": "Membranes, automatisation et supervision éprouvées, appliquées aux contraintes industrielles réelles." },
+    { "title": "Durabilité environnementale", "text": "Réutilisation de l'eau, récupération d'énergie et réduction des produits chimiques, pensées dès le départ." },
+    { "title": "Excellence opérationnelle", "text": "Du composant au chantier, tenu en interne pour la qualité et la réactivité." },
+    { "title": "Responsabilité unique", "text": "Un seul interlocuteur, une seule responsabilité — du bureau d'études à la mise en service et au SAV." }
+  ],
+  "group": {
+    "eyebrow": "Le groupe",
+    "title": "GTE — un groupe industriel intégré",
+    "text": "GTE (Groupement de Traitement d'Eau) réunit trois sociétés complémentaires. Un seul interlocuteur, une seule responsabilité, du composant jusqu'au marché.",
+    "companies": [
+      { "role": "La maison mère qui réunit et coordonne les trois sociétés ci-dessous." },
+      { "role": "Assemblage des osmoseurs et traitement d'eau. (Notre société.)" },
+      { "role": "Fabrication des composants." },
+      { "role": "Distribution nationale & internationale." }
+    ]
+  },
+  "timeline": [
+    { "title": "Un groupe intégré", "text": "GTE réunit WAD, Beta Process et Process-Pro — fabrication, assemblage et distribution en interne." },
+    { "title": "Water Algerian Design", "text": "Assemblage des osmoseurs et traitement d'eau clé en main partout en Algérie." },
+    { "title": "Sonatrach en service", "text": "Stations d'osmose inverse 2–7 m³/h en service à Hassi Messaoud, Berkaoui et In Amenas." },
+    { "title": "Installations industrielles", "text": "Montée en puissance de la division mécanique : CVC, ventilation, piping et anti-incendie pour hôpitaux et industrie." },
+    { "title": "Grands projets hospitaliers", "text": "Lots mécaniques complets en cours pour des hôpitaux militaires avec SPA Bonatti et CSCEC, et l'hôtel Marriott avec Trust." }
+  ],
+  "stats": [
+    { "label": "Collaborateurs" },
+    { "label": "Sociétés du groupe GTE" },
+    { "label": "Familles d'expertise" },
+    { "label": "Grands domaines" },
+    { "label": "Clients référents" }
+  ],
+  "capabilities": {
+    "title": "Capacités internes",
+    "items": [
+      "Conception & ingénierie des procédés",
+      "Assemblage des osmoseurs",
+      "Fabrication des composants (Beta Process)",
+      "Distribution nationale & internationale (Process-Pro)",
+      "Installation & mise en service sur site",
+      "CVC, ventilation & piping",
+      "Anti-incendie & plomberie",
+      "Exploitation, maintenance & SAV"
+    ]
+  }
+}

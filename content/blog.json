@@ -1,0 +1,63 @@
+{
+  "hero": {
+    "eyebrow": "Blog & Resources",
+    "title": "Water Engineering Knowledge Base",
+    "text": "Guides, insights and technical notes from our engineering team."
+  },
+  "items": [
+    {
+      "slug": "choosing-ro-vs-nf",
+      "title": "RO or NF? Choosing the Right Membrane for Your Water",
+      "category": "Technical Guide",
+      "date": "2026-06-18",
+      "readTime": "7 min",
+      "excerpt": "Both remove contaminants through a membrane — but choosing wrong costs energy, money and water quality. Here's the engineering logic we apply.",
+      "body": "Reverse osmosis and nanofiltration sit side by side on the membrane spectrum, yet they solve different problems.\n\nRO rejects essentially everything dissolved — 98–99.7% of all salts. It is the right choice when your target is low TDS: drinking water from brackish or seawater, boiler feed, process water with tight conductivity specs.\n\nNF selectively rejects divalent ions (hardness, sulfate) and organics while letting a large share of sodium chloride pass. It runs at roughly half the pressure of RO, which means roughly half the energy. If your problem is hardness, color, or organics — not total salinity — NF often wins on lifecycle cost.\n\nOur selection method starts with a complete water analysis and your end-use specification. We model both membranes in projection software, compare permeate quality, recovery, energy and chemical consumption over ten years, and only then recommend. About one project in five that arrives 'asking for RO' leaves with an NF design instead — at significant operating savings.\n\nRules of thumb worth keeping:\n• Target TDS below 100 ppm from a 2,000+ ppm feed? RO.\n• Softening or color removal with mineral retention? NF.\n• Sulfate removal for concrete or injection water? NF excels.\n• Downstream EDI or mixed-bed? RO, usually double-pass."
+    },
+    {
+      "slug": "why-ro-membranes-fail-early",
+      "title": "The 5 Reasons RO Membranes Fail Early (And How to Prevent Every One)",
+      "category": "Maintenance",
+      "date": "2026-05-30",
+      "readTime": "6 min",
+      "excerpt": "Membranes rated for five years dying in one? In our audit experience, the causes are almost always these five — all preventable.",
+      "body": "1. Chlorine attack. Polyamide membranes tolerate roughly 1,000 ppm-hours of free chlorine — meaning 1 ppm slipping past an exhausted carbon filter kills your membranes in six weeks. Prevention: weekly outlet chlorine tests and ORP monitoring with alarm shutdown.\n\n2. Scaling. When recovery creeps up or the antiscalant tank runs dry, calcium carbonate and sulfate crystallize in the tail elements. Prevention: flow-paced dosing with level alarms, and recovery locked by the concentrate valve — not operator preference.\n\n3. Biofouling. Bacteria love the warm, nutrient-rich membrane surface. Once a biofilm establishes, pressure drop climbs and cleaning gets progressively harder. Prevention: proper pretreatment, offline flushing at shutdown, and periodic sanitization.\n\n4. Particulate fouling. An SDI above 5 grinds membrane performance down within months. Prevention: honest pretreatment — UF where feed quality is volatile — and cartridge filters actually changed at 1 bar ΔP.\n\n5. Cleaning too late. A CIP performed at 10–15% performance decline recovers nearly everything; at 30–40% decline, the damage is permanent. Prevention: normalized performance trending — software does this automatically — with CIP triggered by data, not calendar.\n\nEvery one of these is visible in plant data before it becomes membrane damage. That's precisely what a good maintenance contract — and a good SCADA — watches for."
+    },
+    {
+      "slug": "water-reuse-business-case",
+      "title": "The Business Case for Industrial Water Reuse in 2026",
+      "category": "Insight",
+      "date": "2026-04-12",
+      "readTime": "8 min",
+      "excerpt": "Freshwater tariffs, discharge fees and ESG pressure have flipped the economics: treated effluent is now an asset, not a liability.",
+      "body": "For decades, wastewater treatment was a compliance cost — money spent to make a problem legal to discharge. Three forces have changed that arithmetic.\n\nFirst, water pricing. Industrial freshwater tariffs have risen sharply across most regions, and high-consumption industries increasingly face escalating block tariffs.\n\nSecond, discharge costs. Sewer fees indexed to COD load and volume mean you pay twice: once to buy water, once to throw it away.\n\nThird, ESG reporting. Water intensity per unit of product is now a board-level metric with customer audits behind it.\n\nA modern reuse train — MBR biology followed by RO polishing — routinely returns 60–75% of effluent to process quality. For a plant consuming 1,000 m³/day, that's 200,000+ m³/year of purchased water avoided, plus proportional discharge fee savings. Payback periods we see today run 2.5–4 years, before assigning any value to supply security or ESG positioning.\n\nThe engineering sequence matters: characterize the effluent honestly (composite sampling over full production cycles), pilot the biology if the stream is unusual, and design segregation — keeping clean streams out of the treatment plant shrinks every downstream vessel.\n\nWater reuse is no longer an environmental gesture. It is capacity insurance and margin protection, engineered."
+    },
+    {
+      "slug": "understanding-tds",
+      "title": "TDS Explained: What 'Total Dissolved Solids' Actually Tells You",
+      "category": "Education",
+      "date": "2026-03-08",
+      "readTime": "5 min",
+      "excerpt": "The most quoted number in water treatment is also the most misunderstood. What TDS measures, what it hides, and when it matters.",
+      "body": "TDS — total dissolved solids — is the combined mass of everything dissolved in water, expressed in mg/L (ppm). Seawater sits around 35,000 ppm; good drinking water below 500; ultrapure water below 0.1.\n\nWhat most people don't realize: TDS is almost always measured indirectly, via electrical conductivity. Dissolved salts conduct electricity, so a meter measures conductivity and multiplies by a factor (typically 0.5–0.7) to estimate TDS. This has consequences.\n\nTDS hides composition. Two waters at 500 ppm can behave completely differently — one dominated by harmless sodium chloride, the other by scale-forming calcium sulfate. Treatment design needs the full ionic breakdown, not the headline number. This is why we never quote a system from a TDS figure alone; we ask for (or perform) a complete analysis.\n\nTDS also misses non-conductive contaminants. Sugars, alcohols, many organics and silica barely register on a conductivity meter. A 'low TDS' reading says nothing about organic contamination — which is why parameters like TOC exist.\n\nWhere TDS genuinely shines is trending: watching an RO permeate creep from 20 to 60 ppm tells you membrane condition is changing, instantly and cheaply. Use TDS as a heartbeat monitor, not a diagnosis."
+    },
+    {
+      "slug": "dialysis-water-standards",
+      "title": "Water for Dialysis: Why Standards Are Unforgiving",
+      "category": "Healthcare",
+      "date": "2026-02-14",
+      "readTime": "6 min",
+      "excerpt": "A dialysis patient's blood meets 300+ liters of water weekly across a membrane. The engineering behind AAMI-grade water.",
+      "body": "A healthy person drinks perhaps 14 liters of water a week, with a digestive system filtering it. A hemodialysis patient's blood is exposed to over 300 liters weekly, separated only by the dialyzer membrane. Contaminants harmless in drinking water — aluminum, chloramines, trace endotoxins — are dangerous when they bypass every natural barrier.\n\nThis is why dialysis water standards (AAMI/ISO 23500 family) are among the strictest in any industry: chemical limits often 100× tighter than drinking water, bacteria below 100 CFU/mL, endotoxins below 0.25 EU/mL.\n\nThe standard engineering answer is a dedicated treatment chain: carbon filtration sized generously for chloramine (the classic danger), softening, double-pass RO, and a continuously circulating distribution loop with no dead legs, returning to the tank through UV. Materials matter — hygienic design, sanitary connections and hot-water-sanitizable loops are increasingly the norm.\n\nJust as important is the validation and monitoring regime: commissioning analyses across the full AAMI panel, then scheduled chemical and microbiological surveillance forever. In our hospital projects, the documentation package is as much a deliverable as the plant itself.\n\nWater you'd happily drink can still be unfit for dialysis. Standards exist because the margin for error, for these patients, is zero."
+    },
+    {
+      "slug": "scada-small-plants",
+      "title": "Does a Small Plant Need SCADA? Usually, Yes — Here's the Math",
+      "category": "Automation",
+      "date": "2026-01-20",
+      "readTime": "5 min",
+      "excerpt": "Remote monitoring used to be a big-plant luxury. Cellular telemetry has changed the economics for even 10 m³/day systems.",
+      "body": "The traditional objection is cost: why put supervision on a plant worth less than the SCADA license? But the components have changed. A cellular router, a cloud dashboard subscription and the PLC you already own now deliver remote visibility for a fraction of legacy SCADA cost.\n\nThe economics hinge on three numbers.\n\nTravel: if a technician drives to site weekly just to read gauges and check levels, telemetry pays for itself in months.\n\nDowntime: a plant that fails silently on Friday night is discovered Monday morning. For a hotel or clinic, sixty hours without water production is a crisis that one push notification would have prevented.\n\nAsset life: the failure modes that destroy equipment — running dry, scaling from a dosing outage, chlorine breakthrough — all telegraph themselves in data hours or days ahead. Catching one membrane-killing event typically funds years of monitoring.\n\nWhat should a minimal setup watch? Production flow, feed and permeate conductivity, tank levels, pump run status and any dosing alarm. Ten signals cover ninety percent of what goes wrong.\n\nOur rule of thumb: if the water matters enough to treat, it matters enough to watch."
+    }
+  ]
+}

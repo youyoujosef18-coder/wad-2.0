@@ -1,0 +1,380 @@
+{
+  "hero": {
+    "eyebrow": "Projets",
+    "title": "Là où la fiabilité de l'eau n'est pas négociable",
+    "text": "De Sonatrach à l'Ambassade des États-Unis, de Danone aux hôpitaux militaires — des stations WAD en service sur des sites qui n'ont pas droit à l'erreur."
+  },
+  "expertise": {
+    "eyebrow": "Notre expertise",
+    "title": "Sept familles d'expertise, deux domaines",
+    "text": "Une seule équipe intégrée — du bureau d'études au chantier — couvrant tout le cycle de l'eau et les installations mécaniques qui vont avec.",
+    "families": [
+      {
+        "domain": "Traitement de l'eau",
+        "title": "Prétraitement",
+        "items": [
+          "Filtration (sable, charbon actif), déchloration",
+          "Adoucissement, injection chimique",
+          "Nettoyage en place (CIP)"
+        ]
+      },
+      {
+        "domain": "Traitement de l'eau",
+        "title": "Conception & installation",
+        "items": [
+          "Stations sur mesure · Osmose inverse",
+          "Déminéralisation sur résines cationiques / anioniques",
+          "Ultrafiltration et stérilisation UV"
+        ]
+      },
+      {
+        "domain": "Traitement de l'eau",
+        "title": "Épuration & rejets industriels",
+        "items": [
+          "Physico-chimique · biologique DAF",
+          "Procédés membranaires : MBR, MBBR",
+          "Système SBR"
+        ]
+      },
+      {
+        "domain": "Installations industrielles",
+        "title": "Climatisation & chauffage",
+        "items": [
+          "Gainable et VRV : hôpitaux, industrie, tertiaire",
+          "Pompes à chaleur, récupération d'énergie"
+        ]
+      },
+      {
+        "domain": "Installations industrielles",
+        "title": "Ventilation & désenfumage",
+        "items": [
+          "VMC simple et double flux",
+          "Conduits de ventilation coupe-feu"
+        ]
+      },
+      {
+        "domain": "Installations industrielles",
+        "title": "Piping & chaudronnerie",
+        "items": [
+          "Stations de pompage et centrales",
+          "Tuyauteries (acier carbone, inox, Duplex)"
+        ]
+      },
+      {
+        "domain": "Installations industrielles",
+        "title": "Anti-incendie & plomberie",
+        "items": [
+          "Réseaux anti-incendie (rainuré, fileté, soudé)",
+          "RIA, sprinkler, surpression, chaufferie"
+        ]
+      }
+    ]
+  },
+  "categories": [
+    "Pétrole & Gaz",
+    "Agroalimentaire",
+    "Pharmaceutique",
+    "Santé",
+    "Institutionnel",
+    "Aviation",
+    "Commercial",
+    "Industrie"
+  ],
+  "items": [
+    {
+      "title": "Sonatrach — Stations d'osmose inverse de Hassi Messaoud",
+      "category": "Pétrole & Gaz",
+      "status": "En service depuis février 2023",
+      "summary": "Stations d'osmose inverse en service sur les champs pétroliers sud de Sonatrach — Hassi Messaoud, Berkaoui et In Amenas.",
+      "description": "WAD a assemblé et mis en service des stations d'osmose inverse pour Sonatrach sur plusieurs sites du sud. Conçues pour un fonctionnement continu dans un environnement désertique exigeant, les unités de 2–7 m³/h délivrent une eau traitée fiable là où l'interruption n'est pas permise. En service depuis février 2023.",
+      "location": "Hassi Messaoud · Berkaoui · In Amenas, Algérie",
+      "capacity": "Osmoseurs 2–7 m³/h",
+      "services": [
+        "Conception de station sur mesure",
+        "Assemblage d'osmoseurs",
+        "Mise en service sur site",
+        "Support après-vente"
+      ],
+      "expertise": [
+        "Prétraitement",
+        "Osmose Inverse",
+        "Conception & Installation"
+      ],
+      "equipment": [
+        "Châssis OI 2–7 m³/h",
+        "Filtration sur média & charbon",
+        "Adoucissement",
+        "Systèmes de dosage"
+      ],
+      "technologies": [
+        "Prétraitement",
+        "Osmose inverse",
+        "Dosage chimique"
+      ]
+    },
+    {
+      "title": "Danone — Eau de process & CIP",
+      "category": "Agroalimentaire",
+      "status": "Livré",
+      "summary": "Eau de process membranaire haute capacité avec CIP inox pour une production agroalimentaire.",
+      "description": "Une installation de traitement membranaire de 40–100 m³/h produisant une eau de process constante pour Danone, avec nettoyage en place (CIP) en inox pour un fonctionnement hygiénique de qualité alimentaire.",
+      "location": "Algérie",
+      "capacity": "40–100 m³/h",
+      "services": [
+        "Conception de procédé",
+        "Rampes membranaires",
+        "NEP inox",
+        "Mise en service"
+      ],
+      "expertise": [
+        "Conception & Installation",
+        "Osmose Inverse",
+        "Prétraitement"
+      ],
+      "equipment": [
+        "Rampes membranaires 40–100 m³/h",
+        "NEP inox",
+        "Adoucissement",
+        "Dosage"
+      ],
+      "technologies": [
+        "Osmose inverse",
+        "Ultrafiltration",
+        "NEP"
+      ]
+    },
+    {
+      "title": "Ambassade des États-Unis — Osmose inverse & traitement d'eau",
+      "category": "Institutionnel",
+      "status": "Livré",
+      "summary": "Stations d'osmose inverse et de traitement d'eau pour l'Ambassade des États-Unis — la fiabilité là où l'erreur n'est pas permise.",
+      "description": "WAD a conçu, assemblé et mis en service des stations d'osmose inverse et de traitement d'eau pour l'Ambassade des États-Unis. Un projet de référence sur un site où la qualité et la fiabilité de l'eau sont au plus haut niveau d'exigence.",
+      "location": "Alger, Algérie",
+      "capacity": "Stations multiples",
+      "services": [
+        "Conception & réalisation",
+        "Stations d'osmose inverse",
+        "Mise en service",
+        "Maintenance"
+      ],
+      "expertise": [
+        "Osmose Inverse",
+        "Conception & Installation",
+        "Prétraitement"
+      ],
+      "equipment": [
+        "Stations d'osmose inverse",
+        "Prétraitement",
+        "Désinfection UV",
+        "Stockage"
+      ],
+      "technologies": [
+        "Osmose inverse",
+        "Stérilisation UV",
+        "Prétraitement"
+      ]
+    },
+    {
+      "title": "Air Algérie — Remise en service de la station (H400)",
+      "category": "Aviation",
+      "status": "Livré",
+      "summary": "Remise en service et modernisation de la station de traitement H400 d'Air Algérie.",
+      "description": "WAD a remis en service la station de traitement H400 d'Air Algérie — audit, révision et remise en service de l'installation et de son automatisation pour rétablir un fonctionnement fiable.",
+      "location": "Algérie",
+      "capacity": "Station H400",
+      "services": [
+        "Audit de station",
+        "Révision complète",
+        "Automatisation",
+        "Remise en service"
+      ],
+      "expertise": [
+        "Prétraitement",
+        "Conception & Installation",
+        "Automatisation"
+      ],
+      "equipment": [
+        "Filtration",
+        "Osmose inverse",
+        "Armoire de commande"
+      ],
+      "technologies": [
+        "Prétraitement",
+        "Osmose inverse",
+        "Automatisation"
+      ]
+    },
+    {
+      "title": "Protection Civile — Stations de filtration",
+      "category": "Institutionnel",
+      "status": "Livré",
+      "summary": "Stations de filtration pour les unités aériennes de la Protection Civile à Oran et Alger.",
+      "description": "Stations de filtration containerisées livrées pour les unités aériennes de la Protection Civile à Oran et Alger — un traitement d'eau robuste et autonome pour une infrastructure critique de secours.",
+      "location": "Oran & Alger, Algérie",
+      "capacity": "Unités aériennes",
+      "services": [
+        "Conception & réalisation",
+        "Stations conteneurisées",
+        "Mise en service"
+      ],
+      "expertise": [
+        "Prétraitement",
+        "Conception & Installation"
+      ],
+      "equipment": [
+        "Châssis de filtration",
+        "Station conteneurisée",
+        "Dosage"
+      ],
+      "technologies": [
+        "Filtration sur média",
+        "Prétraitement",
+        "Désinfection"
+      ]
+    },
+    {
+      "title": "Ministère de l'Habitat — Stations d'adoucissement",
+      "category": "Institutionnel",
+      "status": "Livré",
+      "summary": "Sept stations d'adoucissement livrées pour le Ministère de l'Habitat.",
+      "description": "WAD a fourni et mis en service sept stations d'adoucissement par échange d'ions pour le Ministère de l'Habitat, protégeant les équipements du bâtiment contre le tartre sur plusieurs sites.",
+      "location": "Algérie",
+      "capacity": "7 stations",
+      "services": [
+        "Fourniture d'adoucisseurs",
+        "Installation",
+        "Mise en service"
+      ],
+      "expertise": [
+        "Prétraitement",
+        "Conception & Installation"
+      ],
+      "equipment": [
+        "Adoucisseurs duplex",
+        "Postes de saumure",
+        "Vannes de contrôle"
+      ],
+      "technologies": [
+        "Adoucissement de l'eau",
+        "Prétraitement"
+      ]
+    },
+    {
+      "title": "SPA Bonatti — Hôpital Militaire d'Aïn Naâdja",
+      "category": "Santé",
+      "status": "En cours depuis mai 2025",
+      "summary": "CVC, plomberie, calorifuge et anti-incendie pour l'Hôpital Militaire d'Aïn Naâdja.",
+      "description": "Pour SPA Bonatti à l'Hôpital Militaire d'Aïn Naâdja, WAD livre l'ensemble du lot mécanique — CVC, plomberie, calorifuge et anti-incendie — avec les mêmes équipes intégrées qui construisent nos stations d'eau. En cours depuis mai 2025.",
+      "location": "Aïn Naâdja, Alger, Algérie",
+      "capacity": "Lots mécaniques complets",
+      "services": [
+        "CVC",
+        "Plomberie",
+        "Calorifugeage",
+        "Protection incendie"
+      ],
+      "expertise": [
+        "CVC & Chauffage",
+        "Incendie & Plomberie",
+        "Tuyauterie & Chaudronnerie"
+      ],
+      "equipment": [
+        "Traitement d'air",
+        "Réseaux de tuyauterie",
+        "Systèmes incendie",
+        "Plomberie"
+      ],
+      "technologies": [
+        "CVC",
+        "Protection incendie",
+        "Tuyauterie"
+      ]
+    },
+    {
+      "title": "CSCEC — Hôpital Militaire",
+      "category": "Santé",
+      "status": "En cours depuis mai 2025",
+      "summary": "Anti-incendie (logistique / parking), CVC et plomberie pour un hôpital militaire.",
+      "description": "Pour CSCEC, WAD livre les systèmes anti-incendie des zones logistique et parking, ainsi que les lots CVC et plomberie d'un projet d'hôpital militaire. En cours depuis mai 2025.",
+      "location": "Algérie",
+      "capacity": "Lots mécaniques complets",
+      "services": [
+        "Protection incendie",
+        "CVC",
+        "Plomberie"
+      ],
+      "expertise": [
+        "Incendie & Plomberie",
+        "CVC & Chauffage",
+        "Ventilation & Désenfumage"
+      ],
+      "equipment": [
+        "Réseaux sprinklers & bouches d'incendie",
+        "Traitement d'air",
+        "Plomberie"
+      ],
+      "technologies": [
+        "Protection incendie",
+        "CVC",
+        "Tuyauterie"
+      ]
+    },
+    {
+      "title": "Trust Real Estate — Hôtel Marriott",
+      "category": "Commercial",
+      "status": "En cours depuis mai 2025",
+      "summary": "Installations mécaniques et de protection incendie pour l'hôtel Marriott.",
+      "description": "Pour Trust Real Estate à l'hôtel Marriott, WAD livre les installations mécaniques et de protection incendie — une fiabilité hôtelière pour les systèmes CVC, plomberie et anti-incendie.",
+      "location": "Algérie",
+      "capacity": "Lots mécaniques & incendie",
+      "services": [
+        "CVC",
+        "Plomberie",
+        "Protection incendie"
+      ],
+      "expertise": [
+        "CVC & Chauffage",
+        "Incendie & Plomberie",
+        "Ventilation & Désenfumage"
+      ],
+      "equipment": [
+        "Eau glacée",
+        "Traitement d'air",
+        "Systèmes incendie"
+      ],
+      "technologies": [
+        "CVC",
+        "Protection incendie",
+        "Tuyauterie"
+      ]
+    },
+    {
+      "title": "General Electric — Pompage & neutralisation",
+      "category": "Industrie",
+      "status": "Livré",
+      "summary": "Stations de pompage et neutralisation des effluents pour General Electric.",
+      "description": "WAD a livré des stations de pompage et un système de neutralisation des effluents pour General Electric — combinant notre expertise en traitement d'eau et en piping mécanique sur un site industriel exigeant.",
+      "location": "Algérie",
+      "capacity": "Stations de pompage",
+      "services": [
+        "Stations de pompage",
+        "Neutralisation",
+        "Tuyauterie"
+      ],
+      "expertise": [
+        "Tuyauterie & Chaudronnerie",
+        "Effluents & Eaux Usées Industrielles"
+      ],
+      "equipment": [
+        "Stations de pompage",
+        "Bassin de neutralisation",
+        "Dosage"
+      ],
+      "technologies": [
+        "Tuyauterie",
+        "Dosage chimique",
+        "Traitement des eaux usées"
+      ]
+    }
+  ]
+}

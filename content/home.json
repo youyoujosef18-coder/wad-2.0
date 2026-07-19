@@ -1,0 +1,71 @@
+{
+  "hero": {
+    "headline": "Industrial Water, Treated Without Compromise",
+    "subheading": "WAD assembles its reverse osmosis systems, designs your stations and installs everything that goes with them — from the component to the site, under a single responsibility.",
+    "buttons": [
+      { "label": "Start Your Project", "href": "/quote", "style": "primary" },
+      { "label": "Explore Technologies", "href": "/technologies", "style": "glass" },
+      { "label": "Watch Process", "href": "/technologies/ro-demonstration", "style": "outline" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Our Solutions",
+    "title": "We Are Trusted With Water Where It Cannot Fail",
+    "text": "Sonatrach, Air Algérie, Danone, Sanofi, the US Embassy — WAD stations are in service on sites that have no right to error. Pretreatment, reverse osmosis and effluent treatment, delivered turnkey.",
+    "points": [
+      "From the component to the site, one responsibility",
+      "In-house design office and site teams",
+      "A company of the integrated GTE group",
+      "80 collaborators across water & mechanical works"
+    ]
+  },
+  "stats": [
+    { "label": "Collaborators", "value": 80, "suffix": "" },
+    { "label": "GTE Group Companies", "value": 4, "suffix": "" },
+    { "label": "Expertise Families", "value": 7, "suffix": "" },
+    { "label": "Major Domains", "value": 2, "suffix": "" },
+    { "label": "Reference Clients", "value": 15, "suffix": "+" }
+  ],
+  "servicesSection": {
+    "eyebrow": "What We Do",
+    "title": "A Water Treated for Your Use — Not a Catalog",
+    "text": "From pretreatment to effluent treatment, WAD designs and installs the station that matches your water and your process.",
+    "featured": [
+      "reverse-osmosis",
+      "sand-filtration",
+      "wastewater-treatment",
+      "water-softening",
+      "demineralization",
+      "uv-sterilization"
+    ]
+  },
+  "technologySection": {
+    "eyebrow": "Interactive Learning",
+    "title": "See How Water Is Purified — Step by Step",
+    "text": "Scroll through our interactive reverse osmosis demonstration and watch raw water become ultra-pure water through fourteen animated treatment stages.",
+    "ctaLabel": "Launch RO Demonstration",
+    "ctaHref": "/technologies/ro-demonstration"
+  },
+  "projectsSection": {
+    "eyebrow": "Track Record",
+    "title": "Order-Givers Who Leave Nothing to Chance",
+    "text": "From Sonatrach to the US Embassy, from Danone to military hospitals — a selection of WAD projects in service.",
+    "featured": ["sonatrach-hassi-messaoud-ro", "danone-process-water", "us-embassy-water-treatment", "air-algerie-h400"]
+  },
+  "trustSection": {
+    "eyebrow": "Why WAD",
+    "title": "An Integrated Group, From the Component to the Market",
+    "items": [
+      { "title": "Technical Know-how", "text": "From pretreatment to effluent treatment, engineered around your water and your process.", "icon": "shield" },
+      { "title": "Turnkey Delivery", "text": "A station delivered, assembled and commissioned by one accountable team.", "icon": "layers" },
+      { "title": "80 Collaborators", "text": "From the design office to the site, to hold your deadlines.", "icon": "wrench" },
+      { "title": "GTE Group", "text": "WAD, Beta Process and Process-Pro united — manufacturing, assembly and distribution in-house.", "icon": "globe" }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Secure Your Water and Your Installations?",
+    "text": "Describe your need — residential, tertiary or industrial. We come back to you with a tailored proposal, backed by the teams of the GTE group.",
+    "buttonLabel": "Write to Us Now",
+    "buttonHref": "/quote"
+  }
+}

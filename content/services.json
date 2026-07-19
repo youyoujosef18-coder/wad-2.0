@@ -1,0 +1,394 @@
+{
+  "hero": {
+    "eyebrow": "Services",
+    "title": "Complete Water Engineering Services",
+    "text": "From membrane systems to full wastewater plants, automation and lifetime maintenance — one partner for the complete water cycle."
+  },
+  "categories": ["Membrane Systems", "Filtration & Conditioning", "Wastewater", "Disinfection & Dosing", "Mechanical & MEP", "Digital & Support"],
+  "items": [
+    {
+      "slug": "reverse-osmosis",
+      "title": "Reverse Osmosis",
+      "category": "Membrane Systems",
+      "icon": "membrane",
+      "short": "High-recovery RO systems for brackish and seawater desalination, from 1 m³/day to municipal scale.",
+      "overview": "Reverse osmosis forces water through semi-permeable membranes at high pressure, rejecting up to 99.7% of dissolved salts, organics and microorganisms. We design complete RO trains including pretreatment, energy recovery, CIP systems and PLC control — engineered around your feed water analysis for maximum recovery and membrane life.",
+      "applications": ["Drinking water production", "Boiler feed water", "Food & beverage process water", "Pharmaceutical purified water pretreatment", "Seawater & brackish desalination"],
+      "advantages": ["Up to 99.7% salt rejection", "Modular skid-mounted design", "Energy recovery options for SWRO", "Fully automated operation with remote monitoring", "Designed from your actual water analysis"],
+      "faqs": [
+        { "q": "What recovery rate can I expect?", "a": "Brackish water systems typically achieve 70–85% recovery; seawater systems 40–50%. Actual figures depend on feed TDS, temperature and scaling potential — we model each design case with projection software." },
+        { "q": "How long do RO membranes last?", "a": "With correct pretreatment and CIP practice, 3–7 years is typical. Poor pretreatment is the leading cause of premature replacement, which is why we engineer the full train, not just the RO skid." },
+        { "q": "Can an RO plant run unattended?", "a": "Yes. Our systems include automatic flushing, permeate diversion, CIP prompts and alarm dial-out, and can be supervised entirely through SCADA or a mobile dashboard." }
+      ],
+      "related": ["ultrafiltration", "water-softening", "chemical-dosing"]
+    },
+    {
+      "slug": "ultrafiltration",
+      "title": "Ultrafiltration",
+      "category": "Membrane Systems",
+      "icon": "membrane",
+      "short": "Hollow-fiber UF membranes removing suspended solids, bacteria and viruses down to 0.02 micron.",
+      "overview": "Ultrafiltration is a pressure-driven membrane barrier that physically removes turbidity, colloids, bacteria and most viruses without chemicals. It is the modern replacement for media filtration ahead of RO, and a complete treatment step for surface water, greywater reuse and industrial separation.",
+      "applications": ["RO pretreatment", "Surface & well water treatment", "Greywater and effluent reuse", "Cooling tower make-up", "Juice and dairy clarification"],
+      "advantages": ["Absolute barrier down to 0.02 µm", "Consistent output regardless of feed spikes", "Automatic backwash and CEB cleaning", "Small footprint vs. media filters", "Low chemical consumption"],
+      "faqs": [
+        { "q": "UF or media filtration before RO?", "a": "UF delivers SDI < 3 consistently even with variable feed water, dramatically extending RO membrane life. Media filters are cheaper up front but cannot guarantee that quality when feed turbidity spikes." },
+        { "q": "How often do UF membranes backwash?", "a": "Typically every 20–60 minutes for 30–60 seconds, fully automatic. Chemically enhanced backwash runs daily to weekly depending on feed water." },
+        { "q": "What is the typical membrane lifetime?", "a": "5–10 years for PVDF hollow-fiber modules operated within design flux and cleaned per schedule." }
+      ],
+      "related": ["reverse-osmosis", "sand-filtration", "wastewater-treatment"]
+    },
+    {
+      "slug": "nanofiltration",
+      "title": "Nanofiltration",
+      "category": "Membrane Systems",
+      "icon": "membrane",
+      "short": "Selective membrane softening and organics removal — between UF and RO in the filtration spectrum.",
+      "overview": "Nanofiltration membranes reject divalent ions (hardness, sulfates) and organic molecules while passing a portion of monovalent salts, at lower pressure than RO. NF is ideal where softening, color removal or partial demineralization is required without full desalination.",
+      "applications": ["Membrane softening", "Color & TOC removal from surface water", "Sulfate removal", "Whey and dye concentration", "Micropollutant reduction"],
+      "advantages": ["Lower energy than RO", "Retains beneficial mineral balance", "Excellent organics and color rejection", "Chemical-free softening alternative", "High recovery designs"],
+      "faqs": [
+        { "q": "When is NF better than RO?", "a": "When you need hardness, color or organics removed but full salt removal is unnecessary or undesirable — NF operates at lower pressure and keeps some mineral content in the product water." },
+        { "q": "Can NF replace a conventional softener?", "a": "Yes, for many applications. NF removes hardness without salt regeneration and brine discharge, though capital cost is higher than ion exchange." },
+        { "q": "What pressures do NF systems run at?", "a": "Typically 5–15 bar depending on feed chemistry and recovery — roughly half of an equivalent brackish RO." }
+      ],
+      "related": ["reverse-osmosis", "water-softening", "activated-carbon"]
+    },
+    {
+      "slug": "water-softening",
+      "title": "Water Softening",
+      "category": "Filtration & Conditioning",
+      "icon": "exchange",
+      "short": "Ion exchange softeners eliminating scale-forming hardness for boilers, cooling and process water.",
+      "overview": "Ion exchange softeners replace calcium and magnesium with sodium as water passes through cation resin, preventing scale in boilers, heat exchangers, cooling systems and RO membranes. We supply simplex, duplex and triplex configurations with fully automatic brine regeneration.",
+      "applications": ["Boiler feed water", "Cooling tower make-up", "RO pretreatment", "Laundries & commercial buildings", "Food processing"],
+      "advantages": ["Near-zero hardness output (< 1 ppm as CaCO₃)", "Duplex designs for 24/7 soft water", "Automatic metered regeneration", "Low operating cost", "Proven, robust technology"],
+      "faqs": [
+        { "q": "How is softener capacity selected?", "a": "From your feed hardness, daily consumption and required run length between regenerations. We size resin volume and brine systems from a proper water analysis, never rules of thumb." },
+        { "q": "Duplex or simplex?", "a": "Duplex (twin alternating) systems provide uninterrupted soft water during regeneration and are standard for boilers and any 24/7 process." },
+        { "q": "How much salt does regeneration use?", "a": "Typically 100–160 g of salt per liter of resin per regeneration. High-efficiency designs and brine reclaim can reduce this significantly." }
+      ],
+      "related": ["reverse-osmosis", "demineralization", "iron-removal"]
+    },
+    {
+      "slug": "activated-carbon",
+      "title": "Activated Carbon Filtration",
+      "category": "Filtration & Conditioning",
+      "icon": "filter",
+      "short": "Chlorine, taste, odor and organics removal through granular activated carbon adsorption.",
+      "overview": "Activated carbon filters adsorb free chlorine, chloramines, organic compounds, taste and odor from water. They are essential protection for chlorine-sensitive RO membranes and ion exchange resins, and a key polishing step in drinking water treatment.",
+      "applications": ["Dechlorination before RO", "Taste & odor improvement", "Organics and THM reduction", "Beverage process water", "Pretreatment for pharmaceutical loops"],
+      "advantages": ["Complete free-chlorine removal", "Protects downstream membranes and resins", "Automatic backwash designs", "Multiple media grades for target contaminants", "NSF-grade media available"],
+      "faqs": [
+        { "q": "How often must carbon media be replaced?", "a": "Typically every 12–36 months, driven by chlorine load and organics. We monitor breakthrough with routine testing and replace before downstream damage occurs." },
+        { "q": "Does carbon remove chloramines?", "a": "Standard GAC removes them slowly; catalytic carbon is engineered for chloramine destruction and is what we specify when chloramines are present." },
+        { "q": "Can bacteria grow in a carbon bed?", "a": "Yes — carbon removes the chlorine residual, so beds must be backwashed regularly and can be sanitized with hot water or steam in hygienic designs." }
+      ],
+      "related": ["sand-filtration", "reverse-osmosis", "uv-sterilization"]
+    },
+    {
+      "slug": "sand-filtration",
+      "title": "Sand & Multimedia Filtration",
+      "category": "Filtration & Conditioning",
+      "icon": "filter",
+      "short": "Pressure media filters removing suspended solids and turbidity down to 10–20 micron.",
+      "overview": "Multimedia pressure filters use graded layers of anthracite, sand and support gravel to capture suspended solids through depth filtration. They are the workhorse first stage of most treatment plants, protecting downstream equipment from fouling and abrasion.",
+      "applications": ["Well and surface water clarification", "RO and softener pretreatment", "Cooling water side-stream filtration", "Pool and irrigation systems", "Backwashable pre-filtration everywhere"],
+      "advantages": ["Robust, low-cost solids removal", "Automatic time or ΔP-triggered backwash", "Steel or composite vessels, any capacity", "Multimedia beds for finer cut-off", "Decades of service life"],
+      "faqs": [
+        { "q": "What particle size does a multimedia filter remove?", "a": "Well-designed multimedia beds capture solids down to roughly 10–20 µm; with coagulant dosing ahead of the filter, effective removal extends considerably finer." },
+        { "q": "How is backwash triggered?", "a": "By differential pressure across the bed, elapsed time or volume — whichever comes first. Backwash uses filtered water and takes about 10–15 minutes." },
+        { "q": "Sand filter or UF?", "a": "Media filtration is economical and robust for steady feeds; UF gives an absolute barrier and consistent SDI for membrane pretreatment. We often combine both." }
+      ],
+      "related": ["activated-carbon", "iron-removal", "ultrafiltration"]
+    },
+    {
+      "slug": "iron-removal",
+      "title": "Iron & Manganese Removal",
+      "category": "Filtration & Conditioning",
+      "icon": "filter",
+      "short": "Catalytic oxidation filters eliminating iron, manganese and hydrogen sulfide from well water.",
+      "overview": "Dissolved iron and manganese stain fixtures, foul membranes and ruin product quality. Our systems oxidize dissolved metals with air, chlorine or permanganate and capture the precipitate on catalytic media beds engineered for your specific water chemistry.",
+      "applications": ["Well water treatment", "Beverage & food plants on groundwater", "Boiler and cooling pretreatment", "Hotels & resorts with private wells", "Municipal groundwater schemes"],
+      "advantages": ["Iron and manganese below 0.05 ppm", "Catalytic media with long service life", "Combined H₂S odor removal", "Automatic backwash operation", "Designed from lab analysis of your well"],
+      "faqs": [
+        { "q": "Why does my water stain everything orange?", "a": "Dissolved ferrous iron oxidizes on contact with air, forming rust particles. Even 0.3 ppm causes visible staining — our systems reduce iron below detectable staining thresholds." },
+        { "q": "Which oxidation method is used?", "a": "Air injection suits moderate iron levels; chlorine or permanganate dosing handles high iron, manganese and H₂S. Media selection follows the oxidant choice." },
+        { "q": "Does a softener remove iron?", "a": "Only small amounts, and iron progressively poisons the resin. Dedicated iron removal ahead of a softener is the correct engineering solution." }
+      ],
+      "related": ["sand-filtration", "water-softening", "chemical-dosing"]
+    },
+    {
+      "slug": "demineralization",
+      "title": "Demineralization (DI)",
+      "category": "Membrane Systems",
+      "icon": "flask",
+      "short": "Twin-bed and mixed-bed ion exchange producing high-purity water to 18.2 MΩ·cm.",
+      "overview": "Demineralization removes virtually all dissolved ions through cation and anion exchange resins, producing high-purity water for boilers, laboratories, pharmaceuticals and electronics. We design twin-bed, mixed-bed and polishing configurations, standalone or downstream of RO.",
+      "applications": ["High-pressure boiler feed", "Power plant make-up water", "Laboratory & pharmaceutical water", "Electronics & surface treatment", "Battery and glass manufacturing"],
+      "advantages": ["Conductivity < 0.1 µS/cm achievable", "RO + mixed-bed hybrid designs cut chemical use", "Automatic regeneration sequences", "Silica removal for turbine-grade steam", "Portable exchange service available"],
+      "faqs": [
+        { "q": "RO + EDI or ion exchange DI?", "a": "For continuous high-purity demand, RO followed by EDI eliminates regeneration chemicals entirely. Classic ion exchange remains cost-effective for intermittent or smaller duties." },
+        { "q": "What purity does a mixed bed achieve?", "a": "Down to 0.055 µS/cm (18.2 MΩ·cm) with silica < 5 ppb — suitable for the most demanding laboratory and power applications." },
+        { "q": "How are resins regenerated?", "a": "Cation resin with hydrochloric or sulfuric acid, anion resin with caustic soda, in automated sequences with full neutralization of waste regenerant." }
+      ],
+      "related": ["edi-systems", "reverse-osmosis", "water-softening"]
+    },
+    {
+      "slug": "edi-systems",
+      "title": "EDI Systems",
+      "category": "Membrane Systems",
+      "icon": "zap",
+      "short": "Chemical-free electrodeionization polishing RO permeate to ultrapure quality continuously.",
+      "overview": "Electrodeionization combines ion exchange resin with ion-selective membranes and a DC field to continuously produce ultrapure water without chemical regeneration. Fed with RO permeate, EDI delivers 16–18 MΩ·cm water for power, pharmaceutical and microelectronics applications.",
+      "applications": ["Power plant boiler make-up", "Pharmaceutical WFI pretreatment", "Semiconductor ultrapure water", "Laboratory water systems", "Hydrogen electrolysis feed"],
+      "advantages": ["No regeneration chemicals whatsoever", "Continuous steady-state purity", "Small footprint, modular stacks", "Low operating cost after RO", "Predictable, drift-free performance"],
+      "faqs": [
+        { "q": "What feed water does EDI require?", "a": "RO permeate with hardness < 1 ppm, CO₂ < 5 ppm and silica < 1 ppm. We design the upstream RO (often double-pass) specifically to meet EDI feed specs." },
+        { "q": "What purity does EDI deliver?", "a": "Typically 16–18.2 MΩ·cm resistivity with > 99% silica and boron removal when properly fed." },
+        { "q": "How long do EDI stacks last?", "a": "7–10 years is common with correct feed quality — the dominant failure cause is hardness scaling from upstream upsets, which our designs guard against." }
+      ],
+      "related": ["demineralization", "reverse-osmosis", "ultrafiltration"]
+    },
+    {
+      "slug": "wastewater-treatment",
+      "title": "Wastewater Treatment",
+      "category": "Wastewater",
+      "icon": "recycle",
+      "short": "Complete industrial and municipal wastewater plants — biological, physicochemical and reuse.",
+      "overview": "We engineer complete wastewater treatment plants: screening, equalization, physicochemical treatment, biological processes (MBR, MBBR, SBR, activated sludge), clarification, sludge handling and tertiary polishing for discharge compliance or full reuse.",
+      "applications": ["Factory effluent treatment", "Municipal sewage plants", "Food industry high-COD streams", "Hotel & resort STPs", "Zero liquid discharge schemes"],
+      "advantages": ["Guaranteed discharge compliance", "Reuse-grade effluent options", "Compact packaged or civil designs", "Full sludge management scope", "Operation & maintenance contracts"],
+      "faqs": [
+        { "q": "Can treated wastewater be reused?", "a": "Yes — with MBR or tertiary UF/RO polishing, effluent reaches irrigation, cooling tower or even process-grade quality, dramatically cutting freshwater cost." },
+        { "q": "Which biological process fits my plant?", "a": "MBR for reuse and tight footprints, MBBR for upgrades and shock loads, SBR for flexible small-to-medium duties. We select from your load profile, space and effluent targets." },
+        { "q": "Do you operate the plants you build?", "a": "Yes. We offer full O&M contracts including staffing, chemicals, sludge disposal, compliance reporting and performance guarantees." }
+      ],
+      "related": ["mbr", "mbbr", "daf"]
+    },
+    {
+      "slug": "mbr",
+      "title": "MBR — Membrane Bioreactor",
+      "category": "Wastewater",
+      "icon": "recycle",
+      "short": "Biological treatment with membrane separation — reuse-grade effluent from a minimal footprint.",
+      "overview": "Membrane bioreactors combine activated sludge biology with submerged UF membranes, replacing clarifiers entirely. MBR plants run at high biomass concentrations, occupy a fraction of conventional footprint and deliver disinfected, reuse-ready effluent directly.",
+      "applications": ["Water reuse projects", "Hotels, malls & residential compounds", "Space-constrained industrial sites", "Plant upgrades within existing tanks", "High-strength food & beverage effluent"],
+      "advantages": ["Effluent turbidity < 1 NTU, virtually bacteria-free", "50–70% smaller footprint than conventional", "No clarifier, no sludge bulking issues", "Direct feed to RO for full reuse", "Stable under load variations"],
+      "faqs": [
+        { "q": "What effluent quality does MBR produce?", "a": "Typically BOD < 5 mg/L, TSS < 1 mg/L and near-complete bacteria removal — suitable for irrigation and flushing reuse without further filtration." },
+        { "q": "How are MBR membranes cleaned?", "a": "Continuous air scouring plus periodic maintenance cleans with hypochlorite and citric acid, all automated. Recovery cleans run once or twice per year." },
+        { "q": "Is MBR expensive to run?", "a": "Energy is moderately higher than conventional plants due to membrane aeration, but savings on footprint, clarifiers and reuse water usually dominate lifecycle cost." }
+      ],
+      "related": ["wastewater-treatment", "mbbr", "ultrafiltration"]
+    },
+    {
+      "slug": "mbbr",
+      "title": "MBBR — Moving Bed Biofilm Reactor",
+      "category": "Wastewater",
+      "icon": "recycle",
+      "short": "Biofilm carriers delivering robust, compact biological treatment and easy plant upgrades.",
+      "overview": "MBBR grows biomass on thousands of protected plastic carriers kept in motion by aeration, packing high treatment capacity into small tanks with no sludge recycle. It is exceptionally resistant to shock loads and ideal for upgrading overloaded plants within existing volumes.",
+      "applications": ["Upgrading overloaded activated sludge plants", "Food processing effluent", "Compact packaged STPs", "Nitrification add-on stages", "Pulp, paper and petrochemical effluent"],
+      "advantages": ["Shock-load resilient biofilm process", "No sludge return system needed", "Upgrades inside existing tanks", "Simple operation, minimal supervision", "Stable nitrification in cold conditions"],
+      "faqs": [
+        { "q": "How does MBBR differ from activated sludge?", "a": "Biomass lives on carriers instead of in suspension, so no recycle pumping or MLSS control is needed and the biology is far more resistant to washout and toxic shock." },
+        { "q": "Can MBBR upgrade my existing plant?", "a": "Yes — adding carriers to existing aeration tanks can double or triple capacity without civil works, one of the most cost-effective plant upgrades available." },
+        { "q": "What fill fraction of carriers is used?", "a": "Typically 30–67% of tank volume, engineered from the organic load and target removal rates." }
+      ],
+      "related": ["mbr", "sbr", "wastewater-treatment"]
+    },
+    {
+      "slug": "sbr",
+      "title": "SBR — Sequencing Batch Reactor",
+      "category": "Wastewater",
+      "icon": "recycle",
+      "short": "Time-sequenced fill/react/settle/decant treatment — flexible, economical, single-tank biology.",
+      "overview": "SBR performs equalization, aeration, settling and decanting sequentially in one tank on a programmed cycle, eliminating separate clarifiers. Its cycle-based control adapts easily to variable flows, making it a favorite for municipalities and industries with fluctuating loads.",
+      "applications": ["Small-to-medium municipal plants", "Seasonal facilities (resorts, campuses)", "Industrial batch discharges", "Nutrient removal duties", "Landfill leachate treatment"],
+      "advantages": ["Single-tank simplicity, no clarifier", "Handles wide flow variation by cycle tuning", "Excellent nitrogen & phosphorus removal", "Lower civil cost than continuous plants", "Fully automated PLC cycles"],
+      "faqs": [
+        { "q": "How does an SBR handle peak flows?", "a": "Cycle times and the number of parallel basins adjust automatically to flow; storm cycles shorten aeration to pass peak volumes while maintaining treatment." },
+        { "q": "Is SBR good at nutrient removal?", "a": "Excellent — anoxic and anaerobic phases are programmed into the cycle, achieving biological nitrogen and phosphorus removal without extra tanks." },
+        { "q": "What supervision does an SBR need?", "a": "Minimal: the PLC runs all sequences. Daily checks plus routine sludge wasting and instrument calibration are the main duties." }
+      ],
+      "related": ["mbbr", "wastewater-treatment", "daf"]
+    },
+    {
+      "slug": "daf",
+      "title": "DAF — Dissolved Air Flotation",
+      "category": "Wastewater",
+      "icon": "bubbles",
+      "short": "Micro-bubble flotation removing fats, oils, grease and suspended solids from effluent.",
+      "overview": "Dissolved air flotation saturates a recycle stream with air under pressure and releases it into the influent, forming micro-bubbles that float solids, fats, oils and grease to the surface for skimming. With chemical conditioning, DAF removes the bulk of TSS, FOG and associated COD ahead of biological treatment.",
+      "applications": ["Food & beverage effluent (dairy, meat, oils)", "Slaughterhouse and fish processing", "Petrochemical oily water", "Paper mill white water", "Pre-treatment before biological stages"],
+      "advantages": ["90%+ TSS and FOG removal with coagulation", "Protects and unloads downstream biology", "Compact footprint vs. settling", "Thick float sludge lowers disposal cost", "Stainless or coated steel construction"],
+      "faqs": [
+        { "q": "When is DAF required?", "a": "Whenever effluent carries significant fats, oils, grease or light solids that settle poorly — typical of food industries — DAF is the standard primary treatment." },
+        { "q": "Does DAF need chemicals?", "a": "Coagulant and flocculant dosing dramatically improves removal and is included in most designs; some oily-water duties run chemical-free." },
+        { "q": "What does the float sludge contain?", "a": "Concentrated fats and solids at 3–6% dryness, suitable for dewatering, rendering or biogas feedstock depending on the industry." }
+      ],
+      "related": ["wastewater-treatment", "chemical-dosing", "mbr"]
+    },
+    {
+      "slug": "chemical-dosing",
+      "title": "Chemical Dosing Systems",
+      "category": "Disinfection & Dosing",
+      "icon": "flask",
+      "short": "Precision metering skids for antiscalant, coagulant, pH control, chlorination and more.",
+      "overview": "Accurate chemical dosing underpins every treatment process. We build complete dosing packages — tanks, metering pumps, calibration columns, mixers, level and flow instrumentation — with proportional or closed-loop control tied into your plant automation.",
+      "applications": ["Antiscalant & SMBS dosing for RO", "Coagulant / flocculant for clarification", "pH correction (acid / caustic)", "Chlorination & dechlorination", "Boiler and cooling water conditioning"],
+      "advantages": ["Flow-proportional or sensor-driven closed loop", "Duty/standby pump configurations", "Chemical-resistant materials throughout", "Bunded tanks and safety showers per code", "Pre-assembled, tested skids"],
+      "faqs": [
+        { "q": "How is the dose rate controlled?", "a": "Either proportional to a flow signal or closed-loop from an analyzer (pH, ORP, residual chlorine). Both schemes are standard in our PLC-controlled skids." },
+        { "q": "What turndown do metering pumps offer?", "a": "Modern digital diaphragm pumps offer up to 1000:1 turndown, holding accuracy across widely varying plant flows." },
+        { "q": "Do you supply the chemicals too?", "a": "We commission with initial fills and can contract ongoing supply of antiscalants, coagulants and cleaning chemicals with periodic performance audits." }
+      ],
+      "related": ["reverse-osmosis", "daf", "uv-sterilization"]
+    },
+    {
+      "slug": "uv-sterilization",
+      "title": "UV Sterilization",
+      "category": "Disinfection & Dosing",
+      "icon": "sun",
+      "short": "Chemical-free disinfection inactivating 99.99% of bacteria, viruses and protozoa.",
+      "overview": "Ultraviolet light at 254 nm destroys the DNA of microorganisms in seconds, disinfecting without chemicals, taste change or by-products. We size validated UV systems by dose (mJ/cm²), UVT and flow for drinking water, process loops and effluent disinfection.",
+      "applications": ["Drinking & bottled water disinfection", "Pharmaceutical & food process loops", "RO permeate and tank protection", "Treated effluent disinfection", "TOC reduction (185 nm) in ultrapure loops"],
+      "advantages": ["4-log (99.99%) pathogen inactivation", "No chemicals, no by-products, no taste change", "Effective against chlorine-resistant protozoa", "Instant action, minimal footprint", "Dose-monitored validated reactors"],
+      "faqs": [
+        { "q": "What UV dose do I need?", "a": "40 mJ/cm² is the benchmark for drinking water disinfection. Pharmaceutical and effluent duties are dosed per their specific validation targets." },
+        { "q": "How often are lamps replaced?", "a": "Every 9,000–16,000 operating hours (roughly annually), with quartz sleeve cleaning in between. Intensity sensors warn before output falls below the validated dose." },
+        { "q": "Does UV work in turbid water?", "a": "Turbidity shields microbes from the light. Water should be filtered first — we verify UV transmittance (UVT) and design accordingly." }
+      ],
+      "related": ["ozone-systems", "activated-carbon", "reverse-osmosis"]
+    },
+    {
+      "slug": "ozone-systems",
+      "title": "Ozone Systems",
+      "category": "Disinfection & Dosing",
+      "icon": "wind",
+      "short": "On-site ozone generation for powerful oxidation, disinfection and taste/odor control.",
+      "overview": "Ozone is the most powerful commercially applied oxidant, generated on demand from oxygen. It disinfects, breaks down organics, removes color, taste, odor, iron and manganese, and leaves only oxygen as a by-product. We deliver complete systems: generators, contact tanks, diffusion and destructors.",
+      "applications": ["Bottled water disinfection & shelf life", "Taste, odor & color removal", "Cooling tower chemical-free treatment", "CIP and food-surface sanitation", "Advanced oxidation of micropollutants"],
+      "advantages": ["3000× faster oxidation than chlorine", "No chemical storage — generated on site", "No chlorinated by-products", "Simultaneous Fe/Mn oxidation", "Automatic residual control"],
+      "faqs": [
+        { "q": "Is ozone safe to operate?", "a": "Yes, when engineered properly: ambient monitors, off-gas destructors and interlocks are part of every system we build, meeting occupational exposure standards." },
+        { "q": "Why ozonate bottled water?", "a": "A small ozone residual sanitizes the bottle and cap at filling, then reverts to oxygen within hours — the industry-standard method for shelf-stable bottled water." },
+        { "q": "Ozone or UV?", "a": "UV disinfects at lower cost; ozone additionally oxidizes organics, color and metals and provides a temporary residual. Many high-end plants use both." }
+      ],
+      "related": ["uv-sterilization", "activated-carbon", "chemical-dosing"]
+    },
+    {
+      "slug": "industrial-plumbing",
+      "title": "Industrial Plumbing",
+      "category": "Mechanical & MEP",
+      "icon": "pipes",
+      "short": "Process piping, pump stations and utility networks in steel, stainless and thermoplastics.",
+      "overview": "Our mechanical division designs and installs complete industrial piping systems — process water, compressed air, steam, condensate and chemical lines — in carbon steel, stainless steel, PPR, HDPE and PVC-U, with certified welding and full test documentation.",
+      "applications": ["Plant utility networks", "Pump rooms & transfer stations", "Tank farms & chemical lines", "Hygienic stainless process piping", "Hot water & steam distribution"],
+      "advantages": ["Certified welders & fusion technicians", "3D routing and isometric deliverables", "Hydrotest & flushing documentation", "Material selection engineering", "Turnkey with our treatment scope"],
+      "faqs": [
+        { "q": "Which pipe materials do you install?", "a": "Carbon steel, 304/316 stainless (orbital-welded hygienic on request), PPR, HDPE, PVC-U/C and lined systems for aggressive chemicals — selected by pressure, temperature and media." },
+        { "q": "Do you handle design as well as installation?", "a": "Yes — hydraulic calculations, pump selection, 3D routing, supports and stress considerations are all produced in-house before fabrication." },
+        { "q": "Can you work in operating plants?", "a": "The majority of our piping work is in live facilities. We plan tie-ins, shutdown windows and hot-work permits with your operations team." }
+      ],
+      "related": ["hvac", "fire-fighting", "maintenance"]
+    },
+    {
+      "slug": "hvac",
+      "title": "HVAC Systems",
+      "category": "Mechanical & MEP",
+      "icon": "fan",
+      "short": "Chilled water plants, ventilation and climate systems engineered alongside your water infrastructure.",
+      "overview": "We deliver heating, ventilation and air conditioning as part of full MEP scope: chilled water plants, cooling towers, air handling units, ducting and BMS integration — with particular strength in the water side of HVAC where our treatment expertise protects your investment.",
+      "applications": ["Chilled water plants & cooling towers", "Industrial ventilation & extraction", "Clean-area HVAC for food & pharma", "Hotel and commercial building systems", "Condenser water treatment packages"],
+      "advantages": ["One contractor for HVAC + water treatment", "Cooling water chemistry expertise built in", "Energy-optimized plant sequencing", "BMS / SCADA integration", "Full commissioning & TAB reports"],
+      "faqs": [
+        { "q": "Why combine HVAC with water treatment?", "a": "Cooling towers and chilled loops live or die by water chemistry. As water engineers we design the treatment, filtration and dosing that keep HVAC plants efficient and corrosion-free." },
+        { "q": "Do you retrofit existing plants?", "a": "Yes — chiller replacements, tower refurbishments, pump upgrades and controls modernization with minimal downtime are core retrofit services." },
+        { "q": "What standards do you design to?", "a": "ASHRAE and SMACNA guidelines, with local code compliance and full testing, adjusting and balancing documentation at handover." }
+      ],
+      "related": ["industrial-plumbing", "fire-fighting", "automation"]
+    },
+    {
+      "slug": "fire-fighting",
+      "title": "Fire Fighting Systems",
+      "category": "Mechanical & MEP",
+      "icon": "flame",
+      "short": "Fire pump rooms, hydrant and sprinkler networks designed and installed to NFPA standards.",
+      "overview": "We design and install complete fire protection systems — fire pump sets, hydrant and hose reel networks, sprinkler systems and fire water storage — engineered to NFPA standards and coordinated seamlessly with plant utility and treatment infrastructure.",
+      "applications": ["Factories & warehouses", "Hotels & commercial buildings", "Fuel and chemical storage areas", "Pump rooms with jockey/diesel sets", "Fire water tanks & reservoirs"],
+      "advantages": ["NFPA-compliant hydraulic design", "Certified pump room packages", "Integration with plant water systems", "Full authority approval support", "Testing & maintenance contracts"],
+      "faqs": [
+        { "q": "What does a fire pump room include?", "a": "Typically an electric duty pump, diesel standby, jockey pump, controllers, test header and valves — assembled per NFPA 20 and witness-tested before handover." },
+        { "q": "Do you obtain civil defense approvals?", "a": "Yes, we prepare calculation notes and drawings for authority submission and attend inspections through to final approval." },
+        { "q": "Can fire water storage be shared with process water?", "a": "Codes require a dedicated fire reserve; we design combined tanks with protected fire volumes where regulations allow, saving space and cost." }
+      ],
+      "related": ["industrial-plumbing", "hvac", "maintenance"]
+    },
+    {
+      "slug": "maintenance",
+      "title": "Maintenance & After-Sales",
+      "category": "Digital & Support",
+      "icon": "wrench",
+      "short": "Preventive maintenance contracts, spare parts and 24/7 emergency response for any water plant.",
+      "overview": "Our service division keeps water plants — ours or anyone's — performing at design specification. Scheduled preventive maintenance, membrane cleaning and replacement, resin changes, calibration, spare parts stock and 24/7 emergency callout, all under measurable service level agreements.",
+      "applications": ["Annual maintenance contracts", "Membrane CIP & replacement", "Media and resin rebedding", "Instrument calibration", "Emergency breakdown response"],
+      "advantages": ["24/7 emergency hotline", "Guaranteed response-time SLAs", "OEM-agnostic — we service all brands", "Consumables & spares inventory", "Performance reports after every visit"],
+      "faqs": [
+        { "q": "Do you service plants you didn't build?", "a": "Yes — a large share of our contracts are third-party plants. We start with a condition audit, then propose a maintenance program with performance baselines." },
+        { "q": "What does a preventive visit include?", "a": "Performance data logging, instrument checks and calibration, mechanical inspection, chemical stock review and a written report with recommendations — typically monthly or quarterly." },
+        { "q": "How fast is emergency response?", "a": "Contract customers receive guaranteed response times, typically 4–24 hours by region, with critical spares reserved in our warehouse." }
+      ],
+      "related": ["automation", "scada", "engineering-consulting"]
+    },
+    {
+      "slug": "automation",
+      "title": "Automation & Control",
+      "category": "Digital & Support",
+      "icon": "cpu",
+      "short": "PLC panels, instrumentation and smart control turning water plants into hands-off operations.",
+      "overview": "We engineer complete automation for water infrastructure: control philosophy, PLC programming, motor control centers, field instrumentation and safety interlocks. Every system we ship runs unattended sequences — backwash, regeneration, CIP, dosing — with operator-friendly HMIs.",
+      "applications": ["New plant control systems", "Legacy plant modernization", "Instrumentation upgrades", "Motor control centers & VFDs", "Interlock & safety systems"],
+      "advantages": ["In-house PLC & HMI programming", "Major platform expertise (Siemens, AB, Schneider)", "Documented code & loop drawings", "Energy-optimizing VFD control", "Remote support access"],
+      "faqs": [
+        { "q": "Can you automate an old manual plant?", "a": "Yes — retrofit automation with new instruments, actuated valves and a PLC panel is one of our most requested upgrades, typically repaying itself in labor and chemical savings." },
+        { "q": "Which PLC brands do you program?", "a": "Siemens, Allen-Bradley and Schneider as standard; others on request. You receive commented source code and full documentation." },
+        { "q": "What instrumentation matters most?", "a": "Flow, pressure, conductivity, pH and level form the core; ORP, turbidity and chlorine analyzers follow per process. We specify industrial-grade instruments with 4–20 mA/digital interfaces." }
+      ],
+      "related": ["scada", "maintenance", "engineering-consulting"]
+    },
+    {
+      "slug": "scada",
+      "title": "SCADA & Remote Monitoring",
+      "category": "Digital & Support",
+      "icon": "monitor",
+      "short": "Plant-wide supervision, trending, alarming and secure remote access from any device.",
+      "overview": "Our SCADA solutions unify every pump, valve and sensor into one supervisory picture: real-time mimics, historical trending, alarm management, downtime and consumption reports, with secure VPN access from desktop or mobile. Cloud dashboards let managers watch every site in one screen.",
+      "applications": ["Multi-site plant supervision", "Municipal network monitoring", "Alarm dial-out & escalation", "Regulatory data logging & reports", "Energy and chemical consumption analytics"],
+      "advantages": ["Any-device secure remote access", "Historian with unlimited trending", "Automated compliance reporting", "Predictive maintenance analytics", "Open protocols — no vendor lock-in"],
+      "faqs": [
+        { "q": "Is remote access secure?", "a": "Access rides encrypted VPN tunnels with role-based accounts and audit logging; control actions can be restricted to view-only per user or per site." },
+        { "q": "Can SCADA cover multiple sites?", "a": "Yes — our cloud architecture aggregates any number of plants into one dashboard with per-site drill-down, ideal for operators managing distributed assets." },
+        { "q": "What reports are generated?", "a": "Daily production, consumption, alarm history, runtime and compliance reports are generated automatically and emailed or exported to your systems." }
+      ],
+      "related": ["automation", "maintenance", "engineering-consulting"]
+    },
+    {
+      "slug": "engineering-consulting",
+      "title": "Engineering Consulting",
+      "category": "Digital & Support",
+      "icon": "compass",
+      "short": "Feasibility studies, process audits, plant troubleshooting and owner's engineering services.",
+      "overview": "Our consulting practice puts senior process engineers at your side: water source studies, treatment feasibility and technology selection, plant audits and optimization, troubleshooting underperforming systems, tender documents and owner's engineering through construction.",
+      "applications": ["Feasibility & technology selection studies", "Plant performance audits", "Troubleshooting & optimization", "Tender specification & bid evaluation", "Owner's engineer / supervision"],
+      "advantages": ["Vendor-neutral recommendations", "Hands-on plant engineering background", "Lab and pilot testing capability", "Lifecycle cost modeling", "Clear, decision-ready reports"],
+      "faqs": [
+        { "q": "My plant underperforms — where do you start?", "a": "With data: a structured audit of feed water, instruments, operating logs and equipment condition, usually identifying root causes within days and quick wins immediately." },
+        { "q": "Do you write tender documents?", "a": "Yes — complete technical specifications, datasheets, evaluation criteria and contract schedules, plus bid evaluation and negotiation support." },
+        { "q": "Can you pilot-test before we invest?", "a": "We operate pilot units for membranes, media and biological processes to de-risk full-scale designs with real performance data from your actual water." }
+      ],
+      "related": ["automation", "maintenance", "wastewater-treatment"]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "brand": {
+    "companyName": "WAD — Water Algerian Design",
+    "shortName": "WAD",
+    "tagline": "Industrial Water, Treated Without Compromise",
+    "logoText": "WAD",
+    "logoUrl": "/uploads/Untitled--20-x-15-cm--mrnjlzt8.png",
+    "faviconUrl": ""
+  },
+  "colors": {
+    "primary": "#0a1930",
+    "primaryLight": "#12294d",
+    "accent": "#22d3ee",
+    "accentDeep": "#0891b2",
+    "surface": "#f6f9fc"
+  },
+  "contact": {
+    "phone": "+213 770 63 61 06",
+    "email": "malek.ouldouali@gmail.com",
+    "whatsapp": "+213 770 63 61 06",
+    "address": "35 Rue Mohamed Garidi, Kouba, Algiers, Algeria",
+    "hours": "8:00 AM – 4:00 PM, Saturday to Thursday",
+    "mapEmbed": "https://www.google.com/maps?q=35%20Rue%20Mohamed%20Garidi%2C%20Kouba%2C%20Alger&output=embed",
+    "mapLink": "https://www.google.com/maps/search/?api=1&query=35+Rue+Mohamed+Garidi+Kouba+Alger",
+    "departments": [
+      {
+        "name": "Water Treatment",
+        "email": "malek.ouldouali@gmail.com",
+        "phone": "+213 770 63 61 06"
+      },
+      {
+        "name": "Mechanical Works",
+        "email": "contact@gte-process.com",
+        "phone": "+213 770 25 87 44"
+      },
+      {
+        "name": "Commercial",
+        "email": "contact@gte-process.com",
+        "phone": "+213 560 81 82 67"
+      },
+      {
+        "name": "Workshop — Khemis El Khechna",
+        "email": "contact@gte-process.com",
+        "phone": "+213 560 81 82 67"
+      }
+    ]
+  },
+  "social": {
+    "linkedin": "#",
+    "facebook": "#",
+    "instagram": "#"
+  },
+  "navbar": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "Technologies",
+      "href": "/technologies"
+    },
+    {
+      "label": "Products",
+      "href": "/products"
+    },
+    {
+      "label": "Projects",
+      "href": "/projects"
+    },
+    {
+      "label": "References",
+      "href": "/references"
+    },
+    {
+      "label": "Resources",
+      "href": "/blog"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  ],
+  "footer": {
+    "description": "Eurl. Water Algerian Design — a company of the GTE group. From the component to the site, we assemble reverse osmosis systems, design water treatment stations and deliver the industrial installations that go with them, under a single responsibility.",
+    "columns": [
+      {
+        "title": "Company",
+        "links": [
+          {
+            "label": "About the Group",
+            "href": "/about"
+          },
+          {
+            "label": "Projects",
+            "href": "/projects"
+          },
+          {
+            "label": "References",
+            "href": "/references"
+          },
+          {
+            "label": "Resources",
+            "href": "/blog"
+          },
+          {
+            "label": "FAQ",
+            "href": "/faq"
+          }
+        ]
+      },
+      {
+        "title": "Expertise",
+        "links": [
+          {
+            "label": "Reverse Osmosis",
+            "href": "/services/reverse-osmosis"
+          },
+          {
+            "label": "Pretreatment",
+            "href": "/services/sand-filtration"
+          },
+          {
+            "label": "Wastewater Treatment",
+            "href": "/services/wastewater-treatment"
+          },
+          {
+            "label": "HVAC & Mechanical",
+            "href": "/services/hvac"
+          },
+          {
+            "label": "All Services",
+            "href": "/services"
+          }
+        ]
+      },
+      {
+        "title": "Get Started",
+        "links": [
+          {
+            "label": "Request a Quote",
+            "href": "/quote"
+          },
+          {
+            "label": "Contact Us",
+            "href": "/contact"
+          },
+          {
+            "label": "RO Demonstration",
+            "href": "/technologies/ro-demonstration"
+          },
+          {
+            "label": "Privacy Policy",
+            "href": "/privacy"
+          },
+          {
+            "label": "Terms & Conditions",
+            "href": "/terms"
+          }
+        ]
+      }
+    ],
+    "bottomNote": "Eurl. Water Algerian Design — WAD. All rights reserved."
+  },
+  "seo": {
+    "titleTemplate": "%s | WAD — Water Algerian Design",
+    "defaultTitle": "WAD — Water Algerian Design · Industrial Water Treatment in Algeria",
+    "description": "WAD (Eurl. Water Algerian Design), a company of the GTE group: reverse osmosis assembly, water treatment and industrial installations across Algeria. 80 staff, from the component to the site.",
+    "keywords": "water treatment Algeria, reverse osmosis, WAD, Water Algerian Design, GTE, desalination, wastewater, HVAC, industrial installations",
+    "ogImage": ""
+  },
+  "hero": {
+    "videoUrl": "/uploads/hero-bg.mp4",
+    "posterUrl": "/uploads/wad/img-005.jpg"
+  }
+}

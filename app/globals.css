@@ -1,0 +1,236 @@
+@import "tailwindcss";
+
+/* Brand tokens are injected at runtime on :root from content/settings.json
+   (see app/layout.tsx) so the entire palette is editable from the admin. */
+:root {
+  --brand-primary: #0a1930;
+  --brand-primary-light: #12294d;
+  --brand-accent: #22d3ee;
+  --brand-accent-deep: #0891b2;
+  --brand-surface: #f6f9fc;
+}
+
+@theme inline {
+  --color-primary: var(--brand-primary);
+  --color-primary-light: var(--brand-primary-light);
+  --color-accent: var(--brand-accent);
+  --color-accent-deep: var(--brand-accent-deep);
+  --color-surface: var(--brand-surface);
+  --font-heading: var(--font-sora), ui-sans-serif, system-ui;
+  --font-body: var(--font-inter), ui-sans-serif, system-ui;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background: #fff;
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* --------------------- Premium interaction feel --------------------- */
+/* Remove the mobile tap-highlight flash and the 300ms touch delay so
+   every click registers instantly. */
+a,
+button,
+summary,
+select,
+label,
+[role="button"] {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+/* Snappy, tactile press feedback on all buttons and primary CTAs.
+   These unlayered rules win over Tailwind's utility layer, so hover
+   scale-up still applies on hover while the press takes over instantly
+   on :active — the button acknowledges the click the moment you touch it. */
+.btn-liquid,
+button:not(:disabled),
+[role="button"] {
+  transition:
+    transform 0.14s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    opacity 0.2s ease;
+}
+.btn-liquid:active,
+button:not(:disabled):active,
+[role="button"]:active {
+  transform: scale(0.96);
+  transition-duration: 0.05s;
+}
+button:disabled {
+  cursor: not-allowed;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+}
+
+/* ------------------------------ Arabic / RTL ------------------------------ */
+:root[dir="rtl"] body,
+:root[dir="rtl"] input,
+:root[dir="rtl"] textarea,
+:root[dir="rtl"] select,
+:root[dir="rtl"] button {
+  font-family: var(--font-cairo), var(--font-body);
+}
+:root[dir="rtl"] h1,
+:root[dir="rtl"] h2,
+:root[dir="rtl"] h3,
+:root[dir="rtl"] h4,
+:root[dir="rtl"] h5 {
+  font-family: var(--font-cairo), var(--font-heading);
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+
+/* The admin dashboard is English-only by design: keep it LTR and on the
+   Latin fonts even when a visitor's locale cookie is Arabic. */
+[data-admin-root] {
+  direction: ltr;
+  text-align: left;
+}
+:root[dir="rtl"] [data-admin-root],
+:root[dir="rtl"] [data-admin-root] input,
+:root[dir="rtl"] [data-admin-root] textarea,
+:root[dir="rtl"] [data-admin-root] select,
+:root[dir="rtl"] [data-admin-root] button {
+  font-family: var(--font-inter), var(--font-body);
+}
+:root[dir="rtl"] [data-admin-root] h1,
+:root[dir="rtl"] [data-admin-root] h2,
+:root[dir="rtl"] [data-admin-root] h3,
+:root[dir="rtl"] [data-admin-root] h4,
+:root[dir="rtl"] [data-admin-root] h5 {
+  font-family: var(--font-sora), var(--font-heading);
+  letter-spacing: -0.02em;
+}
+/* Keep the uppercase-tracked Latin eyebrows readable in Arabic */
+:root[dir="rtl"] .tracking-\[0\.25em\],
+:root[dir="rtl"] .tracking-\[0\.3em\],
+:root[dir="rtl"] .tracking-widest,
+:root[dir="rtl"] .tracking-\[0\.2em\] {
+  letter-spacing: 0.05em;
+}
+/* Numbers and brand codes read left-to-right even inside RTL text */
+:root[dir="rtl"] .tabular-nums,
+:root[dir="rtl"] [data-ltr] {
+  direction: ltr;
+  unicode-bidi: embed;
+}
+
+::selection {
+  background: var(--brand-accent);
+  color: var(--brand-primary);
+}
+
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: var(--brand-primary); }
+::-webkit-scrollbar-thumb { background: var(--brand-accent-deep); border-radius: 5px; }
+
+/* ------------------------------ Glassmorphism ----------------------------- */
+.glass {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+.glass-light {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(10, 25, 48, 0.08);
+}
+
+/* ------------------------------- Animations ------------------------------- */
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-14px); }
+}
+.animate-float-slow { animation: float-slow 6s ease-in-out infinite; }
+
+@keyframes ripple {
+  0% { transform: scale(0.6); opacity: 0.6; }
+  100% { transform: scale(2.4); opacity: 0; }
+}
+.animate-ripple { animation: ripple 3.2s ease-out infinite; }
+
+@keyframes scroll-dot {
+  0% { transform: translateY(0); opacity: 1; }
+  70% { transform: translateY(14px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 0; }
+}
+.animate-scroll-dot { animation: scroll-dot 1.8s ease-in-out infinite; }
+
+@keyframes flow-dash {
+  to { stroke-dashoffset: -24; }
+}
+.animate-flow { animation: flow-dash 1s linear infinite; }
+.animate-flow-slow { animation: flow-dash 2s linear infinite; }
+
+@keyframes bubble-rise {
+  0% { transform: translateY(0) scale(1); opacity: 0.7; }
+  100% { transform: translateY(-60px) scale(1.3); opacity: 0; }
+}
+.animate-bubble { animation: bubble-rise 3s ease-in infinite; }
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+.animate-pulse-glow { animation: pulse-glow 2.4s ease-in-out infinite; }
+
+@keyframes gauge-wobble {
+  0%, 100% { transform: rotate(-4deg); }
+  50% { transform: rotate(4deg); }
+}
+.animate-gauge { animation: gauge-wobble 2s ease-in-out infinite; transform-origin: bottom center; }
+
+@keyframes spin-slow {
+  to { transform: rotate(360deg); }
+}
+.animate-spin-slow { animation: spin-slow 3s linear infinite; transform-origin: center; }
+
+/* Liquid button sheen */
+.btn-liquid {
+  position: relative;
+  overflow: hidden;
+}
+.btn-liquid::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 40%, rgba(255,255,255,0.35) 50%, transparent 60%);
+  transform: translateX(-120%);
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+.btn-liquid:hover::after { transform: translateX(120%); }
+
+/* ------------------------- Global video background ------------------------ */
+/* When a hero video is configured (html[data-video-bg]), dark hero/band
+   sections become translucent so the fixed, persistent video shows through
+   on every page. White sections stay solid and simply cover it. */
+html[data-video-bg] main section.bg-primary {
+  background-color: color-mix(in srgb, var(--brand-primary) 55%, transparent);
+}
+html[data-video-bg] main section.bg-primary .grid-texture {
+  opacity: 0.55;
+}
+
+/* Grid texture for dark sections */
+.grid-texture {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}

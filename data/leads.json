@@ -1,0 +1,17 @@
+[
+  {
+    "type": "contact",
+    "name": "Joe services",
+    "company": "geni",
+    "email": "canva.joe18@gmail.com",
+    "phone": "+213674255603",
+    "country": "algeria",
+    "industry": "Power",
+    "service": "Reverse Osmosis",
+    "message": "test",
+    "page": "/contact",
+    "id": "L-MRJ8I9N8CGAS",
+    "status": "won",
+    "createdAt": "2026-07-13T13:04:39.764Z"
+  }
+]

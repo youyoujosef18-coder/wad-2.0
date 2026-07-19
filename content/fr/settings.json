@@ -1,0 +1,57 @@
+{
+  "brand": { "tagline": "L'eau industrielle, traitée sans compromis" },
+  "contact": {
+    "hours": "8h00 – 16h00, du samedi au jeudi"
+  },
+  "navbar": [
+    { "label": "Accueil" },
+    { "label": "À propos" },
+    { "label": "Services" },
+    { "label": "Technologies" },
+    { "label": "Produits" },
+    { "label": "Projets" },
+    { "label": "Références" },
+    { "label": "Ressources" },
+    { "label": "Contact" }
+  ],
+  "footer": {
+    "description": "Eurl. Water Algerian Design — une société du groupe GTE. Du composant au chantier, nous assemblons les osmoseurs, concevons les stations de traitement et posons les installations industrielles qui vont avec, sous une seule responsabilité.",
+    "columns": [
+      {
+        "title": "Entreprise",
+        "links": [
+          { "label": "À propos du groupe" },
+          { "label": "Projets" },
+          { "label": "Références" },
+          { "label": "Ressources" },
+          { "label": "FAQ" }
+        ]
+      },
+      {
+        "title": "Expertise",
+        "links": [
+          { "label": "Osmose inverse" },
+          { "label": "Prétraitement" },
+          { "label": "Épuration des eaux" },
+          { "label": "CVC & mécanique" },
+          { "label": "Tous les services" }
+        ]
+      },
+      {
+        "title": "Commencer",
+        "links": [
+          { "label": "Demander un devis" },
+          { "label": "Nous contacter" },
+          { "label": "Démonstration RO" },
+          { "label": "Politique de confidentialité" },
+          { "label": "Conditions générales" }
+        ]
+      }
+    ],
+    "bottomNote": "Eurl. Water Algerian Design — WAD. Tous droits réservés."
+  },
+  "seo": {
+    "defaultTitle": "WAD — Water Algerian Design · Traitement d'eau industrielle en Algérie",
+    "description": "WAD (Eurl. Water Algerian Design), société du groupe GTE : assemblage d'osmose inverse, traitement d'eau et installations industrielles en Algérie. 80 collaborateurs, du composant au chantier."
+  }
+}

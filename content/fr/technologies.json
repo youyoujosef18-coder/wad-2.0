@@ -1,0 +1,352 @@
+{
+  "hero": {
+    "eyebrow": "Technologies de traitement de l'eau",
+    "title": "Apprenez comment l'eau est traitée",
+    "text": "Une pédagogie technique interactive, en langage clair. Explorez chaque technologie, puis parcourez le procédé complet d'osmose inverse étape par étape."
+  },
+  "roDemo": {
+    "title": "Osmose inverse — Démonstration interactive",
+    "intro": "Faites défiler pour suivre une goutte d'eau brute à travers les quatorze étapes d'une station RO complète — du bac d'eau brute à la distribution finale. Chaque étape s'anime à votre passage.",
+    "stages": [
+      {
+        "name": "Bac d'eau brute",
+        "description": "Toute station de traitement commence par le stockage. Le bac d'eau brute tamponne l'eau entrante (forage, mer ou réseau de ville) pour que la station reçoive un débit stable et maîtrisé. Le sable et les limons les plus lourds commencent déjà à décanter ici.",
+        "specs": [
+          { "label": "Volume typique", "value": "1 – 24 h de débit de la station" },
+          { "label": "Matériau", "value": "PRV, PE, béton ou acier" },
+          { "label": "Contrôle de niveau", "value": "Flotteur / capteur ultrason" }
+        ],
+        "applications": ["Tampon de débit", "Pré-décantation", "Sécurité d'alimentation"],
+        "benefits": ["Alimentation stable des pompes", "Absorbe les coupures d'alimentation", "Temps de contact pour la pré-chloration"],
+        "maintenance": "Inspection interne et curage annuels ; vérification trimestrielle des capteurs de niveau."
+      },
+      {
+        "name": "Pompe d'eau brute",
+        "description": "Des pompes centrifuges poussent l'eau brute à travers le prétraitement à débit et pression contrôlés. Les variateurs de fréquence ajustent la vitesse exactement à la demande de la station, en économisant l'énergie.",
+        "specs": [
+          { "label": "Type", "value": "Centrifuge horizontale / verticale" },
+          { "label": "Pression typique", "value": "3 – 5 bar" },
+          { "label": "Contrôle", "value": "Variateur, paires marche / secours" }
+        ],
+        "applications": ["Transfert d'alimentation", "Pression motrice du prétraitement"],
+        "benefits": ["Débit stable vers les filtres", "Optimisée par variateur", "Redondance avec pompe de secours"],
+        "maintenance": "Contrôle mensuel des garnitures et vibrations ; graissage et permutation marche / secours selon planning."
+      },
+      {
+        "name": "Filtre à sable / multimédia",
+        "description": "L'eau percole à travers des couches graduées d'anthracite, de sable et de gravier qui retiennent les particules jusqu'à environ 15 microns. C'est la filtration en profondeur — les impuretés sont captées dans tout le lit, puis évacuées lors du lavage à contre-courant automatique.",
+        "specs": [
+          { "label": "Seuil de coupure", "value": "≈ 10 – 20 µm" },
+          { "label": "Vitesse de filtration", "value": "10 – 25 m/h" },
+          { "label": "Déclenchement lavage", "value": "ΔP ≈ 0,8 – 1,0 bar ou minuterie" }
+        ],
+        "applications": ["Élimination de la turbidité", "Protection des membranes", "Prétraitement général"],
+        "benefits": ["Retire les impuretés visibles", "Protège tout l'aval", "Auto-nettoyant par contre-lavage"],
+        "maintenance": "Vérifier l'expansion du lit chaque année ; compléter ou remplacer le média tous les 3–5 ans."
+      },
+      {
+        "name": "Filtre à charbon actif",
+        "description": "Un lit de charbon actif adsorbe le chlore libre, les composés organiques, les goûts et les odeurs. Étape critique : le chlore détruit chimiquement les membranes RO, il doit donc être totalement éliminé avant qu'elles ne soient atteintes.",
+        "specs": [
+          { "label": "Média", "value": "CAG, mesh 8×30 / 12×40" },
+          { "label": "Temps de contact (EBCT)", "value": "≥ 3 – 5 min" },
+          { "label": "Chlore en sortie", "value": "< 0,05 ppm" }
+        ],
+        "applications": ["Déchloration", "Élimination des organiques et odeurs"],
+        "benefits": ["Protège les membranes de l'oxydation", "Améliore goût et odeur", "Réduit l'encrassement organique"],
+        "maintenance": "Tester le chlore en sortie chaque semaine ; remplacer le charbon tous les 12–36 mois avant percée."
+      },
+      {
+        "name": "Adoucisseur d'eau",
+        "description": "La résine échangeuse d'ions remplace les minéraux de dureté — calcium et magnésium — par du sodium. Sans adoucissement, la dureté cristalliserait en tartre sur la membrane RO et étoufferait le débit. La résine se régénère automatiquement à la saumure.",
+        "specs": [
+          { "label": "Résine", "value": "Cationique forte (forme Na⁺)" },
+          { "label": "Dureté en sortie", "value": "< 1 ppm en CaCO₃" },
+          { "label": "Régénération", "value": "Automatique, volumétrique" }
+        ],
+        "applications": ["Prévention du tartre", "Protection RO et chaudières"],
+        "benefits": ["Stoppe l'entartrage des membranes", "Prolonge la vie des membranes de plusieurs années", "Fonctionnement entièrement automatique"],
+        "maintenance": "Maintenir le bac à sel rempli ; tester la dureté chaque semaine ; remplacer la résine tous les 5–8 ans."
+      },
+      {
+        "name": "Filtre à cartouche 5 microns",
+        "description": "Dernière garde mécanique : des cartouches en polypropylène capturent toute particule de plus de 5 microns ayant échappé à l'amont. Elles protègent la pompe haute pression et la surface des membranes de l'abrasion et du colmatage.",
+        "specs": [
+          { "label": "Seuil", "value": "5 µm nominal (option 1 µm)" },
+          { "label": "Corps", "value": "SS316 / PVC multi-cartouches" },
+          { "label": "ΔP de remplacement", "value": "≈ 1 bar" }
+        ],
+        "applications": ["Polissage final avant RO", "Protection de la pompe"],
+        "benefits": ["Dernière ligne de défense", "Assurance bon marché pour les membranes", "Remplacement rapide"],
+        "maintenance": "Remplacer les cartouches quand ΔP dépasse 1 bar — généralement toutes les 2–8 semaines."
+      },
+      {
+        "name": "Dosage chimique (antitartre)",
+        "description": "Une pompe doseuse de précision injecte quelques ppm d'antitartre — une molécule qui maintient les minéraux restants dissous même lorsqu'ils se concentrent dans les membranes. Le dosage est proportionnel au débit, précis à la fraction de millilitre.",
+        "specs": [
+          { "label": "Produit", "value": "Antitartre / SMBS" },
+          { "label": "Dose", "value": "2 – 5 ppm typique" },
+          { "label": "Contrôle", "value": "Proportionnel au débit" }
+        ],
+        "applications": ["Inhibition du tartre", "Protection des membranes"],
+        "benefits": ["Permet un meilleur taux de conversion", "Protège contre les dérives d'entartrage", "Empreinte chimique minime"],
+        "maintenance": "Vérifier l'étalonnage chaque mois avec la colonne de calibration ; maintenir le bac journalier plein et ventilé."
+      },
+      {
+        "name": "Pompe haute pression",
+        "description": "Le cœur du procédé RO. Une pompe multicellulaire élève l'eau à 10–70 bar — la pression nécessaire pour vaincre la pression osmotique naturelle et forcer l'eau pure à travers la membrane. Le variateur affine la pression selon la température et la salinité.",
+        "specs": [
+          { "label": "Pression", "value": "10 – 16 bar (BWRO), 55 – 70 bar (SWRO)" },
+          { "label": "Type", "value": "Multicellulaire verticale / à pistons" },
+          { "label": "Matériau", "value": "SS316 / duplex" }
+        ],
+        "applications": ["Force motrice de la séparation RO"],
+        "benefits": ["Pression pilotée précisément par variateur", "Hydraulique à haut rendement", "Démarrage progressif protégeant les membranes"],
+        "maintenance": "Surveiller vibrations et garnitures chaque mois ; révision selon les heures constructeur."
+      },
+      {
+        "name": "Membranes d'osmose inverse",
+        "description": "Dans chaque tube de pression, des éléments membranaires spiralés séparent l'eau au niveau moléculaire : les molécules d'eau traversent la barrière polyamide de 0,0001 micron tandis que sels, métaux, bactéries et virus sont rejetés — jusqu'à 99,7 % de tout ce qui est dissous.",
+        "specs": [
+          { "label": "Taille de pore", "value": "≈ 0,0001 µm" },
+          { "label": "Rejet de sels", "value": "98 – 99,7 %" },
+          { "label": "Éléments", "value": "Spiralés 8040, 6–7 par tube" }
+        ],
+        "applications": ["Dessalement", "Purification", "Réutilisation"],
+        "benefits": ["Élimine sels, métaux, microbes en une étape", "Séparation continue sans produits chimiques", "Capacité modulaire"],
+        "maintenance": "Suivre débit normalisé et passage de sels chaque jour ; CIP à 10–15 % de dérive ; remplacer les éléments tous les 3–7 ans."
+      },
+      {
+        "name": "Perméat — eau pure",
+        "description": "Le flux produit : l'eau qui a traversé la membrane, débarrassée de jusqu'à 99,7 % des solides dissous. Une eau d'alimentation à 2 400 ppm de TDS ressort ici à moins de 20 ppm — plus pure que la plupart des eaux en bouteille.",
+        "specs": [
+          { "label": "TDS", "value": "5 – 50 ppm typique" },
+          { "label": "Part de l'alimentation", "value": "70 – 85 % (saumâtre)" },
+          { "label": "Suivi qualité", "value": "Conductivité en ligne" }
+        ],
+        "applications": ["Eau potable", "Process", "Alimentation chaudière"],
+        "benefits": ["Pureté constante 24h/24", "Surveillée chaque seconde", "Dérivation automatique si hors spécification"],
+        "maintenance": "Vérifier l'étalonnage du conductimètre chaque trimestre."
+      },
+      {
+        "name": "Rejet — flux de concentrat",
+        "description": "Tout ce que la membrane a rejeté part dans le concentrat — les mêmes sels qu'à l'entrée, dans moins d'eau. La vanne de concentrat sur cette ligne règle le taux de conversion. Le rejet peut être évacué, valorisé en irrigation de cultures tolérantes, ou concentré davantage vers le zéro rejet liquide.",
+        "specs": [
+          { "label": "Part de l'alimentation", "value": "15 – 30 % (saumâtre)" },
+          { "label": "TDS", "value": "3 – 6× la concentration d'entrée" },
+          { "label": "Contrôle", "value": "La vanne de concentrat règle la conversion" }
+        ],
+        "applications": ["Rejet contrôlé", "Études de réutilisation", "Alimentation ZLD"],
+        "benefits": ["Évacue le risque d'entartrage loin des membranes", "Conversion ajustable", "Souvent réutilisable"],
+        "maintenance": "Inspecter la vanne de concentrat et le débitmètre lors des entretiens."
+      },
+      {
+        "name": "Stérilisateur UV",
+        "description": "En ultime protection, le perméat passe devant des lampes UV germicides à 254 nm. Tout micro-organisme qui se serait introduit — par exemple depuis un réservoir — est inactivé en quelques secondes, sans aucun ajout chimique.",
+        "specs": [
+          { "label": "Longueur d'onde", "value": "254 nm" },
+          { "label": "Dose", "value": "≥ 40 mJ/cm²" },
+          { "label": "Taux d'abattement", "value": "99,99 % (4-log)" }
+        ],
+        "applications": ["Désinfection finale", "Protection réservoirs et boucles"],
+        "benefits": ["Sans produits chimiques", "Action instantanée", "Ni goût ni sous-produits"],
+        "maintenance": "Remplacer les lampes chaque année ; nettoyer les gaines quartz chaque trimestre ; surveiller l'intensimètre."
+      },
+      {
+        "name": "Réservoir d'eau pure",
+        "description": "L'eau traitée est stockée dans un réservoir hygiénique à évent protégé pour éviter toute contamination. Des capteurs de niveau démarrent et arrêtent la RO automatiquement, et le réservoir offre des heures de réserve en pointe.",
+        "specs": [
+          { "label": "Matériau", "value": "SS316 / PRV alimentaire / PE" },
+          { "label": "Évent", "value": "Filtre hydrophobe 0,2 µm" },
+          { "label": "Contrôle de niveau", "value": "Démarre / arrête la RO automatiquement" }
+        ],
+        "applications": ["Stockage du produit", "Tampon de demande"],
+        "benefits": ["Stockage hygiénique fermé", "Couvre les pointes de demande", "Pilotage automatique de la station"],
+        "maintenance": "Désinfecter chaque année ; remplacer le filtre d'évent selon planning ; inspection interne tous les 2 ans."
+      },
+      {
+        "name": "Distribution",
+        "description": "Des surpresseurs à variateurs maintiennent une pression réseau constante malgré les variations de demande, livrant l'eau pure aux robinets, aux lignes de production ou au réseau de ville. Voyage terminé : de 2 400 ppm d'eau brute à 18 ppm d'eau pure.",
+        "specs": [
+          { "label": "Type", "value": "Groupe surpresseur à variateurs, marche / assistance / secours" },
+          { "label": "Pression", "value": "Constante, définie par le site" },
+          { "label": "Supervision", "value": "Débit, pression vers SCADA" }
+        ],
+        "applications": ["Alimentation bâtiment", "Lignes de process", "Alimentation réseau"],
+        "benefits": ["Pression constante à toute demande", "Efficacité énergétique par variateur", "Télémétrie complète"],
+        "maintenance": "Permutation automatique des pompes ; test annuel de performance sur courbe."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "title": "Ultrafiltration",
+      "tagline": "Une barrière physique contre particules, bactéries et virus.",
+      "how": "L'eau est poussée à travers des fibres creuses dont les parois comptent des milliards de pores de 0,02 micron. L'eau et les sels dissous passent ; particules, bactéries et la plupart des virus ne le peuvent physiquement pas. Les solides accumulés sont décollés des fibres par des contre-lavages automatiques toutes les 20–60 minutes.",
+      "removes": ["Turbidité et matières en suspension", "Bactéries (>6-log)", "La plupart des virus (4-log)", "Colloïdes et algues"],
+      "keeps": ["Sels dissous", "Minéraux", "Dureté"],
+      "stats": [
+        { "label": "Taille de pore" },
+        { "label": "Conversion typique" },
+        { "label": "SDI du filtrat" }
+      ],
+      "funFact": "Un seul module UF contient jusqu'à 20 km de fibres creuses — de quoi traverser une ville."
+    },
+    {
+      "title": "Nanofiltration",
+      "tagline": "La membrane sélective — élimine dureté et couleur, garde certains sels.",
+      "how": "Les membranes NF portent une légère charge de surface et des pores d'environ un nanomètre. Les ions divalents comme le calcium, le magnésium et les sulfates sont fortement rejetés, tandis qu'une partie des sels monovalents comme le chlorure de sodium passe — adoucissant et décolorant l'eau à environ la moitié de la pression d'une RO.",
+      "removes": ["Dureté (Ca²⁺, Mg²⁺)", "Sulfates", "Couleur et organiques (COT)", "Pesticides et micropolluants"],
+      "keeps": ["Une partie du sodium et des chlorures", "Une certaine minéralité naturelle"],
+      "stats": [
+        { "label": "Rejet des divalents" },
+        { "label": "Rejet des monovalents" },
+        { "label": "Pression" }
+      ],
+      "funFact": "La NF est souvent appelée « adoucissement membranaire » — elle adoucit sans sel et sans rejet de saumure."
+    },
+    {
+      "title": "Filtration sur média",
+      "tagline": "Le cheval de trait centenaire, porté à la précision moderne.",
+      "how": "L'eau descend à travers des couches de plus en plus fines — anthracite grossier en haut, sable fin en dessous, grenat au fond. Les particules heurtent et adhèrent aux grains dans toute la profondeur du lit. Quand le lit se colmate, le flux s'inverse et soulève le média, chassant les impuretés à l'égout.",
+      "removes": ["Sable, limon, rouille", "Matières en suspension jusqu'à ~15 µm", "Fer et manganèse précipités (avec oxydation)"],
+      "keeps": ["Tout ce qui est dissous"],
+      "stats": [
+        { "label": "Seuil de coupure" },
+        { "label": "Vitesse" },
+        { "label": "Durée du média" }
+      ],
+      "funFact": "La filtration en profondeur stocke les impuretés dans tout le lit — un filtre bien conduit retient des kilogrammes de solides avant lavage."
+    },
+    {
+      "title": "Adoucissement de l'eau",
+      "tagline": "L'échange d'ions : troquer les entartrants contre du sodium inoffensif.",
+      "how": "Des millions de billes de résine portent des ions sodium sur des sites chargés. Au passage de l'eau dure, le calcium et le magnésium — qui se lient plus fortement — délogent le sodium et prennent sa place. Quand les billes sont saturées, une saumure concentrée inonde la bouteille et inverse l'échange par action de masse, rechargeant la résine.",
+      "removes": ["Calcium et magnésium (dureté)", "Traces de fer et manganèse"],
+      "keeps": ["Les solides dissous totaux (échangés, non éliminés)"],
+      "stats": [
+        { "label": "Dureté en sortie" },
+        { "label": "Durée de la résine" },
+        { "label": "Régénération" }
+      ],
+      "funFact": "Un litre de résine peut adoucir environ 1 500 litres d'eau moyennement dure entre deux régénérations."
+    },
+    {
+      "title": "Déminéralisation",
+      "tagline": "Retirer de l'eau pratiquement chaque ion dissous.",
+      "how": "Deux types de résines travaillent en série : la résine cationique échange tous les métaux contre des ions hydrogène (H⁺), puis la résine anionique échange tous les anions contre des hydroxydes (OH⁻). H⁺ et OH⁻ se combinent en eau pure. Les lits mixtes mêlent les deux résines dans une seule bouteille pour l'étape finale de pureté, jusqu'à 18,2 MΩ·cm.",
+      "removes": ["Tous les cations (Na⁺, Ca²⁺, …)", "Tous les anions (Cl⁻, SO₄²⁻, …)", "Silice et CO₂ (étage anionique)"],
+      "keeps": ["Les organiques non ioniques (charbon/RO nécessaires en amont)"],
+      "stats": [
+        { "label": "Pureté" },
+        { "label": "Silice" },
+        { "label": "Régénérants" }
+      ],
+      "funFact": "L'eau déminéralisée ultrapure conduit si mal l'électricité qu'on l'utilise pour refroidir de l'électronique haute tension sous tension."
+    },
+    {
+      "title": "Épuration des eaux usées",
+      "tagline": "Retransformer l'eau usée en ressource.",
+      "how": "Le traitement imite et accélère la nature : les dégrilleurs retirent les débris, le traitement primaire décante ou fait flotter les solides, puis des milliards de bactéries dans des bassins aérés consomment la pollution organique dissoute. La clarification sépare la biomasse, la désinfection sécurise l'eau, et des membranes tertiaires peuvent la polir jusqu'à la réutilisation.",
+      "removes": ["Pollution organique (DBO/DCO)", "Matières en suspension", "Azote et phosphore", "Pathogènes"],
+      "keeps": ["Les sels dissous (sauf polissage RO ajouté)"],
+      "stats": [
+        { "label": "Abattement DBO" },
+        { "label": "Potentiel de réutilisation" },
+        { "label": "Sous-produit" }
+      ],
+      "funFact": "Les bactéries d'aération d'une station moderne consomment la pollution environ 20 fois plus vite qu'une rivière naturelle."
+    },
+    {
+      "title": "MBR — Bioréacteur à membrane",
+      "tagline": "Biologie plus membranes : une eau réutilisable dans deux fois moins de place.",
+      "how": "Au lieu de laisser les bactéries décanter dans d'immenses clarificateurs, le MBR immerge des membranes d'ultrafiltration directement dans le bassin d'aération. La membrane retient chaque particule de biomasse : la biologie tourne 3–4 fois plus concentrée et l'effluent sort déjà filtré et pratiquement désinfecté.",
+      "removes": ["DBO à < 5 mg/L", "MES à < 1 mg/L", "Bactéries (log 6)"],
+      "keeps": ["Sels dissous"],
+      "stats": [
+        { "label": "Gain d'emprise" },
+        { "label": "Turbidité effluent" },
+        { "label": "Alimentation RO directe" }
+      ],
+      "funFact": "L'effluent MBR est assez propre pour alimenter directement une RO — le chemin le plus court des eaux usées à la quasi-potabilité."
+    },
+    {
+      "title": "MBBR — Réacteur à lit mobile",
+      "tagline": "Des milliers de supports mobiles pour un biofilm mangeur de pollution.",
+      "how": "De petits supports plastiques en forme de roue — aux surfaces internes protégées — circulent dans le bassin d'aération. Les bactéries colonisent ces surfaces abritées en un biofilm impossible à lessiver. La capacité de traitement se règle simplement par la quantité de supports, jusqu'à environ deux tiers du volume du bassin.",
+      "removes": ["DBO/DCO", "Ammoniaque (nitrification)"],
+      "keeps": ["Nécessite une décantation aval pour les solides"],
+      "stats": [
+        { "label": "Surface des supports" },
+        { "label": "Taux de remplissage" },
+        { "label": "Gain de capacité" }
+      ],
+      "funFact": "La surface protégée d'un mètre cube de supports peut égaler l'aire de trois courts de tennis."
+    },
+    {
+      "title": "DAF — Flottation à air dissous",
+      "tagline": "Faire flotter les impuretés au lieu de les couler.",
+      "how": "Un courant secondaire d'eau clarifiée est sursaturé en air à 5–7 bar, puis détendu dans l'effluent entrant. La chute de pression libère des nuages de bulles de 30–50 microns qui s'accrochent aux flocs conditionnés de graisses et de solides, les faisant flotter en surface où un racleur les écume.",
+      "removes": ["Graisses, huiles et lubrifiants", "Matières en suspension", "DCO associée (30–60 %)"],
+      "keeps": ["La pollution dissoute (pour la biologie en aval)"],
+      "stats": [
+        { "label": "Taille de bulle" },
+        { "label": "Abattement MES/graisses" },
+        { "label": "Siccité des boues" }
+      ],
+      "funFact": "Les bulles de DAF sont 100 fois plus petites que celles du champagne — assez petites pour soulever un floc sans le briser."
+    },
+    {
+      "title": "SBR — Réacteur biologique séquentiel",
+      "tagline": "Une cuve, cinq actes, en boucle.",
+      "how": "Le SBR joue toute la pièce du traitement dans un seul bassin, en actes minutés : REMPLIR (l'eau usée entre), RÉAGIR (aération, les bactéries se nourrissent), DÉCANTER (les surpresseurs s'arrêtent, la biomasse coule), VIDANGER (l'eau claire est soutirée en surface), REPOS (extraction des boues). L'automate dirige chaque scène et les cycles s'adaptent au débit.",
+      "removes": ["DBO/DCO", "Azote (phases anoxiques minutées)", "Phosphore (phases anaérobies)"],
+      "keeps": ["Sels dissous"],
+      "stats": [
+        { "label": "Durée de cycle" },
+        { "label": "Clarificateur requis" },
+        { "label": "Élimination des nutriments" }
+      ],
+      "funFact": "Le SBR est la pièce de théâtre de l'épuration — même scène, actes différents, chronométrage parfait."
+    },
+    {
+      "title": "Dosage chimique",
+      "tagline": "Des millilitres de chimie qui pilotent des mégalitres d'eau.",
+      "how": "Des pompes doseuses à membrane injectent des doses précises, proportionnelles au débit ou en boucle fermée avec un analyseur. Quelques ppm d'antitartre maintiennent les minéraux dissous ; les coagulants neutralisent la charge des particules pour qu'elles s'agglomèrent ; les correcteurs de pH ajustent la chimie de l'eau au dixième d'unité près.",
+      "removes": ["Rien directement — il rend les autres procédés possibles"],
+      "keeps": ["Tout (jusqu'à l'étape suivante)"],
+      "stats": [
+        { "label": "Précision de dosage" },
+        { "label": "Plage de réglage" },
+        { "label": "Contrôle" }
+      ],
+      "funFact": "Une dose d'antitartre de 3 ppm, c'est une cuillère à café de produit qui protège une piscine entière d'eau."
+    },
+    {
+      "title": "Désinfection UV",
+      "tagline": "Tuer les germes par la lumière en une fraction de seconde.",
+      "how": "Des lampes à mercure ou LED émettent une lumière ultraviolette à 254 nm — une longueur d'onde que l'ADN absorbe fortement. Au passage devant la lampe, la lumière soude les brins d'ADN des microbes qui ne peuvent plus se répliquer. Le tout en moins d'une seconde, sans rien ajouter à l'eau ni en changer le goût.",
+      "removes": ["Bactéries, virus, protozoaires (inactivés)"],
+      "keeps": ["Toute la chimie inchangée"],
+      "stats": [
+        { "label": "Longueur d'onde" },
+        { "label": "Dose standard" },
+        { "label": "Temps de contact" }
+      ],
+      "funFact": "L'UV inactive Cryptosporidium — un parasite qui se moque du chlore — sans difficulté."
+    },
+    {
+      "title": "Traitement à l'ozone",
+      "tagline": "L'oxydant le plus puissant que l'on puisse tirer de l'air.",
+      "how": "Une décharge corona haute tension scinde les molécules d'oxygène ; les atomes libres se recombinent en O₃ — l'ozone. Injecté dans l'eau, l'ozone déchire molécules organiques, parois cellulaires, composés colorés et métaux dissous, puis redevient de l'oxygène ordinaire en quelques minutes, sans résidu.",
+      "removes": ["Pathogènes (y compris résistants)", "Couleur, goût et odeur", "Fer et manganèse", "Micropolluants"],
+      "keeps": ["Minéraux et sels"],
+      "stats": [
+        { "label": "Vitesse d'oxydation" },
+        { "label": "Demi-vie dans l'eau" },
+        { "label": "Sous-produit" }
+      ],
+      "funFact": "L'odeur de frais après l'orage, c'est l'ozone — la même molécule que nos générateurs produisent à la demande pour polir l'eau embouteillée."
+    }
+  ]
+}

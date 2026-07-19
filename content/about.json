@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "About Us",
+    "title": "An Integrated Industrial Group, From Component to Market",
+    "text": "WAD — Water Algerian Design is a company of the GTE group. From the design office to the site, 80 collaborators assemble reverse osmosis systems, design treatment stations and deliver the industrial installations that go with them."
+  },
+  "mission": {
+    "title": "Our Mission",
+    "text": "To deliver a water treated for your use — not a catalog. From pretreatment to effluent treatment, we design and install the station that matches your water and your process, and we stand behind it under a single responsibility."
+  },
+  "vision": {
+    "title": "Our Vision",
+    "text": "To be the Algerian benchmark for industrial water and mechanical installations — trusted on the sites that leave nothing to chance, from oil fields to hospitals to embassies."
+  },
+  "values": [
+    { "title": "Technological Innovation", "text": "Proven membrane, automation and monitoring technology, applied to real industrial constraints." },
+    { "title": "Environmental Sustainability", "text": "Water reuse, energy recovery and chemical minimization, designed in from the start." },
+    { "title": "Operational Excellence", "text": "From the component to the site, held in-house for quality and responsiveness." },
+    { "title": "Single Responsibility", "text": "One interlocutor, one accountability — from the design office to commissioning and service." }
+  ],
+  "group": {
+    "eyebrow": "The Group",
+    "title": "GTE — An Integrated Industrial Group",
+    "text": "GTE (Groupement de Traitement d'Eau) brings together three complementary companies. One interlocutor, one responsibility, from the component to the market.",
+    "companies": [
+      { "name": "GTE — Groupement de Traitement d'Eau", "role": "The parent company that unites and coordinates the three companies below.", "logo": "/uploads/wad/logo-gte.png" },
+      { "name": "WAD — Water Algerian Design", "role": "Reverse osmosis assembly and water treatment. (Our company.)", "logo": "/uploads/wad/logo-wad.svg" },
+      { "name": "Beta Process", "role": "Manufacturing of components.", "logo": "/uploads/wad/logo-betaprocess.png" },
+      { "name": "Process-Pro", "role": "National & international distribution.", "logo": "/uploads/wad/logo-processpro.png" }
+    ]
+  },
+  "timeline": [
+    { "year": "GTE", "title": "An Integrated Group", "text": "GTE unites WAD, Beta Process and Process-Pro — manufacturing, assembly and distribution held in-house." },
+    { "year": "WAD", "title": "Water Algerian Design", "text": "Assembly of reverse osmosis systems and turnkey water treatment across Algeria." },
+    { "year": "2023", "title": "Sonatrach in Service", "text": "Reverse osmosis stations 2–7 m³/h in service across Hassi Messaoud, Berkaoui and In Amenas." },
+    { "year": "2024", "title": "Industrial Installations", "text": "Mechanical division scaling up: HVAC, ventilation, piping and fire-fighting for hospitals and industry." },
+    { "year": "2025", "title": "Major Hospital Projects", "text": "Full mechanical lots underway for military hospitals with SPA Bonatti and CSCEC, and the Marriott Hotel with Trust." }
+  ],
+  "stats": [
+    { "label": "Collaborators", "value": 80, "suffix": "" },
+    { "label": "GTE Group Companies", "value": 4, "suffix": "" },
+    { "label": "Expertise Families", "value": 7, "suffix": "" },
+    { "label": "Major Domains", "value": 2, "suffix": "" },
+    { "label": "Reference Clients", "value": 15, "suffix": "+" }
+  ],
+  "capabilities": {
+    "title": "In-House Capabilities",
+    "items": [
+      "Process design & engineering",
+      "Reverse osmosis assembly",
+      "Component manufacturing (Beta Process)",
+      "National & international distribution (Process-Pro)",
+      "Site installation & commissioning",
+      "HVAC, ventilation & piping",
+      "Fire-fighting & plumbing",
+      "Operation, maintenance & after-sales"
+    ]
+  }
+}

@@ -1,0 +1,545 @@
+{
+  "hero": {
+    "eyebrow": "Produits",
+    "title": "Des équipements fiables et performants pour le traitement de l'eau",
+    "text": "Toute notre gamme d'équipements, médias, instrumentation et consommables — sélectionnés pour leur fiabilité et leur durabilité, et accompagnés de la sélection à la mise en service."
+  },
+  "categories": [
+    "Systèmes de traitement",
+    "Bouteilles & médias",
+    "Vannes & dosage",
+    "Instrumentation",
+    "Désinfection",
+    "Consommables & accessoires"
+  ],
+  "items": [
+    {
+      "name": "Systèmes d'osmose inverse (RO)",
+      "category": "Systèmes de traitement",
+      "short": "Stations RO complètes montées sur skid, pour eau saumâtre et de mer, du petit commercial à l'industriel.",
+      "description": "Systèmes d'osmose inverse clés en main associant prétraitement, pompage haute pression, rampes de membranes et automatisme pour produire une eau à faible TDS destinée à l'eau potable, aux procédés et à l'industrie. Chaque système est configuré selon votre eau brute et la capacité requise.",
+      "specs": [
+        {
+          "label": "Eau brute",
+          "value": "Saumâtre / eau de mer"
+        },
+        {
+          "label": "Construction",
+          "value": "Sur châssis, résistant à la corrosion"
+        },
+        {
+          "label": "Régulation",
+          "value": "Automate / contrôleur automatique"
+        },
+        {
+          "label": "Capacité",
+          "value": "Sur mesure — du tertiaire à l'industriel"
+        }
+      ],
+      "applications": [
+        "Eau potable",
+        "Eau de procédé",
+        "Alimentation de chaudière",
+        "Dessalement"
+      ]
+    },
+    {
+      "name": "Systèmes d'adoucissement",
+      "category": "Systèmes de traitement",
+      "short": "Adoucisseurs à échange d'ions simplex et duplex avec régénération automatique.",
+      "description": "Les adoucisseurs à échange d'ions éliminent la dureté calcique et magnésienne qui entartre chaudières, membranes et échangeurs. Disponibles en configurations simplex et duplex (eau adoucie en continu) avec régénération entièrement automatique.",
+      "specs": [
+        {
+          "label": "Configuration",
+          "value": "Simplex / duplex"
+        },
+        {
+          "label": "Média",
+          "value": "Résine cationique forte"
+        },
+        {
+          "label": "Régénération",
+          "value": "Automatique (temps ou volume)"
+        },
+        {
+          "label": "Bouteilles",
+          "value": "FRP ou acier"
+        }
+      ],
+      "applications": [
+        "Alimentation de chaudière",
+        "Appoint de tour aéroréfrigérante",
+        "Protection d'OI",
+        "Bâtiments tertiaires"
+      ]
+    },
+    {
+      "name": "Stations de pompage",
+      "category": "Systèmes de traitement",
+      "short": "Groupes de surpression et de transfert à pompes multicellulaires verticales et coffrets de commande.",
+      "description": "Stations de pompage préfabriquées construites autour de pompes verticales multicellulaires, de collecteurs et d'armoires de commande, délivrant une pression constante et un débit fiable pour bâtiments, réseaux de distribution et procédés.",
+      "specs": [
+        {
+          "label": "Pompes",
+          "value": "Verticales multicellulaires"
+        },
+        {
+          "label": "Configuration",
+          "value": "Marche / secours"
+        },
+        {
+          "label": "Régulation",
+          "value": "Armoire, option variateur"
+        },
+        {
+          "label": "Montage",
+          "value": "Sur châssis"
+        }
+      ],
+      "applications": [
+        "Surpression",
+        "Transfert d'eau",
+        "Alimentation de bâtiment",
+        "Alimentation de procédé"
+      ]
+    },
+    {
+      "name": "Bouteilles FRP",
+      "category": "Bouteilles & médias",
+      "short": "Bouteilles en fibre de verre anticorrosion pour médias de filtration et d'adoucissement, de la petite à la grande taille.",
+      "description": "Les bouteilles sous pression en FRP (plastique renforcé de fibre de verre) sont le contenant standard des médias de filtration et d'adoucissement. Incorrodables, légères et résistantes à la pression, elles reçoivent multimédia, charbon actif, résine d'adoucisseur et lits de déferrisation.",
+      "specs": [
+        {
+          "label": "Matériau",
+          "value": "Fibre de verre sur liner PE"
+        },
+        {
+          "label": "Tailles",
+          "value": "De 8\" à plus de 63\" de diamètre"
+        },
+        {
+          "label": "Pression",
+          "value": "Typiquement jusqu'à 150 psi"
+        },
+        {
+          "label": "Raccordement",
+          "value": "Options de piquage haut / bas"
+        }
+      ],
+      "applications": [
+        "Filtration sur média",
+        "Contenant de résine d'adoucisseur",
+        "Lits de charbon actif",
+        "Déferrisation"
+      ]
+    },
+    {
+      "name": "Membranes d'osmose inverse",
+      "category": "Bouteilles & médias",
+      "short": "Éléments membranaires spiralés pour dessalement d'eau saumâtre et de mer.",
+      "description": "Les éléments membranaires spiralés en polyamide (TFC) à haut taux de rejet sont le cœur de tout système d'osmose inverse, éliminant plus de 99 % des sels dissous. Disponibles en tailles domestique, commerciale (4040) et industrielle (8040).",
+      "specs": [
+        {
+          "label": "Type",
+          "value": "Spiralé TFC polyamide"
+        },
+        {
+          "label": "Tailles",
+          "value": "Domestique / 4040 / 8040"
+        },
+        {
+          "label": "Rejet des sels",
+          "value": "Jusqu'à plus de 99 %"
+        },
+        {
+          "label": "Service",
+          "value": "Eau saumâtre / eau de mer"
+        }
+      ],
+      "applications": [
+        "Systèmes OI",
+        "Dessalement",
+        "Prétraitement de déminéralisation"
+      ]
+    },
+    {
+      "name": "Résine échangeuse d'ions & charbon actif",
+      "category": "Bouteilles & médias",
+      "short": "Résine d'adoucissement, résine de déminéralisation et charbon actif de filtration.",
+      "description": "Les médias essentiels du traitement de l'eau : résine cationique forte d'adoucissement, résines de déminéralisation et charbon actif en grains pour l'élimination du chlore, du goût, des odeurs et des matières organiques — livrés en sacs scellés prêts à la mise en lit.",
+      "specs": [
+        {
+          "label": "Adoucissement",
+          "value": "Résine cationique forte (SAC)"
+        },
+        {
+          "label": "Adsorption",
+          "value": "Charbon actif en grains (CAG)"
+        },
+        {
+          "label": "Filtration",
+          "value": "Sable / anthracite / grenat disponibles"
+        },
+        {
+          "label": "Conditionnement",
+          "value": "Sacs scellés"
+        }
+      ],
+      "applications": [
+        "Adoucissement",
+        "Déchloration",
+        "Élimination du goût et des odeurs",
+        "Filtration sur média"
+      ]
+    },
+    {
+      "name": "Filtres à cartouche",
+      "category": "Bouteilles & médias",
+      "short": "Porte-cartouches sédiment et charbon pour filtration fine et de finition.",
+      "description": "Les porte-cartouches équipés de cartouches à sédiments (polypropylène) ou à charbon assurent une filtration fine et de finition, typiquement de 1 à 20 microns — une protection indispensable des membranes OI et des pompes contre les particules et le chlore.",
+      "specs": [
+        {
+          "label": "Seuils",
+          "value": "1 – 20 µm"
+        },
+        {
+          "label": "Cartouches",
+          "value": "PP sédiments / charbon compacté"
+        },
+        {
+          "label": "Corps",
+          "value": "Inox ou plastique renforcé"
+        },
+        {
+          "label": "Format",
+          "value": "Mono et multi-cartouches"
+        }
+      ],
+      "applications": [
+        "Préfiltration d'OI",
+        "Élimination des sédiments",
+        "Finition au point d'usage"
+      ]
+    },
+    {
+      "name": "Crépines — supérieures & inférieures",
+      "category": "Bouteilles & médias",
+      "short": "Crépines internes à moyeu et bras répartissant le flux uniformément dans les lits de médias.",
+      "description": "Les crémaillères supérieures et inférieures (ensembles moyeu-collecteurs, ou « crépines ») se placent à l'intérieur des bouteilles FRP et acier pour répartir uniformément le débit sur le lit de média et collecter l'eau traitée sans entraînement de média — essentiel pour l'efficacité de filtration et la longévité du média.",
+      "specs": [
+        {
+          "label": "Types",
+          "value": "Moyeu-collecteurs / panier"
+        },
+        {
+          "label": "Construction",
+          "value": "PP / ABS"
+        },
+        {
+          "label": "Collecteurs",
+          "value": "Fendus, sans entraînement de média"
+        },
+        {
+          "label": "Dimensionnement",
+          "value": "Adapté au diamètre de la bouteille"
+        }
+      ],
+      "applications": [
+        "Filtres à média",
+        "Adoucisseurs",
+        "Lits de charbon actif"
+      ]
+    },
+    {
+      "name": "Vannes de contrôle filtre & adoucisseur",
+      "category": "Vannes & dosage",
+      "short": "Vannes de contrôle multivoies automatiques pour filtres et adoucisseurs — chronométriques ou volumétriques.",
+      "description": "Les têtes de vannes de contrôle automatiques exécutent les cycles de rétrolavage, de régénération et de rinçage des filtres et adoucisseurs sans intervention d'opérateur. Disponibles en version chronométrique ou volumétrique avec contrôleurs numériques.",
+      "specs": [
+        {
+          "label": "Service",
+          "value": "Filtre / adoucisseur"
+        },
+        {
+          "label": "Commande",
+          "value": "Chronométrique ou volumétrique"
+        },
+        {
+          "label": "Interface",
+          "value": "Contrôleur numérique"
+        },
+        {
+          "label": "Tailles",
+          "value": "Corps du domestique à l'industriel"
+        }
+      ],
+      "applications": [
+        "Adoucisseurs",
+        "Filtres à média",
+        "Déferrisation",
+        "Rétrolavage automatique"
+      ]
+    },
+    {
+      "name": "Pompes doseuses (Emec)",
+      "category": "Vannes & dosage",
+      "short": "Pompes doseuses de précision Emec pour antitartre, chlore et produits de pH.",
+      "description": "Les pompes doseuses électromagnétiques et à moteur Emec dosent avec précision et proportionnalité antitartre, chlore, coagulant et produits de correction du pH — indispensables pour protéger les membranes OI et maintenir une désinfection fiable.",
+      "specs": [
+        {
+          "label": "Marque",
+          "value": "Emec"
+        },
+        {
+          "label": "Type",
+          "value": "Électromagnétique / à moteur"
+        },
+        {
+          "label": "Commande",
+          "value": "Manuelle ou asservie à un signal"
+        },
+        {
+          "label": "Parties en contact",
+          "value": "Résistantes aux produits chimiques"
+        }
+      ],
+      "applications": [
+        "Dosage d'antitartre",
+        "Chloration",
+        "Correction de pH",
+        "Dosage de coagulant"
+      ]
+    },
+    {
+      "name": "Débitmètres à flotteur (rotamètres)",
+      "category": "Instrumentation",
+      "short": "Débitmètres en ligne à section variable pour lignes de perméat, rejet et dosage.",
+      "description": "Les débitmètres à section variable (rotamètres) donnent une lecture visuelle immédiate et sans alimentation électrique du débit sur les lignes de perméat, de concentrat et de service — le moyen le plus simple de régler et de vérifier les débits d'un système.",
+      "specs": [
+        {
+          "label": "Type",
+          "value": "Flotteur à section variable"
+        },
+        {
+          "label": "Corps",
+          "value": "Transparent, échelle à lecture directe"
+        },
+        {
+          "label": "Montage",
+          "value": "En ligne"
+        },
+        {
+          "label": "Alimentation",
+          "value": "Aucune requise"
+        }
+      ],
+      "applications": [
+        "Suivi du perméat / concentrat d'OI",
+        "Réglage des débits",
+        "Lignes de procédé"
+      ]
+    },
+    {
+      "name": "pH-mètres & Redox (ORP)",
+      "category": "Instrumentation",
+      "short": "pH-mètres et ORP portables et en ligne pour le suivi de la qualité de l'eau.",
+      "description": "Les pH-mètres et redox-mètres (ORP) mesurent l'acidité et le potentiel d'oxydation — paramètres clés pour la régulation du dosage, la vérification de la désinfection et la surveillance des procédés. Disponibles en testeurs portables et en instruments en ligne.",
+      "specs": [
+        {
+          "label": "Paramètres",
+          "value": "pH et ORP (redox)"
+        },
+        {
+          "label": "Formats",
+          "value": "Portable / en ligne"
+        },
+        {
+          "label": "Affichage",
+          "value": "Numérique, compensation automatique"
+        },
+        {
+          "label": "Usage",
+          "value": "Terrain et procédé"
+        }
+      ],
+      "applications": [
+        "Régulation du pH",
+        "Suivi de la désinfection",
+        "Vérification du dosage",
+        "Analyses de laboratoire"
+      ]
+    },
+    {
+      "name": "Contrôleurs de conductivité",
+      "category": "Instrumentation",
+      "short": "Moniteurs et contrôleurs de conductivité / TDS en ligne pour eau RO et de process.",
+      "description": "Les contrôleurs de conductivité/TDS mesurent en continu le taux de solides dissous et peuvent déclencher alarmes, dérivation du perméat ou dosage — la méthode standard pour surveiller en temps réel la qualité de l'eau produite par une OI.",
+      "specs": [
+        {
+          "label": "Mesure",
+          "value": "Conductivité / TDS, compensation automatique"
+        },
+        {
+          "label": "Sorties",
+          "value": "Relais de seuil"
+        },
+        {
+          "label": "Signal",
+          "value": "Option 4–20 mA"
+        },
+        {
+          "label": "Capteur",
+          "value": "Électrode en ligne"
+        }
+      ],
+      "applications": [
+        "Suivi du perméat d'OI",
+        "Alarmes qualité",
+        "Contrôle de purge"
+      ]
+    },
+    {
+      "name": "Systèmes de stérilisation UV",
+      "category": "Désinfection",
+      "short": "Unités de désinfection UV 254 nm — inactivation sans produits chimiques des bactéries et virus.",
+      "description": "Les stérilisateurs UV en inox inactivent bactéries, virus et protozoaires par une lumière ultraviolette à 254 nm — sans produits chimiques, sans sous-produits et sans altérer le goût. Dimensionnés au débit, du point d'usage à l'industriel.",
+      "specs": [
+        {
+          "label": "Longueur d'onde",
+          "value": "254 nm germicide"
+        },
+        {
+          "label": "Chambre",
+          "value": "Inox 304 / 316"
+        },
+        {
+          "label": "Débit",
+          "value": "Du point d'usage à l'industriel"
+        },
+        {
+          "label": "Durée de vie des lampes",
+          "value": "≈ 9 000 heures"
+        }
+      ],
+      "applications": [
+        "Désinfection finale",
+        "Protection du perméat d'OI",
+        "Protection de réservoirs et de boucles"
+      ]
+    },
+    {
+      "name": "Pastilles de sel industrielles",
+      "category": "Consommables & accessoires",
+      "short": "Pastilles de sel comprimées haute pureté pour la régénération des adoucisseurs.",
+      "description": "Les pastilles de sel comprimé de haute pureté se dissolvent proprement pour la régénération à la saumure des adoucisseurs, maintenant la résine échangeuse d'ions à pleine capacité sans voûtage ni bouillie dans le bac à sel.",
+      "specs": [
+        {
+          "label": "Composition",
+          "value": "NaCl de haute pureté"
+        },
+        {
+          "label": "Forme",
+          "value": "Pastilles comprimées"
+        },
+        {
+          "label": "Pureté",
+          "value": "Faible taux d'insolubles"
+        },
+        {
+          "label": "Conditionnement",
+          "value": "En sacs"
+        }
+      ],
+      "applications": [
+        "Régénération d'adoucisseur",
+        "Réapprovisionnement des bacs à sel"
+      ]
+    },
+    {
+      "name": "Comprimés de test du chlore (DPD)",
+      "category": "Consommables & accessoires",
+      "short": "Comprimés DPD Lovibond pour mesurer le chlore libre et total.",
+      "description": "Les pastilles réactives DPD (Lovibond) mesurent le chlore libre et total par comparaison colorimétrique — un contrôle rapide et fiable du niveau de désinfection dans l'eau traitée et distribuée.",
+      "specs": [
+        {
+          "label": "Réactifs",
+          "value": "DPD n°1 (libre) / n°3 (total)"
+        },
+        {
+          "label": "Forme",
+          "value": "Pastilles réactives"
+        },
+        {
+          "label": "Méthode",
+          "value": "Comparateur / photomètre"
+        },
+        {
+          "label": "Marque",
+          "value": "Lovibond"
+        }
+      ],
+      "applications": [
+        "Suivi du chlore",
+        "Contrôle de la désinfection",
+        "Eau potable et de piscine"
+      ]
+    },
+    {
+      "name": "Kit de test de dureté de l'eau",
+      "category": "Consommables & accessoires",
+      "short": "Kit de titrage goutte à goutte pour mesurer rapidement la dureté sur site.",
+      "description": "Un kit de titrage goutte à goutte simple mesure la dureté totale sur site en quelques minutes — utilisé pour vérifier les performances d'un adoucisseur et décider du moment de la régénération.",
+      "specs": [
+        {
+          "label": "Méthode",
+          "value": "Titrage goutte à goutte"
+        },
+        {
+          "label": "Paramètre",
+          "value": "Dureté totale"
+        },
+        {
+          "label": "Format",
+          "value": "Kit portable"
+        },
+        {
+          "label": "Résultat",
+          "value": "Sur site en quelques minutes"
+        }
+      ],
+      "applications": [
+        "Contrôle d'adoucisseur",
+        "Analyse d'eau brute",
+        "Analyse de terrain"
+      ]
+    },
+    {
+      "name": "Bacs à sel / saumure (150 L)",
+      "category": "Consommables & accessoires",
+      "short": "Bacs à saumure 150 L avec puits et flotteur de sécurité pour adoucisseurs.",
+      "description": "Les bacs à sel stockent le sel et préparent la saumure servant à régénérer la résine de l'adoucisseur. Livrés avec puits à saumure et vanne à flotteur de sécurité ; capacité 150 L et autres disponibles.",
+      "specs": [
+        {
+          "label": "Capacité",
+          "value": "150 L (autres disponibles)"
+        },
+        {
+          "label": "Matériau",
+          "value": "Polyéthylène"
+        },
+        {
+          "label": "Équipement",
+          "value": "Puits à saumure + vanne de sécurité"
+        },
+        {
+          "label": "Usage",
+          "value": "Régénération d'adoucisseur"
+        }
+      ],
+      "applications": [
+        "Régénération d'adoucisseur",
+        "Stockage de sel"
+      ]
+    }
+  ]
+}

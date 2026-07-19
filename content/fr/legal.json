@@ -1,0 +1,26 @@
+{
+  "privacy": {
+    "title": "Politique de Confidentialité",
+    "updated": "2026-01-01",
+    "sections": [
+      { "heading": "Informations que nous collectons", "text": "Nous collectons les informations que vous fournissez volontairement via nos formulaires — nom, société, adresse e-mail, téléphone et détails du projet — ainsi que des données techniques standard (type de navigateur, pages visitées, site référent) collectées automatiquement à des fins statistiques." },
+      { "heading": "Utilisation de vos informations", "text": "Les informations transmises servent à répondre à vos demandes, préparer des devis, fournir les documents demandés et — si vous y avez consenti — vous envoyer des ressources techniques et des actualités de l'entreprise. Nous ne vendons ni ne louons de données personnelles à des tiers." },
+      { "heading": "Stockage et sécurité des données", "text": "Les données personnelles sont stockées sur des systèmes sécurisés dont l'accès est réservé au personnel autorisé. Nous ne conservons les données de contact que le temps nécessaire à la relation commerciale ou tel qu'exigé par la loi." },
+      { "heading": "Cookies et statistiques", "text": "Ce site utilise des cookies essentiels à son fonctionnement et des cookies statistiques optionnels pour comprendre le comportement global des visiteurs. Vous pouvez désactiver les cookies non essentiels dans votre navigateur sans affecter les fonctions principales du site." },
+      { "heading": "Vos droits", "text": "Vous pouvez à tout moment demander l'accès à vos données personnelles, leur rectification ou leur suppression en nous contactant via les coordonnées de notre page Contact. Nous répondons à toute demande sous 30 jours." },
+      { "heading": "Contact", "text": "Toute question concernant cette politique doit être adressée aux coordonnées publiées sur notre page Contact." }
+    ]
+  },
+  "terms": {
+    "title": "Conditions Générales",
+    "updated": "2026-01-01",
+    "sections": [
+      { "heading": "Utilisation de ce site", "text": "Ce site et son contenu sont fournis à titre d'information générale sur notre entreprise et nos services. En l'utilisant, vous acceptez les présentes conditions. Le contenu peut être mis à jour à tout moment sans préavis." },
+      { "heading": "Propriété intellectuelle", "text": "L'ensemble du contenu de ce site — textes, graphismes, illustrations techniques, animations et documents téléchargeables — est notre propriété ou nous est concédé sous licence, et ne peut être reproduit à des fins commerciales sans autorisation écrite." },
+      { "heading": "Avertissement sur les informations techniques", "text": "Le contenu pédagogique et technique de ce site est fourni de bonne foi à titre indicatif. Il ne constitue pas un conseil d'ingénierie pour une application spécifique ; la conception d'un système doit toujours reposer sur une analyse rigoureuse de votre eau et de vos besoins réels." },
+      { "heading": "Devis et propositions", "text": "Les prix, capacités et spécifications présentés sur ce site sont indicatifs. Seules font foi les conditions énoncées dans un devis écrit ou un contrat signé par nos représentants habilités." },
+      { "heading": "Limitation de responsabilité", "text": "Nous déclinons toute responsabilité pour les décisions prises uniquement sur la base du contenu de ce site, ainsi que pour le contenu des sites externes vers lesquels il renvoie." },
+      { "heading": "Droit applicable", "text": "Les présentes conditions sont régies par le droit de notre juridiction d'immatriculation. Tout litige relève de la compétence exclusive de ses tribunaux." }
+    ]
+  }
+}

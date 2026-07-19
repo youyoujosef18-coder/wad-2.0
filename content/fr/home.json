@@ -1,0 +1,60 @@
+{
+  "hero": {
+    "headline": "L'eau industrielle, traitée sans compromis",
+    "subheading": "WAD assemble ses osmoseurs, conçoit vos stations et pose les installations qui vont avec — du composant au chantier, sous une seule responsabilité.",
+    "buttons": [
+      { "label": "Lancer votre projet" },
+      { "label": "Explorer les technologies" },
+      { "label": "Voir le process" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Nos solutions",
+    "title": "On nous confie l'eau là où elle ne pardonne pas",
+    "text": "Sonatrach, Air Algérie, Danone, Sanofi, l'Ambassade des États-Unis — des stations WAD en service sur des sites qui n'ont pas droit à l'erreur. Prétraitement, osmose inverse et épuration, livrés clé en main.",
+    "points": [
+      "Du composant au chantier, une seule responsabilité",
+      "Bureau d'études et équipes chantier en interne",
+      "Une société du groupe intégré GTE",
+      "80 collaborateurs, de l'eau à la mécanique"
+    ]
+  },
+  "stats": [
+    { "label": "Collaborateurs" },
+    { "label": "Sociétés du groupe GTE" },
+    { "label": "Familles d'expertise" },
+    { "label": "Grands domaines" },
+    { "label": "Clients référents" }
+  ],
+  "servicesSection": {
+    "eyebrow": "Ce que nous faisons",
+    "title": "Une eau traitée pour votre usage — pas un catalogue",
+    "text": "Du prétraitement à l'épuration, WAD conçoit et installe la station qui correspond à votre eau et à votre process."
+  },
+  "technologySection": {
+    "eyebrow": "Apprentissage interactif",
+    "title": "Voyez comment l'eau est purifiée — étape par étape",
+    "text": "Parcourez notre démonstration interactive d'osmose inverse et regardez l'eau brute devenir ultra-pure à travers quatorze étapes animées.",
+    "ctaLabel": "Lancer la démonstration RO"
+  },
+  "projectsSection": {
+    "eyebrow": "Notre bilan",
+    "title": "Des donneurs d'ordre qui ne laissent rien au hasard",
+    "text": "De Sonatrach à l'Ambassade des États-Unis, de Danone aux hôpitaux militaires — une sélection de projets WAD en service."
+  },
+  "trustSection": {
+    "eyebrow": "Pourquoi WAD",
+    "title": "Un groupe intégré, du composant au marché",
+    "items": [
+      { "title": "Savoir-faire technique", "text": "Du prétraitement à l'épuration, conçu autour de votre eau et de votre process." },
+      { "title": "Livraison clé en main", "text": "Une station livrée, montée et mise en service par une équipe responsable." },
+      { "title": "80 collaborateurs", "text": "Du bureau d'études au chantier, pour tenir vos délais." },
+      { "title": "Groupe GTE", "text": "WAD, Beta Process et Process-Pro réunis — fabrication, assemblage et distribution en interne." }
+    ]
+  },
+  "cta": {
+    "title": "Prêt à sécuriser votre eau et vos installations ?",
+    "text": "Décrivez votre besoin — résidentiel, tertiaire ou industriel. On revient vers vous avec une proposition adaptée, portée par les équipes du groupe GTE.",
+    "buttonLabel": "Nous écrire maintenant"
+  }
+}

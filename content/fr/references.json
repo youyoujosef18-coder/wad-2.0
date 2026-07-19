@@ -1,0 +1,111 @@
+{
+  "hero": {
+    "eyebrow": "Références",
+    "title": "Ils nous font confiance là où l'eau ne pardonne pas",
+    "text": "De Sonatrach à l'Ambassade des États-Unis, de Danone aux hôpitaux militaires — un historique bâti sur des sites qui ne laissent rien au hasard."
+  },
+  "clientsTitle": "Ils nous font confiance",
+  "certificates": [
+    {
+      "title": "Qualité certifiée",
+      "text": "Des processus qualité rigoureux sur chaque projet"
+    },
+    {
+      "title": "Depuis 2009",
+      "text": "Plus de 15 ans de traitement d'eau industriel en Algérie"
+    },
+    {
+      "title": "80 collaborateurs",
+      "text": "Du bureau d'études au chantier"
+    },
+    {
+      "title": "Savoir-faire technique",
+      "text": "Du composant au chantier, une seule responsabilité"
+    }
+  ],
+  "industries": [
+    "Pétrole & Gaz",
+    "Agroalimentaire",
+    "Pharmaceutique",
+    "Santé",
+    "Institutionnel",
+    "Aviation",
+    "Commercial",
+    "Industrie"
+  ],
+  "countries": [
+    "Hassi Messaoud",
+    "Alger",
+    "Oran",
+    "In Amenas",
+    "Berkaoui"
+  ],
+  "items": [
+    {
+      "industry": "Pétrole & Gaz",
+      "country": "Hassi Messaoud",
+      "scope": "Stations d'osmose inverse 2–7 m³/h — Hassi Messaoud, Berkaoui, In Amenas",
+      "story": "Des stations WAD en service depuis février 2023 sur les champs sud de Sonatrach — la fiabilité là où l'interruption n'est pas permise."
+    },
+    {
+      "industry": "Institutionnel",
+      "country": "Alger",
+      "scope": "Stations d'osmose inverse & de traitement d'eau",
+      "story": "Un projet de référence sur un site tenu au plus haut niveau d'exigence de qualité et de fiabilité."
+    },
+    {
+      "industry": "Agroalimentaire",
+      "country": "Alger",
+      "scope": "Eau de process membranaire 40–100 m³/h avec CIP inox",
+      "story": "Une eau de process de qualité alimentaire conçue pour les standards stricts de l'industrie des boissons."
+    },
+    {
+      "industry": "Aviation",
+      "country": "Alger",
+      "scope": "Remise en service de la station de traitement H400",
+      "story": "Auditée, révisée et remise en service, avec une automatisation modernisée."
+    },
+    {
+      "industry": "Pharmaceutique",
+      "country": "Alger",
+      "scope": "Traitement d'eau pour production pharmaceutique",
+      "story": "Un traitement conçu pour les exigences strictes de la fabrication pharmaceutique."
+    },
+    {
+      "industry": "Institutionnel",
+      "country": "Alger",
+      "scope": "Sept stations d'adoucissement par échange d'ions",
+      "story": "Protection contre le tartre des équipements du bâtiment, livrée sur plusieurs sites nationaux."
+    },
+    {
+      "industry": "Institutionnel",
+      "country": "Oran",
+      "scope": "Stations de filtration pour unités aériennes — Oran & Alger",
+      "story": "Un traitement containerisé et robuste pour une infrastructure critique de secours."
+    },
+    {
+      "industry": "Industrie",
+      "country": "Alger",
+      "scope": "Stations de pompage & neutralisation des effluents",
+      "story": "Expertise en traitement d'eau et en piping mécanique combinées sur un site industriel exigeant."
+    },
+    {
+      "industry": "Santé",
+      "country": "Alger",
+      "scope": "CVC, plomberie, calorifuge & anti-incendie — Hôpital Militaire d'Aïn Naâdja",
+      "story": "L'ensemble du lot mécanique livré par les mêmes équipes intégrées qui construisent nos stations d'eau."
+    },
+    {
+      "industry": "Santé",
+      "country": "Alger",
+      "scope": "Anti-incendie, CVC & plomberie — hôpital militaire",
+      "story": "Protection incendie des zones logistique et parking, plus les lots CVC et plomberie."
+    },
+    {
+      "industry": "Commercial",
+      "country": "Alger",
+      "scope": "Installations mécaniques & incendie — Hôtel Marriott",
+      "story": "Une fiabilité hôtelière sur les systèmes CVC, plomberie et anti-incendie."
+    }
+  ]
+}

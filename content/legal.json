@@ -1,0 +1,26 @@
+{
+  "privacy": {
+    "title": "Privacy Policy",
+    "updated": "2026-01-01",
+    "sections": [
+      { "heading": "Information We Collect", "text": "We collect information you voluntarily provide through our forms — such as your name, company, email address, phone number and project details — along with standard technical data (browser type, pages visited, referring site) collected automatically for analytics purposes." },
+      { "heading": "How We Use Your Information", "text": "Submitted information is used to respond to your enquiries, prepare quotations, provide requested downloads, and — where you have opted in — send you technical resources and company updates. We do not sell or rent personal information to third parties." },
+      { "heading": "Data Storage & Security", "text": "Personal data is stored on secured systems with access restricted to authorized personnel. We retain enquiry data only as long as necessary for the business relationship or as required by law." },
+      { "heading": "Cookies & Analytics", "text": "This website uses essential cookies for functionality and optional analytics cookies to understand aggregate visitor behavior. You can disable non-essential cookies in your browser without affecting core site functionality." },
+      { "heading": "Your Rights", "text": "You may request access to, correction of, or deletion of your personal data at any time by contacting us using the details on our Contact page. We respond to all such requests within 30 days." },
+      { "heading": "Contact", "text": "Questions about this policy should be directed to the contact details published on our Contact page." }
+    ]
+  },
+  "terms": {
+    "title": "Terms & Conditions",
+    "updated": "2026-01-01",
+    "sections": [
+      { "heading": "Use of This Website", "text": "This website and its content are provided for general information about our company and services. By using it you agree to these terms. Content may be updated at any time without notice." },
+      { "heading": "Intellectual Property", "text": "All content on this website — text, graphics, technical illustrations, animations and downloadable documents — is our property or licensed to us, and may not be reproduced for commercial purposes without written permission." },
+      { "heading": "Technical Information Disclaimer", "text": "Educational and technical content on this site is provided in good faith for general guidance. It does not constitute engineering advice for any specific application; system design must always be based on a proper analysis of your actual water and requirements." },
+      { "heading": "Quotations & Proposals", "text": "Prices, capacities and specifications presented on this website are indicative. Binding terms are exclusively those stated in a written quotation or contract signed by our authorized representatives." },
+      { "heading": "Limitation of Liability", "text": "We accept no liability for decisions made solely on the basis of website content, nor for the content of external websites linked from ours." },
+      { "heading": "Governing Law", "text": "These terms are governed by the laws of our jurisdiction of registration. Any disputes shall be subject to the exclusive jurisdiction of its courts." }
+    ]
+  }
+}

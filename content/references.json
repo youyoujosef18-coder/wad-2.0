@@ -1,0 +1,187 @@
+{
+  "hero": {
+    "eyebrow": "References",
+    "title": "They Trust Us Where Water Cannot Fail",
+    "text": "From Sonatrach to the US Embassy, from Danone to military hospitals — a track record built on sites that leave nothing to chance."
+  },
+  "clientsTitle": "They Trust Us",
+  "clients": [
+    {
+      "name": "Sonatrach",
+      "logo": "/uploads/wad/logo-sonatrach.png"
+    },
+    {
+      "name": "Air Algérie",
+      "logo": "/uploads/wad/logo-air-algerie.png"
+    },
+    {
+      "name": "Danone",
+      "logo": "/uploads/wad/logo-danone.png"
+    },
+    {
+      "name": "Sanofi",
+      "logo": "/uploads/wad/logo-sanofi.png"
+    },
+    {
+      "name": "Embassy of the United States",
+      "logo": "/uploads/wad/logo-ambassade-usa.png"
+    },
+    {
+      "name": "General Electric",
+      "logo": "/uploads/wad/logo-ge.png"
+    },
+    {
+      "name": "Ministry of Housing",
+      "logo": "/uploads/wad/logo-min-habitat.png"
+    },
+    {
+      "name": "Protection Civile",
+      "logo": "/uploads/wad/logo-protection-civile.png"
+    },
+    {
+      "name": "CSCEC",
+      "logo": "/uploads/wad/logo-cscec.png"
+    },
+    {
+      "name": "SPA Bonatti",
+      "logo": "/uploads/wad/logo-spa-bonatti.png"
+    },
+    {
+      "name": "Trust Real Estate",
+      "logo": "/uploads/wad/logo-trust.png"
+    },
+    {
+      "name": "BCR",
+      "logo": "/uploads/wad/logo-bcr.png"
+    },
+    {
+      "name": "Cieptal",
+      "logo": "/uploads/wad/logo-cieptal.png"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "Certified Quality",
+      "text": "Rigorous quality processes on every project"
+    },
+    {
+      "title": "Since 2009",
+      "text": "15+ years of industrial water treatment in Algeria"
+    },
+    {
+      "title": "80 Collaborators",
+      "text": "From the design office to the site"
+    },
+    {
+      "title": "Technical Know-how",
+      "text": "From the component to the site, one responsibility"
+    }
+  ],
+  "industries": [
+    "Oil & Gas",
+    "Food & Beverage",
+    "Pharmaceutical",
+    "Healthcare",
+    "Government",
+    "Aviation",
+    "Commercial",
+    "Industrial"
+  ],
+  "countries": [
+    "Hassi Messaoud",
+    "Algiers",
+    "Oran",
+    "In Amenas",
+    "Berkaoui"
+  ],
+  "items": [
+    {
+      "client": "Sonatrach",
+      "industry": "Oil & Gas",
+      "country": "Hassi Messaoud",
+      "year": "2023",
+      "scope": "Reverse osmosis stations 2–7 m³/h — Hassi Messaoud, Berkaoui, In Amenas",
+      "story": "WAD RO stations in service since February 2023 across Sonatrach's southern fields — reliability where an interruption is not an option."
+    },
+    {
+      "client": "Embassy of the United States",
+      "industry": "Government",
+      "country": "Algiers",
+      "year": "2022",
+      "scope": "Reverse osmosis & water treatment stations",
+      "story": "A reference project on a site held to the highest standard of water quality and reliability."
+    },
+    {
+      "client": "Danone",
+      "industry": "Food & Beverage",
+      "country": "Algiers",
+      "year": "2022",
+      "scope": "40–100 m³/h membrane process water with stainless CIP",
+      "story": "Food-grade process water engineered to the tight quality and sanitation standards of the beverage industry."
+    },
+    {
+      "client": "Air Algérie",
+      "industry": "Aviation",
+      "country": "Algiers",
+      "year": "2023",
+      "scope": "Recommissioning of the H400 treatment station",
+      "story": "Audited, overhauled and returned to full service, with modernized automation."
+    },
+    {
+      "client": "Sanofi",
+      "industry": "Pharmaceutical",
+      "country": "Algiers",
+      "year": "2022",
+      "scope": "Water treatment for pharmaceutical production",
+      "story": "Treatment engineered for the exacting standards of pharmaceutical manufacturing."
+    },
+    {
+      "client": "Ministry of Housing",
+      "industry": "Government",
+      "country": "Algiers",
+      "year": "2021",
+      "scope": "Seven ion-exchange softening stations",
+      "story": "Scale protection for building systems delivered across multiple national sites."
+    },
+    {
+      "client": "Protection Civile",
+      "industry": "Government",
+      "country": "Oran",
+      "year": "2022",
+      "scope": "Filtration stations for aerial units — Oran & Algiers",
+      "story": "Rugged, containerized treatment for critical emergency-service infrastructure."
+    },
+    {
+      "client": "General Electric",
+      "industry": "Industrial",
+      "country": "Algiers",
+      "year": "2021",
+      "scope": "Pumping stations & effluent neutralization",
+      "story": "Water treatment and mechanical piping expertise combined on a demanding industrial site."
+    },
+    {
+      "client": "SPA Bonatti",
+      "industry": "Healthcare",
+      "country": "Algiers",
+      "year": "2025",
+      "scope": "HVAC, plumbing, insulation & fire-fighting — Aïn Naâdja Military Hospital",
+      "story": "Full mechanical scope delivered by the same integrated teams that build our water stations."
+    },
+    {
+      "client": "CSCEC",
+      "industry": "Healthcare",
+      "country": "Algiers",
+      "year": "2025",
+      "scope": "Fire-fighting, HVAC & plumbing — military hospital",
+      "story": "Fire protection for logistics and parking areas plus HVAC and plumbing lots."
+    },
+    {
+      "client": "Trust Real Estate",
+      "industry": "Commercial",
+      "country": "Algiers",
+      "year": "2025",
+      "scope": "Mechanical & fire installations — Marriott Hotel",
+      "story": "Hospitality-grade reliability across HVAC, plumbing and fire-fighting systems."
+    }
+  ]
+}

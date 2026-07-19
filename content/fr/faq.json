@@ -1,0 +1,44 @@
+{
+  "hero": {
+    "eyebrow": "FAQ",
+    "title": "Questions Fréquentes",
+    "text": "Des réponses directes de notre équipe d'ingénierie. Vous ne trouvez pas la vôtre ? Posez-la-nous directement."
+  },
+  "categories": [
+    {
+      "name": "Général",
+      "items": [
+        { "q": "Que livre exactement votre entreprise ?", "a": "Des solutions complètes de traitement d'eau et d'assainissement : conception de procédé, fabrication d'équipements, installation, mise en service et service après-vente. Nous prenons en charge aussi bien un petit adoucisseur qu'une station de dessalement complète, en tant qu'interlocuteur unique et responsable." },
+        { "q": "Travaillez-vous à l'international ?", "a": "Oui — nous avons livré des projets dans plus de 30 pays. Les systèmes sont conçus et pré-testés dans nos ateliers, expédiés en conteneur ou sur châssis, puis mis en service par nos équipes ou des partenaires locaux certifiés." },
+        { "q": "Comment obtenir un devis ?", "a": "Remplissez le formulaire Demande de Devis avec votre application, la capacité requise et — idéalement — une analyse d'eau récente. Nos ingénieurs répondent sous 48 heures, souvent d'abord avec des questions de clarification : un devis précis commence par des données précises." },
+        { "q": "Proposez-vous un financement ou du leasing ?", "a": "Pour les projets éligibles, nous proposons des paiements échelonnés ainsi que des montages construction-exploitation où vous payez au mètre cube d'eau traitée au lieu d'acheter l'équipement. Consultez notre équipe commerciale pour l'éligibilité." }
+      ]
+    },
+    {
+      "name": "Technique",
+      "items": [
+        { "q": "Comment dimensionnez-vous un système de traitement ?", "a": "À partir de trois données : une analyse de laboratoire de votre eau brute, la qualité de sortie requise et votre profil de demande (débit moyen et de pointe). Avec cela, nous modélisons le procédé, sélectionnons la technologie et garantissons les performances. Nous ne dimensionnons jamais au hasard." },
+        { "q": "Quelle analyse d'eau vous faut-il ?", "a": "Au minimum : TDS/conductivité, pH, dureté, alcalinité, chlorures, sulfates, fer, manganèse, silice et turbidité. Pour les eaux usées : DCO, DBO, MES, graisses, azote et phosphore. Nous pouvons organiser un prélèvement et une analyse accrédités si vous n'avez pas de données récentes." },
+        { "q": "Pouvez-vous moderniser une station existante plutôt que la remplacer ?", "a": "Souvent, oui — et c'est généralement l'investissement le plus judicieux. Les mises à niveau typiques : ajout d'un prétraitement UF, de supports MBBR dans la biologie existante, d'une automatisation moderne ou d'un rétrofit membranaire. Chaque cas commence par un audit de la station." },
+        { "q": "Quelle est la durée de vie d'une station d'osmose inverse ?", "a": "L'installation mécanique fonctionne 15 à 25 ans avec un entretien correct. Les consommables suivent leur propre cycle : cartouches en semaines, membranes en 3 à 7 ans, pompes révisées selon les heures de marche. Un contrat de maintenance planifie et budgétise tout cela." }
+      ]
+    },
+    {
+      "name": "Service & Support",
+      "items": [
+        { "q": "Entretenez-vous les équipements d'autres fournisseurs ?", "a": "Oui. Notre division service est indépendante des marques — nous auditons, entretenons, réparons et modernisons les stations de traitement de tout fabricant, et une grande partie de notre portefeuille de maintenance est précisément constituée de telles installations." },
+        { "q": "Que comprend un contrat de maintenance ?", "a": "Des visites préventives planifiées avec relevés de performance, étalonnage, contrôles mécaniques et remplacement des consommables, plus une intervention d'urgence prioritaire avec délais garantis, réservation de pièces de rechange et rapport d'état écrit après chaque visite." },
+        { "q": "En combien de temps intervenez-vous en cas de panne ?", "a": "Les clients sous contrat bénéficient de délais d'intervention garantis — typiquement 4 à 24 heures selon la région et le niveau de criticité. La ligne d'urgence répond 24h/7j et de nombreux incidents sont résolus à distance via SCADA avant même l'envoi d'un technicien." },
+        { "q": "Formez-vous nos opérateurs ?", "a": "Chaque mise en service comprend une formation pratique des opérateurs avec des manuels propres à l'installation. Nous organisons aussi des formations de recyclage et pouvons certifier les opérateurs chaque année dans le cadre des contrats de maintenance." }
+      ]
+    },
+    {
+      "name": "Commercial",
+      "items": [
+        { "q": "Quelle garantie offrez-vous ?", "a": "La garantie standard est de 12 à 24 mois sur nos systèmes fabriqués, en plus des garanties constructeur sur les composants majeurs. Les garanties de performance du procédé — qualité et quantité produites — sont énoncées explicitement dans chaque proposition." },
+        { "q": "Quels sont les délais de livraison ?", "a": "Les systèmes standardisés sont expédiés sous 4 à 10 semaines. Les stations sur mesure demandent généralement 3 à 8 mois de la commande à la mise en service, selon l'étendue et les travaux de site. Chaque proposition inclut un planning contractuel." },
+        { "q": "Peut-on visiter des installations de référence ?", "a": "Avec plaisir — avec l'accord du client, nous organisons régulièrement des visites d'installations en fonctionnement dans votre secteur. Notre page Références liste des installations représentatives par secteur et par pays." }
+      ]
+    }
+  ]
+}

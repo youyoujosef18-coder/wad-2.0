@@ -1,0 +1,44 @@
+{
+  "hero": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions",
+    "text": "Straight answers from our engineering team. Can't find yours? Ask us directly."
+  },
+  "categories": [
+    {
+      "name": "General",
+      "items": [
+        { "q": "What does your company actually deliver?", "a": "Complete water and wastewater treatment solutions: process design, equipment manufacturing, installation, commissioning, and lifetime service. We handle everything from a small softener to a full municipal desalination plant, as one accountable partner." },
+        { "q": "Do you work internationally?", "a": "Yes — we have delivered projects in over 30 countries. Systems are engineered and pre-tested at our facility, shipped containerized or skid-mounted, and commissioned by our site teams or certified local partners." },
+        { "q": "How do I get a quotation?", "a": "Submit the Request a Quote form with your application, required capacity and — ideally — a recent water analysis. Our engineers respond within 48 hours, usually with clarifying questions first: an accurate quote starts with accurate data." },
+        { "q": "Do you offer financing or leasing?", "a": "For qualifying projects we offer staged payment plans, and build-own-operate arrangements where you pay per cubic meter of treated water instead of buying equipment. Ask our sales team for eligibility." }
+      ]
+    },
+    {
+      "name": "Technical",
+      "items": [
+        { "q": "How do you size a treatment system?", "a": "From three inputs: a laboratory analysis of your feed water, your required output quality, and your demand profile (average and peak flow). With those we model the process, select technology and guarantee performance. We never size from guesswork." },
+        { "q": "What water analysis do you need?", "a": "At minimum: TDS/conductivity, pH, hardness, alkalinity, chloride, sulfate, iron, manganese, silica and turbidity. For wastewater: COD, BOD, TSS, FOG, nitrogen and phosphorus. We can arrange accredited sampling and analysis if you don't have recent data." },
+        { "q": "Can you upgrade an existing plant instead of replacing it?", "a": "Often, yes — and it's usually the smarter investment. Typical upgrades include adding UF pretreatment, MBBR carriers into existing biology, modern automation, or membrane retrofits. We start every such case with a plant audit." },
+        { "q": "What is the lifetime of a typical RO plant?", "a": "The mechanical plant runs 15–25 years with proper maintenance. Consumables cycle within that: cartridges in weeks, membranes in 3–7 years, pumps overhauled per running hours. A maintenance contract keeps all of this scheduled and budgeted." }
+      ]
+    },
+    {
+      "name": "Service & Support",
+      "items": [
+        { "q": "Do you service equipment from other suppliers?", "a": "Yes. Our service division is brand-agnostic — we audit, maintain, repair and upgrade water treatment plants of any manufacturer, and a large share of our maintenance portfolio is exactly that." },
+        { "q": "What does a maintenance contract include?", "a": "Scheduled preventive visits with performance logging, calibration, mechanical checks and consumable replacement, plus priority emergency response with guaranteed times, spare parts reservation, and a written condition report after every visit." },
+        { "q": "How fast can you respond to a breakdown?", "a": "Contract customers receive guaranteed response times — typically 4 to 24 hours depending on region and criticality tier. The emergency line is staffed 24/7, and many issues are resolved remotely through SCADA before a van rolls." },
+        { "q": "Do you train our operators?", "a": "Every commissioning includes hands-on operator training with plant-specific manuals. We also run refresher training and can certify operators annually as part of maintenance agreements." }
+      ]
+    },
+    {
+      "name": "Commercial",
+      "items": [
+        { "q": "What warranty do you provide?", "a": "Standard warranty is 12–24 months on our manufactured systems, alongside manufacturer warranties on major components. Process performance guarantees — output quality and quantity — are stated explicitly in every proposal." },
+        { "q": "How long does delivery take?", "a": "Standard packaged systems ship in 4–10 weeks. Engineered plants typically run 3–8 months from order to commissioning depending on scope and site works. Every proposal includes a committed schedule." },
+        { "q": "Can we visit reference installations?", "a": "Gladly — with client consent we regularly arrange visits to operating plants in your industry. Our references page lists representative installations by sector and country." }
+      ]
+    }
+  ]
+}
