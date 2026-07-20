@@ -138,17 +138,47 @@ h1, h2, h3, h4, h5 {
 ::-webkit-scrollbar-thumb { background: var(--brand-accent-deep); border-radius: 5px; }
 
 /* ------------------------------ Glassmorphism ----------------------------- */
+/* translateZ(0) promotes each glass panel to its own compositor layer so the
+   expensive backdrop blur is cached and not recomputed against the scrolling
+   video on every frame — the main source of site-wide scroll jank. */
 .glass {
   background: rgba(255, 255, 255, 0.06);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   border: 1px solid rgba(255, 255, 255, 0.12);
+  transform: translateZ(0);
 }
 .glass-light {
   background: rgba(255, 255, 255, 0.7);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   border: 1px solid rgba(10, 25, 48, 0.08);
+  transform: translateZ(0);
+}
+
+/* ---------------------------- Scroll performance -------------------------- */
+/* Keep the always-running decorative loops on their own GPU layers so they
+   never force a main-thread repaint while the page scrolls. */
+.animate-float-slow,
+.animate-ripple,
+.animate-bubble,
+.animate-spin-slow,
+.animate-pulse-glow,
+.animate-gauge,
+.animate-scroll-dot {
+  will-change: transform, opacity;
+}
+
+/* Respect users who ask for less motion. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 /* ------------------------------- Animations ------------------------------- */

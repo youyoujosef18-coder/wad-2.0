@@ -5,5 +5,8 @@ out/
 .env.local
 *.tsbuildinfo
 next-env.d.ts
-public/uploads/*
-!public/uploads/.gitkeep
+
+# Uploaded media (logo, hero video, product & reference images) IS shipped so
+# it seeds a fresh deployment. Only the large unused source videos are skipped.
+public/uploads/hero.mp4
+public/uploads/hero-bg.mp4

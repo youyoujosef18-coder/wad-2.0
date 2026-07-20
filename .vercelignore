@@ -1,0 +1,20 @@
+# Vercel uses THIS file (not .gitignore) to decide what to upload.
+# We DO want public/uploads/** shipped (logo, hero video, product & reference
+# images) — so it is intentionally NOT ignored here.
+
+# Build artifacts / deps — Vercel rebuilds these
+node_modules
+.next
+out
+*.tsbuildinfo
+
+# Secrets — set these in the Vercel dashboard instead
+.env
+.env.local
+
+# Large unused source videos (only hero-bg-lite.mp4 is referenced by the site)
+public/uploads/hero.mp4
+public/uploads/hero-bg.mp4
+
+# Local scratch
+.claude

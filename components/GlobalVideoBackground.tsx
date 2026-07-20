@@ -43,10 +43,17 @@ export default function GlobalVideoBackground({ src, poster }: { src: string; po
   }, []);
 
   return (
-    <div className="fixed inset-0 z-0" aria-hidden="true">
+    // `contain: strict` + translateZ isolate the video onto its own compositor
+    // layer, so scrolling content above it never triggers a repaint of the video.
+    <div
+      className="fixed inset-0 z-0"
+      aria-hidden="true"
+      style={{ contain: "strict", transform: "translateZ(0)" }}
+    >
       <video
         ref={ref}
         className="h-full w-full object-cover"
+        style={{ transform: "translateZ(0)", backfaceVisibility: "hidden" }}
         src={src}
         poster={poster || undefined}
         autoPlay

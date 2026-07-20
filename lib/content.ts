@@ -2,16 +2,16 @@ import fs from "fs";
 import path from "path";
 import { unstable_noStore as noStore } from "next/cache";
 import type { Locale } from "./i18n";
+import { CONTENT_DIR, LEADS_DIR, ensureSeeded } from "./storage";
 
 /**
  * File-backed content store. Every piece of copy, branding and catalog data
  * on the public site is read from /content/*.json through this module, and
- * the admin dashboard writes back through it. Swapping this for Prisma/
- * PostgreSQL later only requires reimplementing these four functions.
+ * the admin dashboard writes back through it. Paths come from lib/storage.ts
+ * so the same code works in place locally and on a persistent volume in
+ * production. Swapping this for Prisma/PostgreSQL later only requires
+ * reimplementing these functions.
  */
-
-const CONTENT_DIR = path.join(process.cwd(), "content");
-const DATA_DIR = path.join(process.cwd(), "data");
 
 export type ContentSection =
   | "settings"
@@ -68,6 +68,7 @@ function deepMerge(base: any, override: any): any {
 
 export function getContent<T = any>(section: ContentSection, locale: Locale = "en"): T {
   noStore();
+  ensureSeeded();
   const base = JSON.parse(fs.readFileSync(path.join(CONTENT_DIR, `${section}.json`), "utf-8"));
   if (locale === "en") return base as T;
   const overridePath = path.join(CONTENT_DIR, locale, `${section}.json`);
@@ -81,6 +82,8 @@ export function getContent<T = any>(section: ContentSection, locale: Locale = "e
 }
 
 export function saveContent(section: ContentSection, data: unknown): void {
+  ensureSeeded();
+  fs.mkdirSync(CONTENT_DIR, { recursive: true });
   const file = path.join(CONTENT_DIR, `${section}.json`);
   fs.writeFileSync(file, JSON.stringify(data, null, 2), "utf-8");
 }
@@ -111,16 +114,18 @@ export interface Lead {
   createdAt: string;
 }
 
-const LEADS_FILE = path.join(DATA_DIR, "leads.json");
+const LEADS_FILE = path.join(LEADS_DIR, "leads.json");
 
 export function getLeads(): Lead[] {
   noStore();
+  ensureSeeded();
   if (!fs.existsSync(LEADS_FILE)) return [];
   return JSON.parse(fs.readFileSync(LEADS_FILE, "utf-8")) as Lead[];
 }
 
 export function saveLeads(leads: Lead[]): void {
-  if (!fs.existsSync(DATA_DIR)) fs.mkdirSync(DATA_DIR, { recursive: true });
+  ensureSeeded();
+  if (!fs.existsSync(LEADS_DIR)) fs.mkdirSync(LEADS_DIR, { recursive: true });
   fs.writeFileSync(LEADS_FILE, JSON.stringify(leads, null, 2), "utf-8");
 }
 

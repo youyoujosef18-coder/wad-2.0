@@ -2,12 +2,13 @@ import fs from "fs";
 import path from "path";
 import { NextRequest, NextResponse } from "next/server";
 import { isAuthenticated } from "@/lib/auth";
+import { UPLOADS_DIR as UPLOAD_DIR, ensureSeeded } from "@/lib/storage";
 
-const UPLOAD_DIR = path.join(process.cwd(), "public", "uploads");
 const ALLOWED = [".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg", ".mp4", ".webm", ".pdf", ".ico"];
 const MAX_SIZE = 100 * 1024 * 1024; // 100 MB
 
 function listFiles() {
+  ensureSeeded();
   if (!fs.existsSync(UPLOAD_DIR)) return [];
   return fs
     .readdirSync(UPLOAD_DIR)
@@ -38,6 +39,7 @@ export async function POST(req: NextRequest) {
   const safeBase = path.basename(file.name, ext).replace(/[^a-zA-Z0-9-_]/g, "-").slice(0, 60) || "file";
   const name = `${safeBase}-${Date.now().toString(36)}${ext}`;
 
+  ensureSeeded();
   if (!fs.existsSync(UPLOAD_DIR)) fs.mkdirSync(UPLOAD_DIR, { recursive: true });
   fs.writeFileSync(path.join(UPLOAD_DIR, name), Buffer.from(await file.arrayBuffer()));
   return NextResponse.json({ ok: true, url: `/uploads/${name}`, name });

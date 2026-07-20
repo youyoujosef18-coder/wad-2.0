@@ -58,4 +58,3 @@ npm run dev        # http://localhost:3000
 - Set `ADMIN_USER`, `ADMIN_PASSWORD`, `ADMIN_SECRET`, `SITE_URL` in the environment
 - The JSON/file store requires a persistent filesystem (VPS/container). For serverless hosting,
   swap `lib/content.ts` to a database — the rest of the app is agnostic.
-# wad-
