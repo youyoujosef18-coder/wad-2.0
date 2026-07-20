@@ -39,9 +39,21 @@ export async function POST(req: NextRequest) {
   const safeBase = path.basename(file.name, ext).replace(/[^a-zA-Z0-9-_]/g, "-").slice(0, 60) || "file";
   const name = `${safeBase}-${Date.now().toString(36)}${ext}`;
 
-  ensureSeeded();
-  if (!fs.existsSync(UPLOAD_DIR)) fs.mkdirSync(UPLOAD_DIR, { recursive: true });
-  fs.writeFileSync(path.join(UPLOAD_DIR, name), Buffer.from(await file.arrayBuffer()));
+  try {
+    ensureSeeded();
+    if (!fs.existsSync(UPLOAD_DIR)) fs.mkdirSync(UPLOAD_DIR, { recursive: true });
+    fs.writeFileSync(path.join(UPLOAD_DIR, name), Buffer.from(await file.arrayBuffer()));
+  } catch (err: any) {
+    const readOnly = err?.code === "EROFS" || err?.code === "EACCES" || err?.code === "EPERM";
+    return NextResponse.json(
+      {
+        error: readOnly
+          ? "Uploads are disabled on this host: its filesystem is read-only. Deploy on a host with a persistent disk (see DEPLOY.md) to enable uploads."
+          : "Could not save the file. Please try again.",
+      },
+      { status: 500 },
+    );
+  }
   return NextResponse.json({ ok: true, url: `/uploads/${name}`, name });
 }
 

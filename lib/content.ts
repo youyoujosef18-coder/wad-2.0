@@ -1,5 +1,6 @@
 import fs from "fs";
 import path from "path";
+import { cache } from "react";
 import { unstable_noStore as noStore } from "next/cache";
 import type { Locale } from "./i18n";
 import { CONTENT_DIR, LEADS_DIR, ensureSeeded } from "./storage";
@@ -66,7 +67,17 @@ function deepMerge(base: any, override: any): any {
   return override;
 }
 
-export function getContent<T = any>(section: ContentSection, locale: Locale = "en"): T {
+/**
+ * Wrapped in React `cache()` so repeated reads of the same section+locale
+ * within a single request (e.g. the layout and the page both reading
+ * `settings`) hit the filesystem once instead of every call — cheaper renders,
+ * snappier navigation. `noStore()` keeps it fresh across requests so admin
+ * edits always show.
+ */
+export const getContent = cache(function getContent<T = any>(
+  section: ContentSection,
+  locale: Locale = "en",
+): T {
   noStore();
   ensureSeeded();
   const base = JSON.parse(fs.readFileSync(path.join(CONTENT_DIR, `${section}.json`), "utf-8"));
@@ -79,7 +90,7 @@ export function getContent<T = any>(section: ContentSection, locale: Locale = "e
   } catch {
     return base as T;
   }
-}
+});
 
 export function saveContent(section: ContentSection, data: unknown): void {
   ensureSeeded();

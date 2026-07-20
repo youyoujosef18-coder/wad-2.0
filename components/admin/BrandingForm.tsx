@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import { useRouter } from "next/navigation";
 
 /* ------------------------------------------------------------------ helpers */
 
@@ -179,6 +180,7 @@ function MediaUploadField({
 /* --------------------------------------------------------------------- form */
 
 export default function BrandingForm({ initialSettings }: { initialSettings: any }) {
+  const router = useRouter();
   const [s, setS] = useState(initialSettings);
   const [state, setState] = useState<"idle" | "busy" | "saved" | "error">("idle");
   const [flash, setFlash] = useState("");
@@ -188,18 +190,30 @@ export default function BrandingForm({ initialSettings }: { initialSettings: any
     setState("idle");
   }
 
-  async function persist(next: any): Promise<boolean> {
-    const res = await fetch("/api/content/settings", {
-      method: "PUT",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(next),
-    });
-    return res.ok;
+  // Returns null on success, or the server's error message on failure.
+  async function persist(next: any): Promise<string | null> {
+    try {
+      const res = await fetch("/api/content/settings", {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(next),
+      });
+      if (res.ok) {
+        router.refresh(); // reflect the change across the admin immediately
+        return null;
+      }
+      const body = await res.json().catch(() => ({}));
+      return body.error || "Save failed — please try again.";
+    } catch {
+      return "Save failed — could not reach the server.";
+    }
   }
 
   async function save() {
     setState("busy");
-    setState((await persist(s)) ? "saved" : "error");
+    const err = await persist(s);
+    setFlash(err || "");
+    setState(err ? "error" : "saved");
   }
 
   // Upload path: set the field AND persist immediately, so the logo / hero
@@ -208,9 +222,9 @@ export default function BrandingForm({ initialSettings }: { initialSettings: any
     const next = withPath(s, path, url);
     setS(next);
     setState("busy");
-    const ok = await persist(next);
-    setState(ok ? "saved" : "error");
-    setFlash(ok ? (url ? "Uploaded and applied — it’s live on the site now." : "Removed and applied.") : "");
+    const err = await persist(next);
+    setState(err ? "error" : "saved");
+    setFlash(err || (url ? "Uploaded and applied — it’s live on the site now." : "Removed and applied."));
   }
 
   return (
@@ -328,7 +342,7 @@ export default function BrandingForm({ initialSettings }: { initialSettings: any
           {state === "busy" ? "Saving…" : "Save Branding"}
         </button>
         {state === "saved" && <p className="text-sm font-semibold text-emerald-600">{flash || "Saved — refresh the public site to see it live."}</p>}
-        {state === "error" && <p className="text-sm font-semibold text-red-500">Save failed — please try again.</p>}
+        {state === "error" && <p className="text-sm font-semibold text-red-500">{flash || "Save failed — please try again."}</p>}
       </div>
     </div>
   );
