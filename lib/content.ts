@@ -3,7 +3,7 @@ import path from "path";
 import { cache } from "react";
 import { unstable_noStore as noStore } from "next/cache";
 import type { Locale } from "./i18n";
-import { CONTENT_DIR, LEADS_DIR, ensureSeeded } from "./storage";
+import { CONTENT_DIR, LEADS_DIR, ensureSeeded, writeFileSafeSync } from "./storage";
 
 /**
  * File-backed content store. Every piece of copy, branding and catalog data
@@ -96,7 +96,7 @@ export function saveContent(section: ContentSection, data: unknown): void {
   ensureSeeded();
   fs.mkdirSync(CONTENT_DIR, { recursive: true });
   const file = path.join(CONTENT_DIR, `${section}.json`);
-  fs.writeFileSync(file, JSON.stringify(data, null, 2), "utf-8");
+  writeFileSafeSync(file, JSON.stringify(data, null, 2));
 }
 
 export function isValidSection(name: string): name is ContentSection {
@@ -137,7 +137,7 @@ export function getLeads(): Lead[] {
 export function saveLeads(leads: Lead[]): void {
   ensureSeeded();
   if (!fs.existsSync(LEADS_DIR)) fs.mkdirSync(LEADS_DIR, { recursive: true });
-  fs.writeFileSync(LEADS_FILE, JSON.stringify(leads, null, 2), "utf-8");
+  writeFileSafeSync(LEADS_FILE, JSON.stringify(leads, null, 2));
 }
 
 export function addLead(input: Omit<Lead, "id" | "status" | "createdAt">): Lead {

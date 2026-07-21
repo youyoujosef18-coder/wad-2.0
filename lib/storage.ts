@@ -23,6 +23,34 @@ export const CONTENT_DIR = path.join(DATA_ROOT, "content");
 export const LEADS_DIR = path.join(DATA_ROOT, "data");
 export const UPLOADS_DIR = path.join(DATA_ROOT, "public", "uploads");
 
+/**
+ * Write a file, retrying briefly on transient locks.
+ *
+ * On Windows a write can fail with EPERM/EBUSY when another process (an editor,
+ * antivirus, OneDrive sync) momentarily holds the file. Those are transient and
+ * succeed on a retry — unlike EROFS, which means the filesystem really is
+ * read-only and retrying is pointless.
+ */
+export function writeFileSafeSync(file: string, data: string | Buffer): void {
+  let lastErr: any;
+  for (let attempt = 0; attempt < 4; attempt++) {
+    try {
+      fs.writeFileSync(file, data);
+      return;
+    } catch (err: any) {
+      lastErr = err;
+      if (err?.code === "EROFS") throw err; // never retry a read-only filesystem
+      if (err?.code !== "EPERM" && err?.code !== "EBUSY" && err?.code !== "EACCES") throw err;
+      // brief synchronous backoff (10ms, 20ms, 40ms) before retrying
+      const until = Date.now() + 10 * 2 ** attempt;
+      while (Date.now() < until) {
+        /* wait */
+      }
+    }
+  }
+  throw lastErr;
+}
+
 let seeded = false;
 
 /** Copy the deployment's default content/leads/media onto an empty volume, once. */

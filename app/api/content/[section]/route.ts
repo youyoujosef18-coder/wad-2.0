@@ -29,15 +29,20 @@ export async function PUT(req: NextRequest, { params }: { params: Promise<{ sect
   try {
     saveContent(section, data);
   } catch (err: any) {
-    const readOnly = err?.code === "EROFS" || err?.code === "EACCES" || err?.code === "EPERM";
-    return NextResponse.json(
-      {
-        error: readOnly
-          ? "Saving is disabled on this host: its filesystem is read-only. Deploy on a host with a persistent disk (see DEPLOY.md) so admin changes can be saved."
-          : "Could not save the change. Please try again.",
-      },
-      { status: 500 },
-    );
+    const code = err?.code ?? "UNKNOWN";
+    console.error(`[content] save failed for "${section}" (${code}):`, err);
+    // Only EROFS actually means the filesystem is read-only. EPERM/EACCES/EBUSY
+    // usually mean the file is locked or permissions are wrong on an otherwise
+    // writable disk — a very different fix, so don't conflate them.
+    const message =
+      code === "EROFS"
+        ? "Saving is disabled on this host: its filesystem is read-only. Deploy on a host with a persistent disk (see DEPLOY.md) so admin changes can be saved."
+        : code === "EPERM" || code === "EACCES" || code === "EBUSY"
+          ? `Could not write the file — it looks locked or permission-denied (${code}). Close anything holding content/${section}.json (editor, sync client) and try again.`
+          : code === "ENOSPC"
+            ? "Could not save: the disk is full."
+            : `Could not save the change (${code}). Please try again.`;
+    return NextResponse.json({ error: message, code }, { status: 500 });
   }
 
   // Make the edit visible immediately, ahead of the client router-cache window.

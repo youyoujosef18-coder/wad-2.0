@@ -2,7 +2,7 @@ import fs from "fs";
 import path from "path";
 import { NextRequest, NextResponse } from "next/server";
 import { isAuthenticated } from "@/lib/auth";
-import { UPLOADS_DIR as UPLOAD_DIR, ensureSeeded } from "@/lib/storage";
+import { UPLOADS_DIR as UPLOAD_DIR, ensureSeeded, writeFileSafeSync } from "@/lib/storage";
 
 const ALLOWED = [".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg", ".mp4", ".webm", ".pdf", ".ico"];
 const MAX_SIZE = 100 * 1024 * 1024; // 100 MB
@@ -42,17 +42,19 @@ export async function POST(req: NextRequest) {
   try {
     ensureSeeded();
     if (!fs.existsSync(UPLOAD_DIR)) fs.mkdirSync(UPLOAD_DIR, { recursive: true });
-    fs.writeFileSync(path.join(UPLOAD_DIR, name), Buffer.from(await file.arrayBuffer()));
+    writeFileSafeSync(path.join(UPLOAD_DIR, name), Buffer.from(await file.arrayBuffer()));
   } catch (err: any) {
-    const readOnly = err?.code === "EROFS" || err?.code === "EACCES" || err?.code === "EPERM";
-    return NextResponse.json(
-      {
-        error: readOnly
-          ? "Uploads are disabled on this host: its filesystem is read-only. Deploy on a host with a persistent disk (see DEPLOY.md) to enable uploads."
-          : "Could not save the file. Please try again.",
-      },
-      { status: 500 },
-    );
+    const code = err?.code ?? "UNKNOWN";
+    console.error(`[media] upload failed (${code}):`, err);
+    const message =
+      code === "EROFS"
+        ? "Uploads are disabled on this host: its filesystem is read-only. Deploy on a host with a persistent disk (see DEPLOY.md) to enable uploads."
+        : code === "EPERM" || code === "EACCES" || code === "EBUSY"
+          ? `Could not write the file — locked or permission-denied (${code}). Check the uploads folder permissions and try again.`
+          : code === "ENOSPC"
+            ? "Could not upload: the disk is full."
+            : `Could not save the file (${code}). Please try again.`;
+    return NextResponse.json({ error: message, code }, { status: 500 });
   }
   return NextResponse.json({ ok: true, url: `/uploads/${name}`, name });
 }
