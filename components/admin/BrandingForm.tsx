@@ -8,7 +8,7 @@ import { useRouter } from "next/navigation";
 function getPath(obj: any, path: string) {
   return path.split(".").reduce((o: any, k: string) => o?.[k], obj);
 }
-function withPath(obj: any, path: string, value: string) {
+function withPath(obj: any, path: string, value: string | number) {
   const next = structuredClone(obj);
   const keys = path.split(".");
   let cur = next;
@@ -71,6 +71,87 @@ function ColorField({
   );
 }
 
+/* --------------------------------------------------------- logo size control */
+
+const LOGO_PRESETS = [
+  { label: "Small", px: 28 },
+  { label: "Medium", px: 36 },
+  { label: "Large", px: 52 },
+];
+const LOGO_MIN = 20;
+const LOGO_MAX = 300;
+
+/**
+ * Small / Medium / Large presets plus a slider for precise control.
+ * Both write the same `brand.logoSize` (logo height in px). Dragging updates
+ * the live preview continuously; the value is saved when you release the
+ * handle (or click a preset), so we don't write on every pixel.
+ */
+function LogoSizeControl({
+  value,
+  onPreview,
+  onCommit,
+}: {
+  value: number;
+  onPreview: (px: number) => void;
+  onCommit: (px: number) => void;
+}) {
+  const px = Number(value) || LOGO_PRESETS[1].px;
+  const activePreset = LOGO_PRESETS.find((p) => p.px === px)?.label;
+
+  return (
+    <div className="mt-4 border-t border-slate-200 pt-4">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <label className={`${labelCls} mb-0`}>Logo Size</label>
+        <span className="rounded-full bg-white px-3 py-1 font-mono text-xs font-semibold text-slate-500 ring-1 ring-slate-200">
+          {px}px
+        </span>
+      </div>
+
+      {/* preset toggle */}
+      <div className="mt-3 inline-flex rounded-xl border border-slate-200 bg-white p-1">
+        {LOGO_PRESETS.map((p) => {
+          const active = activePreset === p.label;
+          return (
+            <button
+              key={p.label}
+              type="button"
+              onClick={() => onCommit(p.px)}
+              aria-pressed={active}
+              className={`rounded-lg px-4 py-2 text-sm font-semibold transition-colors ${
+                active ? "bg-primary text-white shadow-sm" : "text-slate-600 hover:bg-slate-100"
+              }`}
+            >
+              {p.label}
+            </button>
+          );
+        })}
+      </div>
+
+      {/* precise slider */}
+      <div className="mt-3 flex items-center gap-3">
+        <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400">A</span>
+        <input
+          type="range"
+          min={LOGO_MIN}
+          max={LOGO_MAX}
+          step={1}
+          value={px}
+          onChange={(e) => onPreview(Number(e.target.value))}
+          onPointerUp={(e) => onCommit(Number((e.target as HTMLInputElement).value))}
+          onKeyUp={(e) => onCommit(Number((e.target as HTMLInputElement).value))}
+          className="h-2 flex-1 cursor-pointer appearance-none rounded-full bg-slate-200 accent-[color:var(--brand-accent-deep)]"
+          aria-label="Logo size in pixels"
+        />
+        <span className="text-base font-bold text-slate-400">A</span>
+      </div>
+      <p className="mt-2 text-xs text-slate-400">
+        Sets the logo height in the navbar and footer. Presets apply instantly; drag the slider and release to apply.
+      </p>
+    </div>
+  );
+}
+
 /* ------------------------------------------------- direct media upload field */
 
 function MediaUploadField({
@@ -81,6 +162,8 @@ function MediaUploadField({
   value,
   onPickUrl, // set the URL in local state (used for the "paste a URL" box)
   onUploaded, // upload a file → set + persist live in one step
+  previewHeightPx, // render the preview at its real on-site height (logo)
+  children, // extra controls rendered inside the card (e.g. size control)
 }: {
   title: string;
   hint?: string;
@@ -89,6 +172,8 @@ function MediaUploadField({
   value: string;
   onPickUrl: (url: string) => void;
   onUploaded: (url: string) => Promise<void> | void;
+  previewHeightPx?: number;
+  children?: React.ReactNode;
 }) {
   const ref = useRef<HTMLInputElement>(null);
   const [busy, setBusy] = useState(false);
@@ -120,15 +205,34 @@ function MediaUploadField({
       <label className={labelCls}>{title}</label>
 
       <div className="flex flex-col gap-4 sm:flex-row sm:items-start">
-        {/* live preview of the current media */}
-        <div className="grid h-24 w-40 shrink-0 place-items-center overflow-hidden rounded-xl border border-slate-200 bg-[repeating-conic-gradient(#e2e8f0_0deg_90deg,#f8fafc_90deg_180deg)] bg-[length:16px_16px]">
+        {/* Live preview. For the logo the box grows with the chosen size (up to
+            a sane ceiling) so even a very large logo previews at true scale. */}
+        <div
+          style={
+            previewHeightPx
+              ? { height: `${Math.min(Math.max(previewHeightPx + 24, 96), 340)}px`, width: "min(100%, 320px)" }
+              : undefined
+          }
+          className={`grid shrink-0 place-items-center overflow-auto rounded-xl border border-slate-200 bg-[repeating-conic-gradient(#e2e8f0_0deg_90deg,#f8fafc_90deg_180deg)] bg-[length:16px_16px] ${
+            previewHeightPx ? "" : "h-24 w-40"
+          }`}
+        >
           {value ? (
             kind === "video" ? (
               // eslint-disable-next-line jsx-a11y/media-has-caption
               <video src={value} className="h-full w-full object-cover" muted loop autoPlay playsInline />
             ) : (
               // eslint-disable-next-line @next/next/no-img-element
-              <img src={value} alt="preview" className="h-full w-full object-contain p-2" />
+              <img
+                src={value}
+                alt="preview"
+                style={previewHeightPx ? { height: `${previewHeightPx}px` } : undefined}
+                className={
+                  previewHeightPx
+                    ? "max-w-none w-auto object-contain transition-[height] duration-150"
+                    : "h-full w-full object-contain p-2"
+                }
+              />
             )
           ) : (
             <span className="px-2 text-center text-[10px] font-medium uppercase tracking-wider text-slate-400">No {kind} yet</span>
@@ -173,6 +277,8 @@ function MediaUploadField({
           {hint && !err && <p className="mt-2 text-xs text-slate-400">{hint}</p>}
         </div>
       </div>
+
+      {children}
     </div>
   );
 }
@@ -185,7 +291,7 @@ export default function BrandingForm({ initialSettings }: { initialSettings: any
   const [state, setState] = useState<"idle" | "busy" | "saved" | "error">("idle");
   const [flash, setFlash] = useState("");
 
-  function set(path: string, value: string) {
+  function set(path: string, value: string | number) {
     setS((prev: any) => withPath(prev, path, value));
     setState("idle");
   }
@@ -216,15 +322,19 @@ export default function BrandingForm({ initialSettings }: { initialSettings: any
     setState(err ? "error" : "saved");
   }
 
-  // Upload path: set the field AND persist immediately, so the logo / hero
-  // updates go live in a single click.
-  async function uploadApply(path: string, url: string) {
-    const next = withPath(s, path, url);
+  // Set a field AND persist immediately, so uploads / size changes go live in
+  // a single click.
+  async function applyNow(path: string, value: string | number, okMessage: string) {
+    const next = withPath(s, path, value);
     setS(next);
     setState("busy");
     const err = await persist(next);
     setState(err ? "error" : "saved");
-    setFlash(err || (url ? "Uploaded and applied — it’s live on the site now." : "Removed and applied."));
+    setFlash(err || okMessage);
+  }
+
+  function uploadApply(path: string, url: string) {
+    return applyNow(path, url, url ? "Uploaded and applied — it’s live on the site now." : "Removed and applied.");
   }
 
   return (
@@ -239,7 +349,7 @@ export default function BrandingForm({ initialSettings }: { initialSettings: any
           <Field title="Tagline" path="brand.tagline" value={getPath(s, "brand.tagline")} onChange={set} />
         </div>
 
-        {/* ▶ Direct logo upload */}
+        {/* ▶ Direct logo upload + size control */}
         <div className="mt-5">
           <MediaUploadField
             title="Logo Image"
@@ -248,8 +358,15 @@ export default function BrandingForm({ initialSettings }: { initialSettings: any
             value={getPath(s, "brand.logoUrl") || ""}
             onPickUrl={(url) => set("brand.logoUrl", url)}
             onUploaded={(url) => uploadApply("brand.logoUrl", url)}
+            previewHeightPx={Number(getPath(s, "brand.logoSize")) || 36}
             hint="PNG / SVG with a transparent background looks best. Replaces the text logo in the navbar and footer."
-          />
+          >
+            <LogoSizeControl
+              value={Number(getPath(s, "brand.logoSize")) || 36}
+              onPreview={(px) => set("brand.logoSize", px)}
+              onCommit={(px) => applyNow("brand.logoSize", px, `Logo size set to ${px}px — live on the site.`)}
+            />
+          </MediaUploadField>
         </div>
       </section>
 

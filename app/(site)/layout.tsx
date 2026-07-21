@@ -15,7 +15,12 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
           video keeps playing across pages instead of restarting. */}
       {videoUrl && <GlobalVideoBackground src={videoUrl} poster={settings.hero?.posterUrl} />}
       <div className="relative z-10">
-        <Navbar logoText={settings.brand.logoText} logoUrl={settings.brand.logoUrl} items={settings.navbar} />
+        <Navbar
+          logoText={settings.brand.logoText}
+          logoUrl={settings.brand.logoUrl}
+          logoSize={settings.brand.logoSize}
+          items={settings.navbar}
+        />
         <main>{children}</main>
         <Footer settings={settings} locale={locale} />
       </div>

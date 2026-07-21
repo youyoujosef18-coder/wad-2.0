@@ -15,10 +15,13 @@ interface NavItem {
 export default function Navbar({
   logoText,
   logoUrl,
+  logoSize = 36,
   items,
 }: {
   logoText: string;
   logoUrl?: string;
+  /** Logo height in px, set from Admin → Branding. */
+  logoSize?: number;
   items: NavItem[];
 }) {
   const [scrolled, setScrolled] = useState(false);
@@ -41,11 +44,17 @@ export default function Navbar({
         scrolled ? "glass !bg-[color:var(--brand-primary)]/85 shadow-xl shadow-black/20" : "bg-transparent"
       }`}
     >
-      <div className="mx-auto flex h-18 max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
+      {/* min-h (not fixed h) so a larger logo grows the bar instead of overflowing */}
+      <div className="mx-auto flex min-h-18 max-w-7xl items-center justify-between px-5 py-3 lg:px-8">
         <Link href="/" className="flex items-center gap-2.5">
           {logoUrl ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={logoUrl} alt={logoText} className="h-9 w-auto" />
+            <img
+              src={logoUrl}
+              alt={logoText}
+              style={{ height: `${logoSize}px` }}
+              className="w-auto max-w-[55vw] object-contain transition-[height] duration-200"
+            />
           ) : (
             <>
               <span className="grid h-9 w-9 place-items-center rounded-xl bg-accent/15 ring-1 ring-accent/40">

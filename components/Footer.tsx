@@ -14,12 +14,24 @@ export default function Footer({ settings, locale = "en" }: { settings: any; loc
         <div className="grid gap-12 lg:grid-cols-5">
           <div className="lg:col-span-2">
             <div className="flex items-center gap-2.5">
-              <span className="grid h-9 w-9 place-items-center rounded-xl bg-accent/15 ring-1 ring-accent/40">
-                <svg viewBox="0 0 24 24" className="h-5 w-5 fill-accent">
-                  <path d="M12 2.5c3.5 4.5 6.5 8 6.5 11.5a6.5 6.5 0 1 1-13 0C5.5 10.5 8.5 7 12 2.5Z" />
-                </svg>
-              </span>
-              <span className="font-heading text-lg font-bold tracking-wide text-white">{brand.logoText}</span>
+              {brand.logoUrl ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  src={brand.logoUrl}
+                  alt={brand.logoText}
+                  style={{ height: `${brand.logoSize ?? 36}px` }}
+                  className="w-auto max-w-full object-contain"
+                />
+              ) : (
+                <>
+                  <span className="grid h-9 w-9 place-items-center rounded-xl bg-accent/15 ring-1 ring-accent/40">
+                    <svg viewBox="0 0 24 24" className="h-5 w-5 fill-accent">
+                      <path d="M12 2.5c3.5 4.5 6.5 8 6.5 11.5a6.5 6.5 0 1 1-13 0C5.5 10.5 8.5 7 12 2.5Z" />
+                    </svg>
+                  </span>
+                  <span className="font-heading text-lg font-bold tracking-wide text-white">{brand.logoText}</span>
+                </>
+              )}
             </div>
             <p className="mt-5 max-w-sm text-sm leading-relaxed">{footer.description}</p>
             <div className="mt-6 space-y-1.5 text-sm">
