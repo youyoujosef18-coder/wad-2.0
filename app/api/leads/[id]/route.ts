@@ -6,7 +6,7 @@ export async function PATCH(req: NextRequest, { params }: { params: Promise<{ id
   if (!(await isAuthenticated())) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   const { id } = await params;
   const patch = await req.json();
-  const lead = updateLead(id, {
+  const lead = await updateLead(id, {
     status: patch.status,
     notes: patch.notes,
     assignedTo: patch.assignedTo,
@@ -18,6 +18,6 @@ export async function PATCH(req: NextRequest, { params }: { params: Promise<{ id
 export async function DELETE(_req: NextRequest, { params }: { params: Promise<{ id: string }> }) {
   if (!(await isAuthenticated())) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   const { id } = await params;
-  if (!deleteLead(id)) return NextResponse.json({ error: "Not found" }, { status: 404 });
+  if (!(await deleteLead(id))) return NextResponse.json({ error: "Not found" }, { status: 404 });
   return NextResponse.json({ ok: true });
 }

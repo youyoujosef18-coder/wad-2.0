@@ -1,67 +1,80 @@
-# Deploying WAD to Railway (recommended)
+# Deploying — making the admin able to save
 
-This app stores content, leads and uploaded media as files, so it needs a host
-with a **persistent disk**. Railway (or Render) gives you that, and then the
-admin dashboard, media uploads and lead forms all work exactly like they do on
-your computer — permanently.
+The site runs anywhere Next.js runs. The only thing that needs a decision is
+**where admin changes get stored**, because many servers give your app a
+**read-only disk** — nothing written at runtime survives (or is even allowed).
 
-Everything below is a one-time setup. After it, you manage the whole site from
-`/admin` and never need to touch code.
+The app supports two storage modes and picks automatically:
 
----
-
-## Step 1 — Put the project on Railway
-
-1. Go to **railway.app** and sign up (the "Hobby" plan is enough to start).
-2. Click **New Project → Deploy from GitHub repo** (push this folder to a GitHub
-   repo first), **or** use the CLI:
-   ```bash
-   npm i -g @railway/cli
-   railway login
-   railway init          # creates the project
-   railway up            # uploads and builds this folder
-   ```
-3. Railway auto-detects Next.js and runs `npm run build` then `npm start`.
-   Nothing to configure for the build.
-
-## Step 2 — Add a persistent Volume (this is what keeps your edits)
-
-1. Open your service → **Variables/Settings → Volumes → New Volume**.
-2. Set the **Mount path** to:  `/data`
-3. Save. (Railway attaches a disk that survives every future redeploy.)
-
-## Step 3 — Set environment variables
-
-In your service → **Variables**, add:
-
-| Variable | Value | Why |
+| Mode | When it's used | Good for |
 | --- | --- | --- |
-| `DATA_DIR` | `/data` | Points all content/leads/uploads at the volume from Step 2 |
-| `ADMIN_USER` | *your choice* | Admin login username |
-| `ADMIN_PASSWORD` | *a strong password* | **Change this from the demo `admin123`** |
-| `ADMIN_SECRET` | *a long random string* | Signs the admin session cookie |
-| `SITE_URL` | `https://YOUR-APP.up.railway.app` | Used by sitemap.xml / robots.txt |
-
-## Step 4 — Deploy & open
-
-Railway gives you a public URL like `https://wad-production.up.railway.app`.
-
-- On first visit the app **seeds the volume** automatically with all the content,
-  the logo, hero video, product and reference images, and the starter leads.
-- Go to `/admin`, log in with the credentials from Step 3, and edit anything.
-  Every change — branding, colours, text, uploaded video/images, lead statuses —
-  is saved to the `/data` volume and **survives all future redeploys**.
+| **Database** | `DATABASE_URL` is set | Any host, including read-only/serverless ones |
+| **Files** | no `DATABASE_URL` | Local development, or a server with a writable disk |
 
 ---
 
-## Notes
+## Option A — Database storage (works on any host)
 
-- **Custom domain:** Railway → Settings → Domains → add your domain and follow the
-  DNS instructions.
-- **Without a volume** the site still runs, but admin edits and new leads would be
-  lost on the next redeploy — so don't skip Step 2.
-- **Render** works the same way: create a Web Service, add a **Persistent Disk**
-  mounted at `/data`, and set the same environment variables.
-- **Vercel is not suitable** for this build — its filesystem is read-only, so
-  admin editing, uploads and lead capture cannot persist there without migrating
-  to an external database + blob storage.
+Set one environment variable on your server:
+
+```
+DATABASE_URL=postgres://user:password@host:5432/dbname
+```
+
+That's it. On first boot the app will, by itself:
+
+1. create its two tables (`site_kv`, `site_media`),
+2. seed them from the content and media shipped with the deployment,
+3. mirror them into memory so pages stay fast.
+
+From then on every admin change — text, branding, colours, logo, hero video,
+uploads, leads — is written to the database and survives restarts and redeploys.
+Any Postgres works (whatever your host offers, or an external one).
+
+Optional:
+
+- `DATABASE_SSL=false` — if your database does **not** use TLS (most managed
+  ones do; TLS is on by default here).
+- `DB_MAX_SEED_BYTES` — max size of a media file to copy into the database on
+  first boot (default 25 MB). Oversized originals are skipped and logged; upload
+  what you need through **Admin → Branding** instead.
+
+## Option B — File storage (writable disk)
+
+Leave `DATABASE_URL` unset. Content lives in `content/*.json`, leads in
+`data/leads.json`, uploads in `public/uploads/`.
+
+If your server's disk resets on redeploy, point the app at a mounted volume so
+changes persist:
+
+```
+DATA_DIR=/data
+```
+
+On first boot an empty volume is seeded from the deployment automatically.
+
+---
+
+## Other environment variables
+
+| Variable | Purpose |
+| --- | --- |
+| `ADMIN_USER` | Admin login username |
+| `ADMIN_PASSWORD` | **Change this from the demo `admin123`** |
+| `ADMIN_SECRET` | Long random string; signs the admin session cookie |
+| `SITE_URL` | Public URL, used by `sitemap.xml` / `robots.txt` |
+
+## Troubleshooting
+
+**"This server can't store changes yet — its disk is read-only and no database
+is configured."**
+Exactly what it says: the host won't allow writes and no `DATABASE_URL` is set.
+Set `DATABASE_URL` (Option A) and redeploy.
+
+**Changes save but disappear later.**
+The disk is being reset on redeploy. Use Option A, or set `DATA_DIR` to a
+persistent volume (Option B).
+
+**Media doesn't appear after deploying.**
+Make sure `public/uploads/` is actually included in what you upload/deploy — some
+tools skip it via `.gitignore`/`.vercelignore`.

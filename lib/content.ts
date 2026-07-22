@@ -4,6 +4,7 @@ import { cache } from "react";
 import { unstable_noStore as noStore } from "next/cache";
 import type { Locale } from "./i18n";
 import { CONTENT_DIR, LEADS_DIR, ensureSeeded, writeFileSafeSync } from "./storage";
+import { DB_MODE, isStoreLoaded, kvGet, kvSet } from "./db";
 
 /**
  * File-backed content store. Every piece of copy, branding and catalog data
@@ -74,29 +75,42 @@ function deepMerge(base: any, override: any): any {
  * snappier navigation. `noStore()` keeps it fresh across requests so admin
  * edits always show.
  */
+/** Read one raw JSON document — from the DB mirror when configured, else disk. */
+function readRaw(relKey: string, absFile: string): string | undefined {
+  if (DB_MODE && isStoreLoaded()) return kvGet(relKey);
+  if (!fs.existsSync(absFile)) return undefined;
+  return fs.readFileSync(absFile, "utf-8");
+}
+
 export const getContent = cache(function getContent<T = any>(
   section: ContentSection,
   locale: Locale = "en",
 ): T {
   noStore();
-  ensureSeeded();
-  const base = JSON.parse(fs.readFileSync(path.join(CONTENT_DIR, `${section}.json`), "utf-8"));
+  if (!DB_MODE) ensureSeeded();
+
+  const baseRaw = readRaw(`content/${section}`, path.join(CONTENT_DIR, `${section}.json`));
+  const base = JSON.parse(baseRaw ?? "{}");
   if (locale === "en") return base as T;
-  const overridePath = path.join(CONTENT_DIR, locale, `${section}.json`);
-  if (!fs.existsSync(overridePath)) return base as T;
+
+  const overrideRaw = readRaw(`content/${locale}/${section}`, path.join(CONTENT_DIR, locale, `${section}.json`));
+  if (!overrideRaw) return base as T;
   try {
-    const override = JSON.parse(fs.readFileSync(overridePath, "utf-8"));
-    return deepMerge(base, override) as T;
+    return deepMerge(base, JSON.parse(overrideRaw)) as T;
   } catch {
     return base as T;
   }
 });
 
-export function saveContent(section: ContentSection, data: unknown): void {
+export async function saveContent(section: ContentSection, data: unknown): Promise<void> {
+  const json = JSON.stringify(data, null, 2);
+  if (DB_MODE) {
+    await kvSet(`content/${section}`, json);
+    return;
+  }
   ensureSeeded();
   fs.mkdirSync(CONTENT_DIR, { recursive: true });
-  const file = path.join(CONTENT_DIR, `${section}.json`);
-  writeFileSafeSync(file, JSON.stringify(data, null, 2));
+  writeFileSafeSync(path.join(CONTENT_DIR, `${section}.json`), json);
 }
 
 export function isValidSection(name: string): name is ContentSection {
@@ -129,18 +143,27 @@ const LEADS_FILE = path.join(LEADS_DIR, "leads.json");
 
 export function getLeads(): Lead[] {
   noStore();
+  if (DB_MODE && isStoreLoaded()) {
+    const raw = kvGet("data/leads");
+    return raw ? (JSON.parse(raw) as Lead[]) : [];
+  }
   ensureSeeded();
   if (!fs.existsSync(LEADS_FILE)) return [];
   return JSON.parse(fs.readFileSync(LEADS_FILE, "utf-8")) as Lead[];
 }
 
-export function saveLeads(leads: Lead[]): void {
+export async function saveLeads(leads: Lead[]): Promise<void> {
+  const json = JSON.stringify(leads, null, 2);
+  if (DB_MODE) {
+    await kvSet("data/leads", json);
+    return;
+  }
   ensureSeeded();
   if (!fs.existsSync(LEADS_DIR)) fs.mkdirSync(LEADS_DIR, { recursive: true });
-  writeFileSafeSync(LEADS_FILE, JSON.stringify(leads, null, 2));
+  writeFileSafeSync(LEADS_FILE, json);
 }
 
-export function addLead(input: Omit<Lead, "id" | "status" | "createdAt">): Lead {
+export async function addLead(input: Omit<Lead, "id" | "status" | "createdAt">): Promise<Lead> {
   const lead: Lead = {
     ...input,
     id: `L-${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`.toUpperCase(),
@@ -149,23 +172,23 @@ export function addLead(input: Omit<Lead, "id" | "status" | "createdAt">): Lead 
   };
   const leads = getLeads();
   leads.unshift(lead);
-  saveLeads(leads);
+  await saveLeads(leads);
   return lead;
 }
 
-export function updateLead(id: string, patch: Partial<Lead>): Lead | null {
+export async function updateLead(id: string, patch: Partial<Lead>): Promise<Lead | null> {
   const leads = getLeads();
   const idx = leads.findIndex((l) => l.id === id);
   if (idx === -1) return null;
   leads[idx] = { ...leads[idx], ...patch, id: leads[idx].id, createdAt: leads[idx].createdAt };
-  saveLeads(leads);
+  await saveLeads(leads);
   return leads[idx];
 }
 
-export function deleteLead(id: string): boolean {
+export async function deleteLead(id: string): Promise<boolean> {
   const leads = getLeads();
   const next = leads.filter((l) => l.id !== id);
   if (next.length === leads.length) return false;
-  saveLeads(next);
+  await saveLeads(next);
   return true;
 }

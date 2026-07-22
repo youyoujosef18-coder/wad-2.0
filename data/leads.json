@@ -6,12 +6,40 @@
     "email": "canva.joe18@gmail.com",
     "phone": "+213674255603",
     "country": "algeria",
+    "service": "Maintenance",
+    "message": "qsdqs",
+    "page": "/contact",
+    "id": "L-MRW4CGK5PMP2",
+    "status": "lost",
+    "createdAt": "2026-07-22T13:29:10.613Z"
+  },
+  {
+    "type": "contact",
+    "name": "Joe services",
+    "company": "geni",
+    "email": "canva.joe18@gmail.com",
+    "phone": "+213674255603",
+    "country": "algeria",
+    "service": "UV / Ozone Disinfection",
+    "message": "dfcvs",
+    "page": "/contact",
+    "id": "L-MRW4C2KHLXK0",
+    "status": "lost",
+    "createdAt": "2026-07-22T13:28:52.481Z"
+  },
+  {
+    "type": "contact",
+    "name": "Joe services",
+    "company": "geni",
+    "email": "canva.joe18@gmail.com",
+    "phone": "+213674255603",
+    "country": "algeria",
     "industry": "Power",
     "service": "Reverse Osmosis",
     "message": "test",
     "page": "/contact",
     "id": "L-MRJ8I9N8CGAS",
-    "status": "won",
+    "status": "lost",
     "createdAt": "2026-07-13T13:04:39.764Z"
   }
 ]

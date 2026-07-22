@@ -40,7 +40,9 @@
       "Bash(curl -s -H \"Cookie: wad_locale=fr\" http://localhost:3000/projects/sonatrach-hassi-messaoud-ro)",
       "Bash(curl -s -H \"Cookie: wad_locale=ar\" http://localhost:3000/projects/sonatrach-hassi-messaoud-ro)",
       "Bash(curl -s -H \"Cookie: wad_locale=fr\" http://localhost:3000/services/reverse-osmosis)",
-      "Bash(curl -s -H \"Cookie: wad_locale=ar\" http://localhost:3000/services/reverse-osmosis)"
+      "Bash(curl -s -H \"Cookie: wad_locale=ar\" http://localhost:3000/services/reverse-osmosis)",
+      "Bash(npx tsx *)",
+      "Bash(curl -s http://localhost:3000/)"
     ]
   }
 }

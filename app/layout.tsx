@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter, Sora, Cairo } from "next/font/google";
 import "./globals.css";
 import { getContent } from "@/lib/content";
+import { ensureFresh } from "@/lib/db";
 import { getLocale } from "@/lib/i18n-server";
 import { LOCALE_META } from "@/lib/i18n";
 import { LocaleProvider } from "@/components/LocaleProvider";
@@ -30,6 +31,9 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
+  // In database mode, make sure this instance has the latest store before
+  // rendering (cheap, throttled watermark check; a no-op on file storage).
+  await ensureFresh();
   const locale = await getLocale();
   const settings = getContent("settings", locale);
   const c = settings.colors;

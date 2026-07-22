@@ -8,7 +8,7 @@ export async function POST(req: NextRequest) {
     if (!body?.name || !body?.email || typeof body.email !== "string" || !body.email.includes("@")) {
       return NextResponse.json({ error: "Name and a valid email are required." }, { status: 400 });
     }
-    const lead = addLead({
+    const lead = await addLead({
       type: String(body.type || "contact"),
       name: String(body.name).slice(0, 200),
       company: body.company ? String(body.company).slice(0, 200) : undefined,
