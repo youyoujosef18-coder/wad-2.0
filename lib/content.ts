@@ -137,6 +137,8 @@ export interface Lead {
   notes?: string;
   assignedTo?: string;
   createdAt: string;
+  /** Set when the lead is moved to the recycle bin. Absent = active. */
+  deletedAt?: string;
 }
 
 const LEADS_FILE = path.join(LEADS_DIR, "leads.json");
@@ -185,10 +187,44 @@ export async function updateLead(id: string, patch: Partial<Lead>): Promise<Lead
   return leads[idx];
 }
 
+/**
+ * Move a lead to the recycle bin (soft delete). The record is kept with a
+ * `deletedAt` stamp so it can be restored; nothing is lost on a misclick.
+ */
 export async function deleteLead(id: string): Promise<boolean> {
   const leads = getLeads();
-  const next = leads.filter((l) => l.id !== id);
+  const idx = leads.findIndex((l) => l.id === id);
+  if (idx === -1 || leads[idx].deletedAt) return false;
+  leads[idx] = { ...leads[idx], deletedAt: new Date().toISOString() };
+  await saveLeads(leads);
+  return true;
+}
+
+/** Put a lead back from the recycle bin. */
+export async function restoreLead(id: string): Promise<Lead | null> {
+  const leads = getLeads();
+  const idx = leads.findIndex((l) => l.id === id);
+  if (idx === -1) return null;
+  const { deletedAt, ...rest } = leads[idx];
+  leads[idx] = rest as Lead;
+  await saveLeads(leads);
+  return leads[idx];
+}
+
+/** Permanently remove a lead (only allowed from the recycle bin). */
+export async function purgeLead(id: string): Promise<boolean> {
+  const leads = getLeads();
+  const next = leads.filter((l) => !(l.id === id && l.deletedAt));
   if (next.length === leads.length) return false;
   await saveLeads(next);
   return true;
+}
+
+/** Permanently remove everything currently in the recycle bin. */
+export async function emptyTrash(): Promise<number> {
+  const leads = getLeads();
+  const next = leads.filter((l) => !l.deletedAt);
+  const removed = leads.length - next.length;
+  if (removed > 0) await saveLeads(next);
+  return removed;
 }

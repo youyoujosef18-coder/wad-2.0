@@ -18,13 +18,17 @@ export default function LeadsManager({ initialLeads }: { initialLeads: Lead[] })
   const [status, setStatus] = useState<string>("all");
   const [type, setType] = useState<string>("all");
   const [openId, setOpenId] = useState<string | null>(null);
+  const [view, setView] = useState<"active" | "trash">("active");
+  const [error, setError] = useState("");
 
   const types = useMemo(() => Array.from(new Set(initialLeads.map((l) => l.type))), [initialLeads]);
+  const trashCount = useMemo(() => leads.filter((l) => l.deletedAt).length, [leads]);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return leads.filter(
       (l) =>
+        (view === "trash" ? !!l.deletedAt : !l.deletedAt) &&
         (status === "all" || l.status === status) &&
         (type === "all" || l.type === type) &&
         (!q ||
@@ -32,21 +36,73 @@ export default function LeadsManager({ initialLeads }: { initialLeads: Lead[] })
             .filter(Boolean)
             .some((f) => f!.toLowerCase().includes(q)))
     );
-  }, [leads, query, status, type]);
+  }, [leads, query, status, type, view]);
 
-  async function patchLead(id: string, patch: Partial<Lead>) {
-    setLeads((prev) => prev.map((l) => (l.id === id ? { ...l, ...patch } : l)));
-    await fetch(`/api/leads/${id}`, {
-      method: "PATCH",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(patch),
-    });
+  /** Apply an optimistic change, and roll it back if the server rejects it. */
+  async function withRollback(apply: (prev: Lead[]) => Lead[], req: () => Promise<Response>) {
+    const snapshot = leads;
+    setLeads(apply);
+    setError("");
+    try {
+      const res = await req();
+      if (!res.ok) {
+        const body = await res.json().catch(() => ({}));
+        setLeads(snapshot);
+        setError(body.error || "That didn't save — please try again.");
+      }
+    } catch {
+      setLeads(snapshot);
+      setError("Could not reach the server — change not saved.");
+    }
   }
 
-  async function removeLead(id: string) {
-    if (!confirm("Delete this lead permanently?")) return;
-    setLeads((prev) => prev.filter((l) => l.id !== id));
-    await fetch(`/api/leads/${id}`, { method: "DELETE" });
+  async function patchLead(id: string, patch: Partial<Lead>) {
+    await withRollback(
+      (prev) => prev.map((l) => (l.id === id ? { ...l, ...patch } : l)),
+      () =>
+        fetch(`/api/leads/${id}`, {
+          method: "PATCH",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(patch),
+        }),
+    );
+  }
+
+  /** Soft delete — moves the lead to the recycle bin. */
+  async function trashLead(id: string) {
+    const stamp = new Date().toISOString();
+    await withRollback(
+      (prev) => prev.map((l) => (l.id === id ? { ...l, deletedAt: stamp } : l)),
+      () => fetch(`/api/leads/${id}`, { method: "DELETE" }),
+    );
+  }
+
+  async function restoreLead(id: string) {
+    await withRollback(
+      (prev) => prev.map((l) => (l.id === id ? { ...l, deletedAt: undefined } : l)),
+      () =>
+        fetch(`/api/leads/${id}`, {
+          method: "PATCH",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ action: "restore" }),
+        }),
+    );
+  }
+
+  async function purgeLead(id: string) {
+    if (!confirm("Permanently delete this lead? This cannot be undone.")) return;
+    await withRollback(
+      (prev) => prev.filter((l) => l.id !== id),
+      () => fetch(`/api/leads/${id}?permanent=1`, { method: "DELETE" }),
+    );
+  }
+
+  async function emptyTrash() {
+    if (!confirm(`Permanently delete all ${trashCount} lead(s) in the recycle bin? This cannot be undone.`)) return;
+    await withRollback(
+      (prev) => prev.filter((l) => !l.deletedAt),
+      () => fetch(`/api/leads/trash`, { method: "DELETE" }),
+    );
   }
 
   function exportCSV() {
@@ -65,6 +121,48 @@ export default function LeadsManager({ initialLeads }: { initialLeads: Lead[] })
 
   return (
     <div>
+      {/* Active / Recycle bin tabs */}
+      <div className="mb-4 flex flex-wrap items-center gap-3">
+        <div className="inline-flex rounded-xl border border-slate-200 bg-white p-1">
+          <button
+            onClick={() => setView("active")}
+            className={`rounded-lg px-4 py-2 text-sm font-semibold transition-colors ${
+              view === "active" ? "bg-primary text-white shadow-sm" : "text-slate-600 hover:bg-slate-100"
+            }`}
+          >
+            Active leads
+          </button>
+          <button
+            onClick={() => setView("trash")}
+            className={`flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition-colors ${
+              view === "trash" ? "bg-primary text-white shadow-sm" : "text-slate-600 hover:bg-slate-100"
+            }`}
+          >
+            <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8">
+              <path d="M4 7h16M9 7V5h6v2m-8 0 1 13h8l1-13" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+            Recycle bin
+            {trashCount > 0 && (
+              <span className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${view === "trash" ? "bg-white/20" : "bg-slate-200 text-slate-600"}`}>
+                {trashCount}
+              </span>
+            )}
+          </button>
+        </div>
+        {view === "trash" && trashCount > 0 && (
+          <button
+            onClick={emptyTrash}
+            className="rounded-xl border border-red-200 bg-white px-4 py-2.5 text-sm font-semibold text-red-600 transition-colors hover:bg-red-50"
+          >
+            Empty recycle bin
+          </button>
+        )}
+      </div>
+
+      {error && (
+        <p className="mb-4 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm font-medium text-red-600">{error}</p>
+      )}
+
       {/* toolbar */}
       <div className="flex flex-wrap items-center gap-3">
         <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search leads…" className={`${inputCls} flex-1 min-w-48`} />
@@ -126,7 +224,20 @@ export default function LeadsManager({ initialLeads }: { initialLeads: Lead[] })
                     </select>
                   </td>
                   <td className="px-5 py-4 text-right">
-                    <button onClick={() => removeLead(l.id)} className="text-xs text-slate-300 transition-colors hover:text-red-500">Delete</button>
+                    {view === "trash" ? (
+                      <span className="flex items-center justify-end gap-3">
+                        <button onClick={() => restoreLead(l.id)} className="text-xs font-semibold text-accent-deep transition-colors hover:underline">
+                          Restore
+                        </button>
+                        <button onClick={() => purgeLead(l.id)} className="text-xs text-slate-300 transition-colors hover:text-red-500">
+                          Delete forever
+                        </button>
+                      </span>
+                    ) : (
+                      <button onClick={() => trashLead(l.id)} className="text-xs text-slate-300 transition-colors hover:text-red-500">
+                        Delete
+                      </button>
+                    )}
                   </td>
                 </tr>
                 {openId === l.id && (
@@ -158,7 +269,9 @@ export default function LeadsManager({ initialLeads }: { initialLeads: Lead[] })
             {filtered.length === 0 && (
               <tr>
                 <td colSpan={7} className="px-5 py-16 text-center text-slate-400">
-                  No leads match. Submissions from any website form appear here instantly.
+                  {view === "trash"
+                    ? "The recycle bin is empty. Deleted leads land here and can be restored."
+                    : "No leads match. Submissions from any website form appear here instantly."}
                 </td>
               </tr>
             )}

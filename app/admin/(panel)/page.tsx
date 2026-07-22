@@ -2,7 +2,8 @@ import Link from "next/link";
 import { getContent, getLeads } from "@/lib/content";
 
 export default function AdminDashboard() {
-  const leads = getLeads();
+  // Recycle-bin leads are excluded from every dashboard figure.
+  const leads = getLeads().filter((l) => !l.deletedAt);
   const services = getContent("services").items.length;
   const projects = getContent("projects").items.length;
   const products = getContent("products").items.length;
