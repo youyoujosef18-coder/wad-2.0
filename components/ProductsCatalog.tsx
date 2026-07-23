@@ -22,11 +22,13 @@ export default function ProductsCatalog({ products, categories }: { products: an
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return products.filter(
-      (p) =>
-        (cat === "All" || p.category === cat) &&
-        (!q || p.name.toLowerCase().includes(q) || p.short.toLowerCase().includes(q) || p.category.toLowerCase().includes(q))
-    );
+    return products.filter((p) => {
+      if (cat !== "All" && p.category !== cat) return false;
+      if (!q) return true;
+      // Any of these may be missing on a product still being edited.
+      const haystack = `${p.name ?? ""} ${p.short ?? ""} ${p.category ?? ""}`.toLowerCase();
+      return haystack.includes(q);
+    });
   }, [products, query, cat]);
 
   return (

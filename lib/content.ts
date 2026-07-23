@@ -191,10 +191,18 @@ export async function updateLead(id: string, patch: Partial<Lead>): Promise<Lead
  * Move a lead to the recycle bin (soft delete). The record is kept with a
  * `deletedAt` stamp so it can be restored; nothing is lost on a misclick.
  */
+/**
+ * Move a lead to the recycle bin.
+ *
+ * Idempotent: a lead that is already binned reports success. The admin list can
+ * be a few seconds stale (the router caches it), so a second delete of the same
+ * lead is a duplicate request, not a failure worth showing the user.
+ */
 export async function deleteLead(id: string): Promise<boolean> {
   const leads = getLeads();
   const idx = leads.findIndex((l) => l.id === id);
-  if (idx === -1 || leads[idx].deletedAt) return false;
+  if (idx === -1) return false;
+  if (leads[idx].deletedAt) return true;
   leads[idx] = { ...leads[idx], deletedAt: new Date().toISOString() };
   await saveLeads(leads);
   return true;
@@ -211,11 +219,14 @@ export async function restoreLead(id: string): Promise<Lead | null> {
   return leads[idx];
 }
 
-/** Permanently remove a lead (only allowed from the recycle bin). */
+/**
+ * Permanently remove a lead. Idempotent — a lead that is already gone counts as
+ * success, since that is the state the caller asked for.
+ */
 export async function purgeLead(id: string): Promise<boolean> {
   const leads = getLeads();
-  const next = leads.filter((l) => !(l.id === id && l.deletedAt));
-  if (next.length === leads.length) return false;
+  const next = leads.filter((l) => l.id !== id);
+  if (next.length === leads.length) return true;
   await saveLeads(next);
   return true;
 }

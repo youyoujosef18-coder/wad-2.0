@@ -22,9 +22,14 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   const product = products.items.find((p: any) => p.slug === slug);
   if (!product) notFound();
 
-  const related = product.related
+  // A product edited through the admin may be missing optional arrays/fields.
+  // Treat them as empty rather than letting `.map` throw a 500.
+  const specs: any[] = Array.isArray(product.specs) ? product.specs : [];
+  const applications: string[] = Array.isArray(product.applications) ? product.applications : [];
+  const related = (Array.isArray(product.related) ? product.related : [])
     .map((r: string) => products.items.find((p: any) => p.slug === r))
     .filter(Boolean);
+  const quoteLabel = String(product.name ?? "").split("—")[0].trim();
 
   return (
     <>
@@ -80,46 +85,52 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             </Reveal>
 
             {/* specs table */}
-            <Reveal>
-              <h2 className="font-heading text-2xl font-bold text-primary">{t("Technical Specifications")}</h2>
-              <div className="mt-6 overflow-hidden rounded-2xl border border-slate-200">
-                {product.specs.map((s: any, i: number) => (
-                  <div key={s.label} className={`flex justify-between gap-6 px-6 py-4 text-sm ${i % 2 ? "bg-white" : "bg-surface"}`}>
-                    <span className="font-medium text-slate-500">{s.label}</span>
-                    <span className="text-right font-semibold text-primary">{s.value}</span>
-                  </div>
-                ))}
-              </div>
-            </Reveal>
+            {specs.length > 0 && (
+              <Reveal>
+                <h2 className="font-heading text-2xl font-bold text-primary">{t("Technical Specifications")}</h2>
+                <div className="mt-6 overflow-hidden rounded-2xl border border-slate-200">
+                  {specs.map((s: any, i: number) => (
+                    <div key={s.label ?? i} className={`flex justify-between gap-6 px-6 py-4 text-sm ${i % 2 ? "bg-white" : "bg-surface"}`}>
+                      <span className="font-medium text-slate-500">{s.label}</span>
+                      <span className="text-right font-semibold text-primary">{s.value}</span>
+                    </div>
+                  ))}
+                </div>
+              </Reveal>
+            )}
 
-            <Reveal>
-              <h2 className="font-heading text-2xl font-bold text-primary">{t("Applications")}</h2>
-              <div className="mt-5 flex flex-wrap gap-2.5">
-                {product.applications.map((a: string) => (
-                  <span key={a} className="rounded-full border border-slate-200 bg-surface px-4 py-2 text-sm font-medium text-slate-700">
-                    {a}
-                  </span>
-                ))}
-              </div>
-            </Reveal>
+            {applications.length > 0 && (
+              <Reveal>
+                <h2 className="font-heading text-2xl font-bold text-primary">{t("Applications")}</h2>
+                <div className="mt-5 flex flex-wrap gap-2.5">
+                  {applications.map((a: string) => (
+                    <span key={a} className="rounded-full border border-slate-200 bg-surface px-4 py-2 text-sm font-medium text-slate-700">
+                      {a}
+                    </span>
+                  ))}
+                </div>
+              </Reveal>
+            )}
 
-            <Reveal>
-              <h2 className="font-heading text-2xl font-bold text-primary">{t("Related Products")}</h2>
-              <div className="mt-6 grid gap-4 sm:grid-cols-3">
-                {related.map((r: any) => (
-                  <Link key={r.slug} href={`/products/${r.slug}`} className="group rounded-2xl border border-slate-200 p-5 transition-all hover:border-accent/50 hover:shadow-lg">
-                    <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400">{r.category}</p>
-                    <p className="mt-2 font-heading text-sm font-bold text-primary group-hover:text-accent-deep">{r.name}</p>
-                  </Link>
-                ))}
-              </div>
-            </Reveal>
+            {related.length > 0 && (
+              <Reveal>
+                <h2 className="font-heading text-2xl font-bold text-primary">{t("Related Products")}</h2>
+                <div className="mt-6 grid gap-4 sm:grid-cols-3">
+                  {related.map((r: any) => (
+                    <Link key={r.slug} href={`/products/${r.slug}`} className="group rounded-2xl border border-slate-200 p-5 transition-all hover:border-accent/50 hover:shadow-lg">
+                      <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400">{r.category}</p>
+                      <p className="mt-2 font-heading text-sm font-bold text-primary group-hover:text-accent-deep">{r.name}</p>
+                    </Link>
+                  ))}
+                </div>
+              </Reveal>
+            )}
           </div>
 
           <div className="space-y-6 lg:sticky lg:top-28 lg:self-start">
             <Reveal variant="right">
               <div className="rounded-3xl border border-slate-200 bg-surface p-7 shadow-sm">
-                <LeadForm type="quote" service={product.name} compact title={`${t("Request a quote —")} ${product.name.split("—")[0].trim()}`} />
+                <LeadForm type="quote" service={product.name} compact title={`${t("Request a quote —")} ${quoteLabel}`} />
               </div>
             </Reveal>
             <Reveal variant="right" delay={0.1}>

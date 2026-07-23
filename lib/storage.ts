@@ -51,6 +51,24 @@ export function writeFileSafeSync(file: string, data: string | Buffer): void {
   throw lastErr;
 }
 
+/**
+ * Turn a failed write into a message that says what actually went wrong.
+ *
+ * Without this a storage error surfaces as a bare 500, which the admin UI can
+ * only report as a generic "that didn't save" — true, but useless for fixing it.
+ *
+ * `subject` completes the sentence "Could not save …".
+ */
+export function describeWriteError(err: any, subject: string): string {
+  const code = err?.code;
+  if (code === "EROFS")
+    return `This server can't store ${subject} — its disk is read-only and no database is configured. Set a DATABASE_URL environment variable and redeploy to enable saving.`;
+  if (code === "EPERM" || code === "EACCES" || code === "EBUSY")
+    return `Could not save ${subject} — the data file looks locked or permission-denied (${code}). Close anything holding it open and try again.`;
+  if (code === "ENOSPC") return `Could not save ${subject}: the storage is full.`;
+  return `Could not save ${subject}${err?.message ? `: ${err.message}` : "."}`;
+}
+
 let seeded = false;
 
 /** Copy the deployment's default content/leads/media onto an empty volume, once. */
