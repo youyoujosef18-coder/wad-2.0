@@ -28,19 +28,32 @@ export default function LeadForm({
   title?: string;
 }) {
   const [state, setState] = useState<"idle" | "busy" | "done" | "error">("idle");
+  const [errorMsg, setErrorMsg] = useState("");
   const t = useTr();
 
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setState("busy");
+    setErrorMsg("");
     const fd = new FormData(e.currentTarget);
     const payload = Object.fromEntries(fd.entries());
-    const res = await fetch("/api/leads", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ ...payload, type, service: service || payload.service, page: window.location.pathname }),
-    });
-    setState(res.ok ? "done" : "error");
+    try {
+      const res = await fetch("/api/leads", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...payload, type, service: service || payload.service, page: window.location.pathname }),
+      });
+      if (res.ok) {
+        setState("done");
+      } else {
+        const body = await res.json().catch(() => ({}));
+        setErrorMsg(body?.error || "");
+        setState("error");
+      }
+    } catch {
+      setErrorMsg(t("Could not reach the server — check your connection and try again."));
+      setState("error");
+    }
   }
 
   const inputCls = dark
@@ -132,7 +145,9 @@ export default function LeadForm({
         />
       </div>
       {state === "error" && (
-        <p className="text-sm font-medium text-red-500">{t("Something went wrong — please try again or email us directly.")}</p>
+        <p className="text-sm font-medium text-red-500">
+          {errorMsg || t("Something went wrong — please try again or email us directly.")}
+        </p>
       )}
       <button
         disabled={state === "busy"}

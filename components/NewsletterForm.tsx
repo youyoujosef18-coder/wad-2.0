@@ -5,19 +5,24 @@ import { useTr } from "@/components/LocaleProvider";
 
 export default function NewsletterForm() {
   const [email, setEmail] = useState("");
-  const [state, setState] = useState<"idle" | "busy" | "done">("idle");
+  const [state, setState] = useState<"idle" | "busy" | "done" | "error">("idle");
   const t = useTr();
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
     if (!email) return;
     setState("busy");
-    await fetch("/api/leads", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ type: "newsletter", name: "Newsletter Subscriber", email, page: "footer" }),
-    });
-    setState("done");
+    try {
+      const res = await fetch("/api/leads", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ type: "newsletter", name: "Newsletter Subscriber", email, page: "footer" }),
+      });
+      // Don't claim success if the server couldn't record the address.
+      setState(res.ok ? "done" : "error");
+    } catch {
+      setState("error");
+    }
   }
 
   if (state === "done") {
@@ -40,6 +45,11 @@ export default function NewsletterForm() {
       >
         {t("Subscribe")}
       </button>
+      {state === "error" && (
+        <p className="mt-2 w-full text-xs font-medium text-red-300 lg:mt-0">
+          {t("Couldn't subscribe — please try again.")}
+        </p>
+      )}
     </form>
   );
 }
